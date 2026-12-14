@@ -20,7 +20,7 @@
     "description": "Nastaví nebo prověří GA4, konverzní události, UTM a plán měření. Počítá metriky z dat po řádcích a srovnává jen odpovídající uzavřená období."
   },
   "aso": {
-    "source_description_sha256": "cca5c5edbb8c86c097c03d0ae3c03bf47e8b57e79f539043cef4c465e6eef795",
+    "source_description_sha256": "455b4adcb0f73759ad524442a1d7e63a8351fa9900f79dcaffe55014fdf1a03a",
     "description": "Prověří a optimalizuje záznam v App Storu nebo Google Play: klíčová slova, viditelnost, pozice a konverzi záznamu."
   },
   "attribution": {

@@ -8,7 +8,7 @@ Všechna data z developer.apple.com k březnu 2026.
 | ----------------------- | ---------------- | ------------------------ | -------------------------------------------------------- |
 | Název aplikace                | 30 znaků (min. 2) | Ano                      | Musí být jedinečný; žádné ochranné známky, názvy konkurentů, ceny |
 | Podtitulek                | 30 znaků         | Ano                      | Žádná neověřitelná tvrzení                                   |
-| Klíčová slova                | 100 bajtů        | Ano (skryté)             | Čárky, mezi výrazy bez mezer                          |
+| Klíčová slova                | 100 znaků        | Ano (skryté)             | Čárky, mezi výrazy bez mezer                          |
 | Popis             | 4 000 znaků      | **Ne**                   | Jen prostý text, bez HTML                                 |
 | Propagační text        | 170 znaků        | **Ne** (Apple potvrdil) | Lze měnit bez nové verze                            |
 | Co je nového              | 4 000 znaků      | Ne                       | Povinné u všech verzí po první                    |
@@ -18,10 +18,14 @@ Všechna data z developer.apple.com k březnu 2026.
 | Krátký popis události v aplikaci | 50 znaků         | Ano                      | Sentence case                                            |
 | Dlouhý popis události v aplikaci  | 120 znaků        | Ne                       | Sentence case                                            |
 
-**Pole klíčových slov má 100 bajtů, ne 100 znaků.** Nelatinková písma (arabština,
-čínština, japonština, korejština) používají 2–3 bajty na znak, což výrazně snižuje
-efektivní počet klíčových slov. Totéž v menší míře platí pro češtinu: každý znak
-s diakritikou (á, č, ď, é, ě, í, ň, ó, ř, š, ť, ú, ů, ý, ž) zabírá v UTF-8 2 bajty.
+**Pole klíčových slov: počítej se 100 znaky na lokalizaci.** Stránka nápovědy
+Applu uvádí „až 100 bajtů“, ale validátor App Store Connect počítá znaky:
+100znakový korejský řetězec (asi 270 bajtů v UTF-8) se uloží a 102 znaků odmítne
+s hláškou „Keywords for Korean cannot be longer than 100 characters“ (pozorováno
+v prosinci 2026). Čínské, japonské, korejské a arabské stránky tak mají celých
+100 znaků, ne třetinu. Totéž platí pro češtinu: znaky s diakritikou limit
+nezkracují. Před odesláním zkontroluj zbývající počet v App Store Connect,
+protože Apple může kteroukoli stranu změnit.
 
 Pravidla Title Case / Sentence case pro události se týkají angličtiny; v češtině piš s velkým písmenem jen na začátku a u vlastních jmen.
 

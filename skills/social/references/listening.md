@@ -172,16 +172,24 @@ curl -s "https://example.com/feed/" | xmllint --xpath "//item[position()<6]" - 2
 
 ### LinkedIn a X: použij prohlížeč
 
-LinkedIn a X nenabízejí užitečná veřejná API, ale můžeš ovládat skutečnou session prohlížeče. **dev-browser** (MCP, už v globálním nastavení) i **Playwright** udržují trvalý stav – přihlásíš se jednou, session zůstane živá a Claude může procházet přihlášený feed.
+LinkedIn a X nenabízejí užitečná veřejná API, ale session prohlížeče je přečíst umí.
 
-**Postup s dev-browser (preferovaný – už je zapojený):**
-1. Uživatel se jednou přihlásí na LinkedIn / X v session dev-browseru
+**Nejdřív zjisti, jaké nástroje pro prohlížeč máš.** Hledej takový, který udrží přihlášenou session, například MCP server pro prohlížeč (dev-browser a podobné), Playwright nebo vestavěný prohlížeč hostitelské aplikace. Nepředpokládej, že je některý konkrétní nainstalovaný. Když žádný není, požádej uživatele, ať posty vloží nebo vyexportuje, použij veřejné stránky přes `curl` nebo nástroj na stahování, nebo některý z placených nástrojů níže.
+
+**Riziko pro účet.** Čtení LinkedInu nebo X přes přihlášený osobní účet uživatele může vést k omezení tohoto účtu. Podmínky LinkedInu automatizovaný přístup zakazují a omezení může přijít i za pouhé procházení, nejen za publikování. Než začneš procházet přihlášený, řekni to uživateli a nech ho rozhodnout. Potom:
+- Před přihlášenou session dej přednost veřejným stránkám, oficiálním API nebo nástrojům na monitoring.
+- Drž nízký objem: pár cílových stránek denně lidským tempem, vlastní účet uživatele, na jeho vlastní riziko.
+- Nikdy nepoužívej falešné účty, vypůjčené cookies ani scrapované profily z LinkedInu (stejné pravidlo jako v [tools/REGISTRY.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md)).
+- Nikdy neautomatizuj publikování, komentování ani reakce (viz krok 5).
+
+**Postup s prohlížečem:**
+1. Uživatel se jednou přihlásí na LinkedIn / X v session prohlížeče
 2. Claude přejde na cílovou URL (feed, profil, uložené hledání, hashtag)
 3. Claude přečte strom přístupnosti / text stránky a vytáhne posty
 4. Claude je ohodnotí podle [rubriky](#bodovací-rubrika) a napíše koncepty komentářů
-5. Uživatel je zkontroluje a publikuje ručně (nepublikuj automaticky – vysoké sázky, riziko detekce botů)
+5. Uživatel je zkontroluje a publikuje ručně (nepublikuj automaticky: v sázce je hodně a detekce botů může účet omezit)
 
-**Užitečné URL pro dev-browser:**
+**Užitečné URL k otevření v prohlížeči:**
 
 | Vzor URL | Co ukazuje |
 |-------------|---------------|
@@ -195,7 +203,7 @@ LinkedIn a X nenabízejí užitečná veřejná API, ale můžeš ovládat skute
 **Tipy:**
 - Na X si vytvoř soukromý seznam cílových účtů a používej URL seznamu. Je mnohem čistší než algoritmický feed.
 - URL `/recent-activity/all/` na LinkedInu je nejčistší způsob, jak vidět posty jednoho člověka bez algoritmu.
-- Na obou platformách před extrakcí programově scrolluj (dev-browser to umí), aby se načetlo víc postů.
+- Na obou platformách před extrakcí scrolluj, aby se načetlo víc postů, pokud to tvůj nástroj pro prohlížeč umí.
 
 **Placené alternativy, pokud nechceš ovládat prohlížeč:**
 
@@ -203,6 +211,7 @@ LinkedIn a X nenabízejí užitečná veřejná API, ale můžeš ovládat skute
 |----------|-------|
 | LinkedIn | Sales Navigator (uložená hledání), Taplio (zapojení) |
 | X | TweetDeck/X Pro (uložené sloupce), Typefully, Taplio, Tweet Hunter |
+| Zmínky na webu a Redditu | MentionDrop (upozornění na zmínky, MCP; [průvodce](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/mentiondrop.md)) |
 
 **X přes Grok.** Agenti postavení na Groku (Grok Bot nebo vlastní agent nad API xAI, které nabízí hledání na X jako nástroj) umí na X hledat a číst přímo, bez session prohlížeče. Aktuální název nástroje, limity a ceny ověř v dokumentaci xAI. Využití, která sedí ke smyčkám v tomto skillu:
 
@@ -238,14 +247,14 @@ Post je odlehlý vůči vlastnímu účtu, ne vůči celému internetu. Post se 
 ## Poznámky k platformám
 
 ### LinkedIn
-- **Přes prohlížeč** (dev-browser s trvalou session) – viz [LinkedIn a X: použij prohlížeč](#linkedin-a-x-použij-prohlížeč)
+- **Přes prohlížeč** (jakýkoli nástroj pro prohlížeč s trvalou session; pozor na riziko pro účet). Viz [LinkedIn a X: použij prohlížeč](#linkedin-a-x-použij-prohlížeč)
 - **Nejvíc záleží na komentářích v první hodině** – algoritmus silně váží rané zapojení. Upřednostni posty mladší než 2 h od cílových účtů.
 - Komentáře s 5+ slovy mají větší dosah než reakce
 - Odpovědi ostatním komentujícím tě můžou dostat před jejich síť
 - Autora v odpovědi označ jen tehdy, když to přidává kontext
 
 ### Twitter/X
-- **Přes prohlížeč** (dev-browser) – vytvoř soukromý seznam cílových účtů a nasměruj dev-browser na URL seznamu
+- **Přes prohlížeč** (jakýkoli nástroj pro prohlížeč): vytvoř soukromý seznam cílových účtů a otevři URL seznamu
 - U velkých účtů odpověz do 30 minut pro maximální dosah
 - Quote-tweet > odpověď, když přidáváš podstatnou hodnotu
 - Odpověď ve vlákně (víc tweetů) signalizuje úsilí

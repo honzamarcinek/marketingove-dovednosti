@@ -2,7 +2,7 @@
 name: ads
 description: "Když uživatel chce plánovat, spustit nebo opravit placenou reklamu na Googlu, Skliku, Meta či LinkedInu, nebo potřebuje úsudek: vyplatí se reklama, jaký kanál či rozdělení rozpočtu, proč vzrostlo CPA, vypnout, nebo nechat kampaň. Zakonči fakty, hypotézami a chybějícími daty; nedostupné vstupy označ MISSING, neodhaduj je. Pro reklamní texty viz ad-creative. Pro pixely a CAPI viz conversion-tracking. Pro landing pages viz cro."
 metadata:
-  version: 2.8.1
+  version: 2.8.2
 ---
 
 # Placená reklama
@@ -186,7 +186,7 @@ Snaha vynahradit slabou kreativu hyperpřesným cílením. Pokud je kreativa obe
 
 ## Moderní Meta playbook (éra Andromedy — 2026+)
 
-Algoritmus Andromeda od Mety (2025) udělal z objemu a rozmanitosti kreativ hlavní páku: cil široce a nech specifickou kreativu dělat cílení, vypouštěj hodně levných statických konceptů a dělej reklamy, které působí nativně, ne uhlazeně. Celý playbook (objem kreativ, kreativa jako cílení, identitní slova, AI varianty, zombie kampaně, nativně vypadající reklamy, creator reklamy jako samostatné koncepty s optimalizační událostí na kvalitu a sekvencování reklam) najdeš v [references/meta-andromeda-playbook.md](references/meta-andromeda-playbook.md).
+Algoritmus Andromeda od Mety (2025) udělal z objemu a rozmanitosti kreativ hlavní páku: cil široce a nech specifickou kreativu dělat cílení, vypouštěj hodně levných statických konceptů a dělej reklamy, které působí nativně, ne uhlazeně. Celý playbook (objem kreativ, kreativa jako cílení, identitní slova, AI varianty, zombie kampaně, nativně vypadající reklamy, creator reklamy jako samostatné koncepty s optimalizační událostí na kvalitu, sekvencování reklam a datované kontroly výchozích zapnutých nastavení, jako je procházení produktů) najdeš v [references/meta-andromeda-playbook.md](references/meta-andromeda-playbook.md).
 
 ---
 

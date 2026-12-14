@@ -9,6 +9,7 @@ Jak napsat tiskovou zprávu a kam ji poslat. Tisková zpráva je datovaný veře
 - Možnosti distribuce
 - Výběr možnosti
 - Co distribuce přes agenturu skutečně přinese
+- Jak projít redakční kontrolou agentury
 - Načasování
 - Checklist
 
@@ -118,6 +119,52 @@ Než kdokoli zaplatí, nastav očekávání:
 
 ---
 
+## Jak projít redakční kontrolou agentury
+
+Placené distribuční agentury (wire) mají editory, kteří každou zprávu před odesláním čtou. Zpráva, která se čte jako reklama, se zadrží s hlášením „Action Required“ a plánované datum se posouvá, dokud ji neopravíš. Tohle jsou vzorce, kvůli kterým v listopadu 2026 zadržela zprávy EIN Presswire. Ostatní agentury mají podobné zásady.
+
+### Kvůli čemu zprávu zadrží
+
+| Problém | Příklad, který zadrželi | Přepis, který prošel |
+|------|-----------------------|---------------------|
+| **Titulek ve tvaru otázky nebo „Jak na to“** | „Can AI Manage LinkedIn Ads, X Ads and Reddit Ads? Acme Brings B2B Ad Platforms into Claude“ | „Acme Adds LinkedIn Ads, X Ads and Reddit Ads Support for AI Assistants“ |
+| **Druhá nebo první osoba mimo citaci** | „...shows whether ChatGPT recommends your business“ | „...measures whether ChatGPT recommends a business“ |
+| **Reklamní text** (hlavně prodej, žádná novinka) | „Enter a website and get a scored audit. No credit card required.“ | „Acme today launched a free audit that scores a website's...“ |
+| **Výzvy k akci v rozkazovacím způsobu** | „Run it at example.com/audit.“ | „The audit is available at example.com/audit.“ |
+| **Postup krok za krokem a ukázkové prompty** | „1. Add the connector. 2. Sign in. 3. Ask for the work.“ | „Teams add the connector, sign in, and connect their accounts.“ |
+
+(Příklady jsou v angličtině, protože EIN Presswire přijímal anglické zprávy. U české zprávy platí totéž: „Acme spouští…“ místo „Umí AI…?“ a „Audit je dostupný na…“ místo „Vyzkoušejte“.)
+
+Zpráva s těmito vzorci může jednou projít. Editoři nejsou důslední, takže před odesláním oprav všechny, ne jen ty, které označili.
+
+### Pravidla, která projdou
+
+- **Titulek je neutrální oznámení:** „[Firma] spouští / přidává / oznamuje [věc]“. EIN má strop 120 znaků a doporučuje 80.
+- **Perex začni firmou a událostí:** „Společnost [Firma] dnes oznámila…“ („[Company] today announced…“). Nezačínej otázkou čtenáře („Marketéři, kteří se ptají ‚Umí AI…?‘, teď mohou…“).
+- **Všude mimo citaci třetí osoba.** „Vy“ a „my“ jsou povolené v citaci připsané jmenované osobě, ale citace mířící na čtenáře („vaši kupující“) se pořád čte jako reklama. Citace drž u důvodů firmy.
+- **Popiš dostupnost, místo abys čtenáři říkal, co má udělat:** „je dostupný na“, „cena začíná na“, ne „Vyzkoušejte“, „Zaregistrujte se“ nebo „Začněte“.
+- **Kroky nastavení a ukázkové prompty dej na vlastní web** a na tu stránku odkaž.
+- **Přidej jednu větu kontextu**, která z toho dělá zprávu: posun na trhu nebo problém, na který uvedení reaguje. Bez ní se popis produktu čte jako placená inzerce.
+
+### Klíčová slova ve tvaru otázky
+
+Titulky s otázkou („Jak sledovat zmínky o značce v ChatGPT“) lákají, když chceš, aby tě na tuto otázku citovali AI asistenti. Agentury je odmítají. Formulaci otázky dej na stránky, které máš pod kontrolou (FAQ, průvodce, verze v newsroomu), a titulek pro agenturu nech neutrální, ale pořád jmenuj kategorii produktu a platformy.
+
+### Oprava zadržené nebo naplánované zprávy
+
+- **Zadržená zpráva:** uprav text, pak na stránce agentury pro řešení problémů odpověz na každý bod a pošli ji znovu. U EIN to je Resolve Issues, Save Your Answers a pak Submit for Review.
+- **Schválenou, naplánovanou zprávu** jde obvykle vrátit do konceptu, upravit a poslat znovu. Vrací se do fronty ke kontrole, takže si před datem nech pár pracovních dnů.
+- **Po úpravě zkontroluj odkazy v anchor textu.** Odkazy EIN párují přesnou frázi v těle. Když ji přeformuluješ, uprav i anchor text odkazu, jinak odkaz potichu zmizí.
+- **Rozeslanou zprávu už upravit nejde.** Text dotáhni, než odejde první, protože první zprávy nastaví šablonu pro zbytek.
+
+### Ověření účtu
+
+Nové účty u EIN se kontrolují dřív, než jde odeslat jakoukoli zprávu. Jeden účet zdržely dvě věci:
+
+- **Profil musí odpovídat skutečné osobě a firmě:** oficiální název firmy a osobní LinkedIn majitele účtu, ne firemní stránka.
+- **Web musí uvádět fyzickou adresu firmy** v patičce nebo na stránce s kontakty. Adresa registrovaného zástupce (registered agent) stačila. Web jen s e-mailovou adresou účet zdrží, dokud adresa nepřibude. (Firma v ČR musí na webu uvádět sídlo a IČO tak jako tak.)
+
+---
 ## Načasování
 
 - Obvyklá rada zní úterý až čtvrtek, ráno podle východního času USA. Pátečnímu odpoledni se vyhni, pokud zprávu nechceš pohřbít. Pro česká média platí podobně: dopoledne v úterý až čtvrtek.
@@ -130,7 +177,8 @@ Než kdokoli zaplatí, nastav očekávání:
 ## Checklist
 
 - [ ] Je tu konkrétní událost s datem?
-- [ ] Jmenuje titulek firmu a událost?
+- [ ] Jmenuje titulek firmu a událost, bez otázky a bez „Jak na to“?
+- [ ] Je ve třetí osobě, bez „vy“ nebo „my“ mimo citaci a bez výzev typu „Vyzkoušejte“ nebo „Zaregistrujte se“?
 - [ ] Funguje perex samostatně?
 - [ ] Je každé číslo konkrétní a se zdrojem?
 - [ ] Přináší citace důvod nebo názor?

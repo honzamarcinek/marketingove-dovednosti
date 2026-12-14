@@ -2,7 +2,7 @@
 name: content-strategy
 description: "Když uživatel chce plánovat obsah, nebo se ptá, které téma či kus upřednostnit, o čem psát nebo proč články nepřinášejí zákazníky: tematické clustery, redakční kalendáře, obsahové roadmapy navázané na zákazníky a vyhledávání. Pro psaní jednotlivých kusů viz copywriting. Pro SEO audity viz seo-audit. Pro obsah na sociální sítě viz social."
 metadata:
-  version: 2.1.8
+  version: 2.1.9
 ---
 
 # Obsahová strategie

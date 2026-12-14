@@ -2,7 +2,7 @@
 name: ad-creative
 description: "Když chce uživatel napsat nebo posoudit reklamní kreativu, nebo se ptá, kterou reklamu, hook či úhel spustit nebo vypnout: titulky, primární text a varianty pro Google, Meta, LinkedIn a TikTok, nové úhly při únavě kreativy. Testovací hypotézy uvádějí metriku, srovnání a očekávaný směr. Žádné AI obraty typu „není to X, je to Y“. Pro strategii kampaní viz ads. Pro landing page viz copywriting."
 metadata:
-  version: 2.13.5
+  version: 2.13.7
 ---
 
 # Reklamní kreativa
@@ -96,6 +96,7 @@ outputs/         Složky dávek s datem (outputs/YYYY-MM-DD/)
 **Pravidla ukotvení:**
 - Každý koncept cituje svůj zdroj (ze které recenze, vítězné reklamy nebo komentáře vychází)
 - Žádná vymyšlená tvrzení, statistiky ani reference — nikdy
+- Tvrzením je i vizuální směr a poznatek o publiku. Fyzická vlastnost, přiložený předmět, rozměr nebo preference publika („nejčastější námitka je cena“) vychází z produktových faktů, recenzí nebo komentářů, jinak ji napiš jako hypotézu k otestování. Produkt inscenuj jen s tím, co podle zdrojů má
 - Pokud je `inputs/winning-ads/` nebo `inputs/reviews/` prázdné, zastav se a požádej uživatele, aby je před generováním naplnil. Negeneruj jako náhradní řešení neukotvené koncepty.
 - Vstupy stárnou: obnovuj `inputs/winning-ads/`, jak se škálují nové reklamy; `inputs/reviews/` a `inputs/comments/` obnovuj jednou měsíčně
 - V ČR/EU: zákon o ochraně spotřebitele zakazuje falešné a zmanipulované recenze, takže citované recenze musí být skutečné a ověřitelné
@@ -287,6 +288,9 @@ Zaznamenej, co ses naučil a co se testuje:
 - Zkráceným nebo přezdívkovým názvům produktu — v každém poli každého
   konceptu používej přesný název produktu z briefu, pokud zkrácená
   forma není výslovně schválená
+- Přeformulování schváleného CTA — když ho dodá brief nebo značka, každý
+  koncept ho použije znak po znaku. Obměňuj sdělení, vizuál a publikum;
+  CTA obměňuj, jen když zadání chce varianty CTA
 
 ### Testovací hypotézy, které mohou prohrát
 

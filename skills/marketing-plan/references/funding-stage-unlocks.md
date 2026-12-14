@@ -9,6 +9,16 @@ Tento dokument definuje standardní úrovně. Používej je jako orientační bo
 - `growth-patterns.md` — skutečný tvar růstu SaaS podle fází (0–10 tis. $ / 10–100 tis. $ / 100 tis.–1 mil. $+), lineární vs. skokový růst, vrstvení S-křivek
 - `team-and-agency-model.md` — co každá úroveň znamená pro složení týmu, první marketingový nábor a poměr in-house vs. outsourcing
 
+## Obsah
+
+- [Proč fáze financování v marketingovém plánu záleží](#proč-fáze-financování-v-marketingovém-plánu-záleží)
+- [Standardní úrovně](#standardní-úrovně)
+- [Jak použít logiku úrovní v plánu](#jak-použít-logiku-úrovní-v-plánu)
+- [Úpravy podle kategorie klienta](#úpravy-podle-kategorie-klienta)
+- [Detail rozpočtu úrovně 1 (nejčastější výchozí bod)](#detail-rozpočtu-úrovně-1-nejčastější-výchozí-bod)
+- [Kdy upozornit zakladatele na limity úrovně](#kdy-upozornit-zakladatele-na-limity-úrovně)
+- [Případy přeskočení úrovně (stojí za zmínku)](#případy-přeskočení-úrovně-stojí-za-zmínku)
+
 ## Proč fáze financování v marketingovém plánu záleží
 
 Většina marketingových plánů je psaná, jako by rozpočet nebyl omezený. U klientů v rané fázi je to chyba — vznikají seznamy přání místo proveditelných roadmap.

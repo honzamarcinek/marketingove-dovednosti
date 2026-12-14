@@ -2,6 +2,14 @@
 
 Třífázový postup, který vytváří komplexní marketingový plán. SKILL.md je orchestrační vrstva; tady jsou provozní detaily.
 
+## Obsah
+
+- [Fáze 1 — INIT (research + vstupní dotazník)](#fáze-1--init-research--vstupní-dotazník)
+- [Fáze 2 — REVIEW (psaní sekci po sekci)](#fáze-2--review-psaní-sekci-po-sekci)
+- [Fáze 3 — FINALIZE (sestavení + kontrola + publikace)](#fáze-3--finalize-sestavení--kontrola--publikace)
+- [Obnovení plánu](#obnovení-plánu)
+- [Chyby, na které si dát pozor](#chyby-na-které-si-dát-pozor)
+
 ## Fáze 1 — INIT (research + vstupní dotazník)
 
 **Cíl:** Vstoupit do fáze 2 s dostatkem kontextu, abys mohl napsat každou sekci bez hádání.

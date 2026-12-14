@@ -4,6 +4,14 @@ Skill `marketing-ideas` katalogizuje 139 ověřených marketingových taktik. Te
 
 Sekce 12 plánu („Banka taktických nápadů“) používá toto přiřazení jako základ a přidává filtry specifické pro klienta: pravidla brand voice mohou některé nápady vyřadit; fáze financování může posunout čtvrtletí; kategorie klienta může vyloučit další.
 
+## Obsah
+
+- [Jak tento dokument číst](#jak-tento-dokument-číst)
+- [Přiřazení všech 139 nápadů k AARRR](#přiřazení-všech-139-nápadů-k-aarrr)
+- [Jak to použít pro konkrétního klienta](#jak-to-použít-pro-konkrétního-klienta)
+- [Jak tento dokument udržovat](#jak-tento-dokument-udržovat)
+- [Zdroje](#zdroje)
+
 ## Jak tento dokument číst
 
 - **139 unikátních nápadů, 144 záznamů.** Pět nápadů prochází víc fázemi AARRR a objevuje se u každé fáze, které slouží (#79 Doporučení za předběžný přístup, #86 Doživotní licence, #91 Upselly v aplikaci, #114 Moneyball marketing, #117 Produktové soutěže). Každý duplicitní řádek nese poznámku o přesahu.

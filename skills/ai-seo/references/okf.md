@@ -2,6 +2,17 @@
 
 Markdownová specifikace Googlu ve verzi v0.1 pro reprezentaci obsahu webu jako balíčku čitelného pro agenty. Představena na [blogu Google Cloud](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing) 12. 6. 2026 a dodávána jako součást Knowledge Catalogu.
 
+## Obsah
+
+- [Co to je](#co-to-je)
+- [Poctivé rámování](#poctivé-rámování)
+- [Co dnes dělá pro AI vyhledávání](#co-dnes-dělá-pro-ai-vyhledávání)
+- [Kam OKF zapadá ve vrstvách čitelných pro agenty](#kam-okf-zapadá-ve-vrstvách-čitelných-pro-agenty)
+- [Jak ho nasadit](#jak-ho-nasadit)
+- [Hosting a objevování](#hosting-a-objevování)
+- [Kdy to vynechat](#kdy-to-vynechat)
+- [Co sledovat](#co-sledovat)
+
 ## Co to je
 
 OKF je adresář vzájemně prolinkovaných markdownových souborů. Každý soubor má:

@@ -2,7 +2,7 @@
 name: reverse-engineer-marketing
 description: "Když uživatel chce zjistit, jak jiná firma vyrostla a co od ní převzít, nebo se ptá, co a kdy udělal konkurent: datovaný záznam jejích kroků proti návštěvnosti z veřejných dat, archivů, inzerátů, recenzí a jejího funnelu, porovnaný s daty uživatele, zakončený postupy přidělenými dalším skillům. Najde i slabá místa konkurentů. Pro aktuální profil viz competitor-profiling. Pro srovnávací stránky viz competitors."
 metadata:
-  version: 1.2.0
+  version: 1.2.2
 ---
 
 # Reverse engineering marketingu

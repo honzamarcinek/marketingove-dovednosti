@@ -20,13 +20,26 @@ Jakákoli odpověď jakéhokoli typu zastaví u dané osoby všechny ostatní ka
 
 > V ČR/EU: žádost o vyřazení nebo námitku proti zpracování podle GDPR vyřiď neprodleně a trvale (záznam na suppression listu), a pokud se adresát ptá, odkud máš jeho údaje, máš povinnost mu zdroj sdělit.
 
+Odpověď na číslované menu („1“) se počítá jako volba, kterou vybírá. „1“ u možnosti „1: mám zájem, pojďme si promluvit“ ber úplně stejně jako psanou pozitivní odpověď.
+
+## Počítej pozitivní odpovědi, ne všechny
+
+**Pozitivní** je odpověď, která:
+- Říká, že mají zájem
+- Ptá se na cenu nebo podrobnosti
+- Přijímá nabídku (ukázku, rozbor, zkušební verzi)
+- Žádá o hovor
+
+Všechno ostatní pozitivní není: ne, odhlášení, špatná osoba, teď ne, mimo kancelář i nepřátelské reakce. Žádosti o informace se obvykle počítají (ptají se na cenu nebo podrobnosti); námitky a doporučení jiné osoby ne, dokud se nezmění v jednu ze čtyř možností výše.
+
+Řádek pro odhlášení, který žádá o odpověď („odpovězte ‚ne‘ a už se neozvu“), nafukuje míru odpovědí. V jednom čtvrtletí bylo asi 15 z 22 lidských odpovědí ne, odhlášení nebo špatná osoba. Řádek pro odhlášení nech, vyžaduje ho zákon a poskytovatelé pošty ho odměňují, ale vykazuj pozitivní odpovědi a domluvené hovory, ne odpovědi celkem. Jak se promítají do rozhodnutí o kampani, najdeš v [readout-and-sample-size.md](readout-and-sample-size.md).
 ## Rychlost
 
-Na pozitivní odpovědi reaguj během pracovní doby do pár minut. Výzkum za slavnými násobiči „rychlosti reakce na lead“ je starý (2007–2011), ale směr platí. Zájem rychle vyprchává a adresát, který odpověděl tobě, často odpověděl i jiným. Pozitivní odpovědi okamžitě směruj na člověka (notifikace do Slacku nebo na telefon) a zajisti, aby za ně v každé pracovní hodině někdo odpovídal.
+Na pozitivní odpovědi reaguj během pracovní doby do pár minut a hned v té první odpovědi směřuj k hovoru se dvěma navrženými termíny (viz Domlouvání schůzek). Výzkum za slavnými násobiči „rychlosti reakce na lead“ je starý (2007–2011), ale směr platí. Zájem rychle vyprchává a adresát, který odpověděl tobě, často odpověděl i jiným. Pozitivní odpovědi okamžitě směruj na člověka (notifikace do Slacku nebo na telefon) a zajisti, aby za ně v každé pracovní hodině někdo odpovídal.
 
 ## Domlouvání schůzek
 
-- **Navrhni dva konkrétní termíny** v jejich časovém pásmu a jako zálohu přidej odkaz na rezervaci („nebo si vyberte libovolný čas tady“). Dvě konkrétní možnosti přinesou rychlejší „ano“ než samotný odkaz, který může působit jako domácí úkol.
+- **Navrhni dva konkrétní termíny** v jejich časovém pásmu, a to jen podle skutečného kalendáře odesílatele nebo výslovně uvedené dostupnosti, a jako zálohu přidej jeho skutečný odkaz na rezervaci („nebo si vyberte libovolný čas tady“). Dvě konkrétní možnosti přinesou rychlejší „ano“ než samotný odkaz, který může působit jako domácí úkol. Když nemáš přístup ke kalendáři ani uvedenou dostupnost, termíny ani odkazy si nevymýšlej — vlož zřetelné zástupné texty, nebo se před odesláním zeptej odesílatele.
 - **Pozvánku do kalendáře pošli okamžitě**, jakmile si vyberou, s jednořádkovou agendou.
 - **Den předem potvrď** s něčím užitečným: agendou, relevantní případovou studií nebo (u agentury) rozborem, o kterém budete mluvit. Podklady předem zvyšují účast.
 - **Hodinu předem připomeň**, e-mailem, nebo SMS jen tehdy, pokud se zprávami souhlasili.
@@ -64,4 +77,4 @@ Než agent cokoli odešle sám, ověř, že každé tvrzení v návrhu odpovíd�
 
 ## Zaznamenej to
 
-U kontaktu v CRM zaznamenej: typ odpovědi, datum, sekvenci a krok, který ji vyvolal, signál a kanál a výsledek. Právě to umožňuje týdenní revizi sekvencí (smyčka sequence-retro ve skillu marketing-loops) a odpovídá to modelu fází outboundu ve skillu revops.
+U kontaktu v CRM zaznamenej: typ odpovědi, zda je pozitivní, datum, kampaň, pozici varianty a krok, který ji vyvolal, signál a kanál a výsledek. Pozitivní odpovědi a hovory sčítej do evidence kampaní (viz [experiment-design.md](experiment-design.md)). Právě to umožňuje týdenní revizi sekvencí (smyčka sequence-retro ve skillu marketing-loops) a odpovídá to modelu fází outboundu ve skillu revops.

@@ -59,7 +59,7 @@ Závažnost váž i podle expozice: střední chyba, která se objevuje v každ�
 Odpověď je až důsledkem toho, co model načetl nebo se naučil. Přepsání copy na homepage málokdy opraví tvrzení, které pochází ze zastaralé recenze třetí strany.
 
 1. **Dohledej ho.** Vyhledej znění tvrzení, zkontroluj, které zdroje vyhledávač u té odpovědi citoval, a najdi stránku, kde chybný fakt žije.
-2. **Oprav vlastní zdroje.** Správný fakt jasně uveď na stránce, která ho má vlastnit, i s datem: stránka s ceníkem, dokumentace, changelog, srovnávací stránka, centrum nápovědy. Zastaralou stránku odstraň nebo přesměruj. Aktualizuj feedy a strukturovaná data, která nesou stejný fakt.
+2. **Oprav vlastní zdroje.** Správný fakt jasně uveď na stránce, která ho má vlastnit, i s datem: stránka s ceníkem, dokumentace, changelog, srovnávací stránka, centrum nápovědy. Zastaralou stránku odstraň nebo přesměruj. Aktualizuj feedy a strukturovaná data, která nesou stejný fakt. Pokud si tvé vlastní stránky odporují, vyřeš nejdřív to pomocí kontroly v [fact-consistency.md](fact-consistency.md).
 3. **Oprav své profily.** Zastaralou verzi často drží G2, Capterra, marketplaces aplikací, Crunchbase, LinkedIn a katalogy partnerů (v ČR i Firmy.cz, Heureka a Zboží.cz).
 4. **Třetí strany žádej jen o faktické opravy.** Pošli vydavateli správný fakt a zdroj. Nežádej je, aby odstranili oprávněnou kritiku.
 5. **Otestuj znovu** stejné prompty po stanoveném období pozorování (4–8 týdnů je rozumný výchozí bod), s několika kontrolovanými variantami. Reportuj pohyb v čase; jeden čistý běh nedokazuje nic.

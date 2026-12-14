@@ -41,6 +41,18 @@ Každý follow-up musí obstát samostatně a zároveň směřovat k cíli. Nikd
 
 Přidej jen **jednu novou hodnotovou nabídku na e-mail** (SalesBread). To přirozeně vynucuje různé úhly.
 
+### Když máš víc kroků než důkazů
+
+Důkaz v rámci jedné sekvence neopakuj. Čtenář, který v e-mailu 1 a 4 narazí na stejnou případovou studii, se dozví, že nic jiného nemáš.
+
+Při třech důkazech a pěti krocích nesou zbylé kroky jiný druh hodnoty:
+
+- Jak to funguje, v jedné větě
+- Otázka na jejich současné řešení, na kterou se dá odpovědět jedním řádkem
+- Zdroj, který je užitečný, ať odpoví, nebo ne
+- Rozlučka
+
+Platí to pro každou sekvenci, kterou píšeš, i pro sekvenci každého segmentu, když jich píšeš víc.
 ## Rozlučkový e-mail
 
 Využívá averzi ke ztrátě — odstraňuje tlak a zároveň vytváří vzácnost tím, že se stahuje. Close.com uvádí u rozlučkových e-mailů studeným kontaktům **10–15% míru odpovědí**.

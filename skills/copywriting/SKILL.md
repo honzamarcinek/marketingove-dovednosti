@@ -2,7 +2,7 @@
 name: copywriting
 description: "Když uživatel chce napsat nebo přepsat copy stránky (homepage, landing page, ceník, funkce), nebo se ptá, jakým titulkem, slibem či sdělením začít. Nejdřív diagnostikuje vstup (prázdné zadání, skutečný hlas, nebo bodová úprava) a mění jen to, co je třeba. Tvrzení musí jít doložit; odmítnuté tvrzení uvede důkaz, který by ho odemkl. Žádné AI stopy jako „nejde o X, ale o Y“. Pro editaci viz copy-editing. Pro e-maily viz emails. Pro nabídku viz offers."
 metadata:
-  version: 2.3.6
+  version: 2.4.1
 ---
 
 # Copywriting
@@ -107,6 +107,14 @@ písemné záruční podmínky, certifikát, citovatelnou studii nebo dataset.
 Odmítnuté tvrzení s cestou k odemčení je pro klienta úkol;
 bez ní je to slepá ulička.
 
+Čtyři cesty, kterými se nepodložené tvrzení vrací do textu:
+
+- **Z faktu vypadla podmínka.** Z „Až 40% sleva na roční tarify“ se v titulku nesmí stát „Až 40% sleva“ s podmínkou v poznámce pod čarou. Titulek se čte samostatně. Škrtání vaty („téměř“, „velmi“) nikdy neznamená škrtnout podmínku, která k faktu patří.
+- **Důsledek podaný jako fakt.** „Synchronizuje každou hodinu“ nedokládá „vždy aktuální“. „SOC 2 Type II“ nedokládá „zabezpečení na úrovni banky“. Piš, co říká zdroj. Totéž platí pro absolutní výrazy („každý“, „vždy“, „nula“): potřebují zdroj, který je výslovně uvádí.
+- **Změkčená verze odmítnutého tvrzení.** Počet recenzí, který nemůžeš doložit, se nevrací jako „důvěřuje nám mnoho zákazníků“ a záruka jako „obvykle u vás rychle“. Pokud věta funguje jen proto, že si čtenář odmítnuté tvrzení domyslí, je to odmítnuté tvrzení.
+- **Kvalifikace, kterou nikdo nedodal.** „Licencovaný“, „certifikovaný“, „expert“ a „vyškolený“ jsou tvrzení o lidech. Když ve zdroji žádná kvalifikace není, popiš, co služba dělá, a vynech, kdo ji dělá.
+
+Zdůvodnění nebo poznámka k textu podléhá stejnému standardu jako text, který vysvětluje.
 V ČR navíc platí zákon o ochraně spotřebitele: zavádějící tvrzení, falešné recenze nebo slevy bez skutečné referenční ceny (nejnižší cena za 30 dní před slevou) jsou nekalá obchodní praktika.
 
 ---
@@ -193,6 +201,10 @@ Slovní hříčky a vtip dělají copy zapamatovatelným, když sedí ke značce
 
 ### Nad ohybem stránky
 
+**Nadtitulek (eyebrow, nepovinný)**
+- Jeden krátký řádek nad H1, který pojmenuje kategorii a publikum: „Software pro affiliate a doporučovací programy pro SaaS“
+- Odpovídá na otázku „co to je?“, takže titulek má volné ruce nést slib
+- 3–7 slov, žádný slogan, žádný druhý titulek
 **Titulek**
 - Tvoje jediné nejdůležitější sdělení
 - Komunikuje hlavní hodnotovou nabídku
@@ -232,6 +244,15 @@ Slovní hříčky a vtip dělají copy zapamatovatelným, když sedí ke značce
 
 **Detailní typy sekcí a šablony stránek**: viz [references/copy-frameworks.md](references/copy-frameworks.md)
 
+### Nadtitulky (eyebrows)
+
+Nadtitulek patří na stránku jen na dvě místa:
+
+1. **Nad H1 v hero sekci**, kde pojmenovává kategorii a publikum (viz Nad ohybem stránky).
+2. **Do sekcí o funkcích**, kde je nadtitulkem název funkce („Automatické výplaty“) a titulek pod ním říká její přínos, výsledek nebo hodnotu („Partneři dostanou zaplaceno, aniž byste schvalovali každou dávku“).
+
+Všude jinde stojí nadpis samostatně. Nadtitulky nad každou sekcí („JAK TO FUNGUJE“, „CENÍK“, „PROČ MY“) jsou šablonový zvyk a působí jako AI. Nadtitulek piš běžnou velikostí písmen; jestli se zobrazí verzálkami, je rozhodnutí designu značky.
+
 ---
 
 ## Zásady pro text CTA
@@ -255,6 +276,17 @@ Příklady:
 
 V češtině funguje u tlačítek infinitiv („Vyzkoušet zdarma“) i rozkazovací způsob („Vyzkoušejte zdarma“). Drž jeden styl napříč webem a hlídej délku, česká slova bývají delší než anglická.
 
+### Na stránce, kterou stavíš, CTA funguje
+
+Když je výstupem hotová stránka (HTML, komponenta, šablona), je hlavní CTA prvek, který návštěvník skutečně může použít: odkaz na cíl z briefu nebo od značky (URL, případně `tel:` / `mailto:`, pokud je dodal brief) nebo vlastní odesílací tlačítko formuláře. Zástupný text (`#`, `example.com`, „doplnit“) není cíl.
+
+Když cíl nikdo nedodal:
+
+- Odkaž CTA na sekci, kterou stránka už má, třeba na závěrečnou sekci s dalším krokem, a CTA tam zopakuj
+- Ponech pole formuláře, odesílací tlačítko i `method="post"` a neskriptuj falešné potvrzení o odeslání
+- V komentáři v kódu nebo v předávací poznámce, kde to návštěvník neuvidí, napiš majiteli, který odkaz nebo `action` formuláře má vyměnit
+
+Nikdy neodevzdávej CTA deaktivované ani vedle textu, že akce není dostupná, jen proto, že ti chybí URL. Omezení, které uvádí brief (datum, region, čekací listina), je fakt a zůstává u CTA. Chybějící URL je poznámka pro majitele a nikdy důvod si nějakou vymyslet.
 ---
 
 ## Pokyny pro konkrétní stránky
@@ -316,6 +348,7 @@ Drž konzistenci, ale přizpůsob intenzitu:
 
 U bodové úpravy (situace C) vrať jen změněné věty a ke každé jednořádkový důvod. Anotace a alternativy níže vynech, pokud o ně nežádají.
 
+Když zadání určuje formu výstupu (jen kompletní HTML dokument, přesně tyto sekce, tabulka s daným počtem řádků), dodej tuto formu a nic jiného. HTML dokument začíná `<!DOCTYPE html>` a končí `</html>`, bez ohraničení kódu, úvodu nebo komentáře kolem. Cokoli dalšího potřebuješ sdělit, patří dovnitř výstupu nebo do samostatné zprávy.
 Když píšeš copy stránky, dodej:
 
 ### Copy stránky

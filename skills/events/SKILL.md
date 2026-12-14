@@ -2,7 +2,7 @@
 name: events
 description: "Když chce uživatel plánovat, pořádat nebo sponzorovat akce či na nich vystupovat, nebo se ptá, zda se akce nebo stánek vyplatí: webináře, konference, stánky, meetupy, účast registrovaných a follow-up do pipeline. Pro uvedení na trh viz launch. Pro společné webináře viz co-marketing. Pro komunitní programy viz community-marketing. Pro podcasty viz public-relations. Pro e-maily k akcím viz emails."
 metadata:
-  version: 1.0.4
+  version: 1.0.5
 ---
 
 # Event marketing
@@ -79,6 +79,7 @@ Dvě pravidla pořádání, která jsou důležitější než volba formátu:
 - **Téma je cílení.** „Stav [kategorie] 2026“ přitáhne tvůj ICP; „Vše o [tvůj produkt]“ přitáhne jen stávající zákazníky. Vybírej témata, na která by tvůj kupující přišel, i kdyby nikdy nekoupil.
 - **Opakované porazí jednorázové.** Měsíční webinář nebo čtvrtletní večeře se zúročují — roste publikum, propagační svaly i knihovna obsahu. Jedna velká akce vyprchá.
 
+**Řečníci, účastníci a sponzoři jako propagátoři.** Každý z nich může akci oznámit síti, kterou si nekoupíš. Udělej z toho práci na dvě minuty: karta s jejich fotkou a údaji o akci a k ní navržený příspěvek, odeslané ve chvíli, kdy potvrdí účast nebo se zaregistrují. Pro pár řečníků to zdarma zvládne šablona v grafickém nástroji (Canva, Figma) a e-mail.
 ## Účast (bez stánku, bez pódia)
 
 Postup s nulovým rozpočtem, a často s nejlepším ROI v celé budově:

@@ -6,6 +6,21 @@ Každý plán potřebuje sekci o měření, která týmu řekne, jak poznat, že
 - `growth-patterns.md` — růstová trajektorie VC 3-3-2-2-2 (3× v letech 1–2, 2× v letech 3–7 od 1 mil. $ ARR) a fáze růstu SaaS, ve které firma je (0–10 tis. $ / 10–100 tis. $ / 100 tis.–1 mil. $+)
 - `budget-planning.md` — výpočet CAC (blended, ne jen z placených kanálů) a realita prognóz (prognózy pod 100 mil. $ ARR jsou kvalifikované odhady, ne přesné předpovědi)
 
+## Obsah
+
+- [Princip north-star metriky](#princip-north-star-metriky)
+- [Vzorce north-star metrik podle byznys modelu](#vzorce-north-star-metrik-podle-byznys-modelu)
+- [Předstihové ukazatele podle fáze AARRR](#předstihové-ukazatele-podle-fáze-aarrr)
+- [Rytmus revizí](#rytmus-revizí)
+- [Stanovení cílů KPI](#stanovení-cílů-kpi)
+- [Ukotvení vůči růstové trajektorii VC](#ukotvení-vůči-růstové-trajektorii-vc)
+- [Realita prognóz](#realita-prognóz)
+- [Kritéria pro ukončení](#kritéria-pro-ukončení)
+- [Ochranné metriky (guardrails)](#ochranné-metriky-guardrails)
+- [Mapování datových zdrojů](#mapování-datových-zdrojů)
+- [Když data nejsou napojená](#když-data-nejsou-napojená)
+- [Rytmus reportingu + automatizace](#rytmus-reportingu--automatizace)
+
 ## Princip north-star metriky
 
 North-star je jedna metrika, která na nejvyšší úrovni zachycuje tezi byznys modelu. Měla by:

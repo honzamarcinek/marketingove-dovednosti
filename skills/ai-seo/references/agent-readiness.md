@@ -13,6 +13,13 @@ Konkrétně pro vývojářskou dokumentaci hodnotí **Agent Score** od Fernu web
 
 Jeden z nich spusť před a po jakékoli práci na připravenosti na agenty — skóre je sdílitelný výstup a neúspěšné kontroly jsou tvůj seznam úkolů. (Všechno jsou to nástroje dodavatelů s produktem za zády; hodnotu mají *kontroly*, ne prodejní řeči.)
 
+## Obsah
+
+- [Standard AgentReady](#standard-agentready)
+- [Tři otázky](#tři-otázky)
+- [Nově vznikající: weby, kde agenti jednají, ne jen čtou](#nově-vznikající-weby-kde-agenti-jednají-ne-jen-čtou)
+- [Volatilita zdrojů citací (proč diverzifikovat)](#volatilita-zdrojů-citací-proč-diverzifikovat)
+
 ## Standard AgentReady
 
 [AgentReady.org](https://agentready.org) (spuštěno 21. října 2026) je otevřená specifikace toho, co má produkt implementovat, aby ho agenti mohli používat. Vede ji Ora se skupinou spolupracovníků, mezi které patří Vercel, Stripe a Google (aktuální seznam na webu). Řadí postupy tak, jak agenti na web narážejí — **najít → přečíst → jednat** — a každému dává stabilní ID a sílu:

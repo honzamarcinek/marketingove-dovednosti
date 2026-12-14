@@ -45,11 +45,12 @@ Kompletní limity znaků, požadavky na formáty a osvědčené postupy pro kaž
 
 | Prvek | Limit znaků | Poznámka |
 |-------|-------------|----------|
-| Titulek | 30 znaků (5 povinných) | Krátké titulky pro různá umístění |
-| Dlouhý titulek | 90 znaků (5 povinných) | Používá se v obsahové síti, videu, Discover |
-| Popis | 90 znaků (1 povinný, max. 5) | Doprovází různé formáty reklam |
+| Titulek | 30 znaků (min. 3, max. 15) | Krátké titulky pro různá umístění; aspoň jeden do 15 znaků |
+| Dlouhý titulek | 90 znaků (min. 1, max. 5) | Používá se v obsahové síti, videu, Discover |
+| Popis | 90 znaků (min. 2, max. 5) | Doprovází různé formáty reklam |
 | Název firmy | 25 znaků | Povinné |
 
+Minima jsou to, co Google vyžaduje pro publikování skupiny podkladů bez feedu z Merchant Center. Kvůli síle reklamy doporučuje víc: 11+ titulků, 2+ dlouhé titulky, 4+ popisy ([specifikace Performance Max](https://support.google.com/google-ads/answer/17091269)).
 ### Reklamy v obsahové síti (Display)
 
 | Prvek | Limit znaků |

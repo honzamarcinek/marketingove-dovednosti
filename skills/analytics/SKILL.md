@@ -2,7 +2,7 @@
 name: analytics
 description: "Když chce uživatel nastavit nebo auditovat analytiku, ptá se, zda je metrika či číslo spočítané správně, co měřit nebo jak pojmenovat události: tracking plány, GA4, GTM, Mixpanel, PostHog, UTM, souhlas s cookies. Poměrové metriky děl jen za shodná uzavřená období, nikdy útratu za celé období výsledky za část. Pro konverze v reklamních systémech viz conversion-tracking. Pro atribuci a platformy, které si přivlastňují zásluhy, viz attribution. Pro testy viz ab-testing."
 metadata:
-  version: 2.3.0
+  version: 2.3.2
 ---
 
 # Analytické měření
@@ -69,6 +69,20 @@ Než začneš implementovat měření, zjisti:
   uvádí — cíl launche, publikum, tržby nebo positioning — ne jen z toho, co je
   provozně nejjednodušší. U každé možnosti uveď, kterému stanovenému cíli
   slouží a čeho se vzdává.
+
+### 8. Zjištění jsou pozorovaná, příčiny jsou hypotézy
+- Zjištění je něco, na co lze ukázat: odkaz, tag, spouštěč, nastavení nebo
+  řádek, který porušuje zdokumentovaný standard. Uveď ho i s umístěním a se
+  standardem, který porušuje.
+- Symptom, který by závada vysvětlovala (propad, rozdíl mezi dvěma nástroji,
+  počet, který nesedí), je hypotéza, dokud data neukážou mechanismus. Piš
+  „odpovídá tomu“ nebo „vysvětlovalo by to“ a pojmenuj, co by to potvrdilo:
+  období k porovnání, tag ke spuštění v režimu ladění, report ke stažení.
+- V pořádku je jen to, co splňuje všechny zdokumentované standardy včetně
+  každého seznamu povolených hodnot. `utm_source`, který má správný tvar, ale
+  není na povoleném seznamu, neprošel. Kontroluj položky proti standardům
+  jako matici, při víc než hrstce položek skriptem, a cokoli, co je „v pořádku,
+  s poznámkou“, přesuň mezi zjištění.
 
 ---
 
@@ -301,6 +315,8 @@ Do pohledu zahrň zdroj, data kohorty, navazující okno, návštěvníky, kupuj
 - [ ] Konverze se zaznamenávají správně
 - [ ] Neunikají žádné osobní údaje
 - [ ] Před udělením souhlasu se nenastavují analytické ani reklamní cookies a po odmítnutí se nespouštějí značky, které souhlas vyžadují
+
+**Když některá kontrola neprojde, před odevzdáním se vrať zpět:** oprav tag, spouštěč nebo push do data layer (kde hledat, uvádějí Časté problémy níže), pak se vrať k Testovacím nástrojům a událost znovu otestuj v režimu náhledu GTM a v GA4 DebugView. Po opravě projdi celý seznam znovu, protože změna spouštěče může jinde vytvořit duplicity. Když název události nebo vlastnost neodpovídá plánu měření, oprav ho nejdřív podle konvencí pojmenování událostí. Nepublikuj kontejner ani nepředávej plán s neprošlou položkou; kontroly, které jsi nemohl provést, uveď jako neověřené.
 
 ### Časté problémy
 

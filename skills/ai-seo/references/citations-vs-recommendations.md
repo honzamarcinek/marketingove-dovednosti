@@ -4,6 +4,15 @@ Být citován AI vyhledávačem a být jím doporučen jsou **dva různé výsle
 
 Poznámka ke zdrojům: analýza a data v této referenci vycházejí ze studie Lily Ray (Amsive) z roku 2026 o B2B dotazech „best [category] software“, z behaviorálních studií Scrunch a SimilarWeb a z komentářů Johna-Henryho Schercka (Growth Plays). Taxonomie mixu citací a rozhodovací pravidla jsou převzaté (přeformulované a přestrukturované) ze skillu ai-citation-mix-strategist od Profound pod licencí MIT, uvedeno.
 
+## Obsah
+
+- [Žebříček viditelnosti](#žebříček-viditelnosti)
+- [Riziko sebepropagačních listiclů](#riziko-sebepropagačních-listiclů)
+- [Co získává doporučení](#co-získává-doporučení)
+- [Čtení mixu citací před výběrem kanálů](#čtení-mixu-citací-před-výběrem-kanálů)
+- [Jakou hodnotu má doporučení](#jakou-hodnotu-má-doporučení)
+- [Jak to použít](#jak-to-použít)
+
 ---
 
 ## Žebříček viditelnosti

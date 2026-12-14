@@ -4,6 +4,20 @@ Marketingový operační stack (sekce 11 každého plánu) popisuje, *co* se dě
 
 Výňatek a adaptace z knihy *Founding Marketing* od Coreyho Hainese.
 
+## Obsah
+
+- [Princip](#princip)
+- [Co zůstává ve firmě](#co-zůstává-ve-firmě)
+- [Co lze bezpečně outsourcovat](#co-lze-bezpečně-outsourcovat)
+- [Tři hlavní funkce](#tři-hlavní-funkce)
+- [První marketingový nábor](#první-marketingový-nábor)
+- [Marketingový motor — tři součásti](#marketingový-motor--tři-součásti)
+- [Spolupráce s agenturami — rámec výběru](#spolupráce-s-agenturami--rámec-výběru)
+- [Jak nastavit agentury k úspěchu](#jak-nastavit-agentury-k-úspěchu)
+- [Škálování modelu podle fáze](#škálování-modelu-podle-fáze)
+- [Jak to ovlivňuje plán](#jak-to-ovlivňuje-plán)
+- [Provozní mantinely](#provozní-mantinely)
+
 ## Princip
 
 **Strategie patří do firmy. Exekuci lze — a často se má — outsourcovat.**

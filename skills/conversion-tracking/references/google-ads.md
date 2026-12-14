@@ -155,6 +155,100 @@ U čehokoli, co se po nastavení pokazí (stavy zaseknuté na Unverified, data u
 
 (V ČR běží vedle Google Ads často i Sklik od Seznamu. Ten má vlastní konverzní a retargetingový kód a vlastní pravidla souhlasu; stejný detekční snippet a dataLayer událost se dají použít i pro jeho konverzní tag.)
 
+## Konverze z hovorů: nastavení od nuly
+
+Řízené nastavení pro firmy, kterým zákazníci hlavně volají a které používají Google Ads. Pokrývá výběr správného typu konverze z hovoru a zapojení dvou vlastních cest Googlu (**Calls from ads** a **Website call conversions**). Nastavení formulářů a rezervací je v části A výše; offline nahrávání z CRM a ze záznamů hovorů je v části B, kategorie G, a v `server-side.md`.
+
+V ČR si nejdřív ověř v aktuální nápovědě Google Ads, zda jsou pro zemi účtu dostupná přesměrovací čísla Googlu. Když nejsou, obě vlastní cesty odpadají a zůstává klik na `tel:`, call tracker třetí strany nebo offline import hovorů. Nahrávání hovorů a přiřazování volajícího ke kliknutí je zpracování osobních údajů: potřebuje právní titul podle GDPR, informování volajícího a u identifikátorů z kliknutí také souhlas s cookies.
+
+### Vyber správnou cestu pro konverze z hovorů
+
+Firmy postavené na telefonátech mají pět různých možností. Vybírej podle toho, na co mají Google Ads skutečně optimalizovat, a u každé jasně řekni, co měří:
+
+| Možnost | Co počítá | Cena a rozsah | Kdy ji použít |
+|---|---|---|---|
+| **Klik na `tel:` (`phone_click`)** | Klepnutí nebo kliknutí na odkazy `tel:` na webu | Zdarma, v prohlížeči, funguje v každé zemi | Základ, když nejsou k dispozici přesměrovací čísla ani call tracker, nebo jako **sekundární** (Secondary) signál záměru. **Neměří přijaté hovory** |
+| **Calls from ads** (přesměrovací číslo Googlu u podkladů reklam) | Hovory přímo z podkladů s voláním, podkladů s adresou nebo volacích reklam, které splní minimální délku | Zdarma v Google Ads (jen ve způsobilých zemích); jen návštěvnost z Google Ads | Zapni vždy, když používáš podklady s voláním nebo s adresou, aby se vedle hovorů z webu měřily i hovory z výsledků vyhledávání |
+| **Website call conversions** (výměna čísla Googlem) | Hovory na dynamicky vyměněné přesměrovací číslo Googlu po kliknutí na reklamu Google, které splní minimální délku | Zdarma v Google Ads (jen ve způsobilých zemích); jen návštěvnost z Google Ads; jen čísla v prostém textu | Výchozí bezplatná cesta k přijatým hovorům pro lokální firmy, které používají jen Google Ads a mají vhodný web |
+| **Call tracker třetí strany** (CallRail, CallTrackingMetrics, Invoca, WhatConverts) | Přijaté hovory, nahrávky, délku a kvalifikaci napříč Google Ads, Metou, organikou i přímou návštěvností pomocí dynamického vkládání čísel (DNI) | Placený měsíční tarif plus čísla a minuty | Když záleží na atribuci mimo Google, na nahrávkách, na IVR/whisper nebo na regionech bez přesměrovacích čísel Googlu |
+| **Offline import přijatých nebo domluvených hovorů** | Kvalifikované hovory, domluvené zakázky nebo uzavřené obchody poslané zpět z CRM nebo záznamu hovorů | 0 USD přes Google Data Manager API (nebo placené synchronizační nástroje v `server-side.md`); potřebuje `gclid` nebo normalizovaný telefon/e-mail leadu. Vlastní import Googlu **Calls via uploads** páruje podle čísla volajícího a času začátku hovoru (potřebuje přesměrovací čísla Googlu, ne gclid) a v kategorii **Phone call lead** není dostupný | Když má bidding optimalizovat na domluvené nebo kvalifikované hovory místo každého 60sekundového zazvonění, nebo ve dvojici s trackerem třetí strany |
+
+**Pravidla pro `../assets/snippets/phone-click.js` (detektor kliků na `tel:`):**
+- `phone-click.js` měří **záměr zavolat** (někdo klepl nebo klikl na odkaz `tel:`), ne přijatý hovor. Hlavně na počítači mnoho kliků nikdy nic nevytočí; na mobilu mohou návštěvníci klepnout a hovor zrušit.
+- `phone-click.js` použij přes `../assets/gtm-recipes/README.md` (`build_recipe.py --tool phone-click --send google-ads --conversion-id {id} --conversion-label {label}`) nebo tok cest A/B z části A, když není k dispozici cesta s přesměrovacím číslem ani call trackerem, a uživateli jasně řekni, že počítá záměr, ne přijaté hovory. (Pozor na pravidlo o osobních údajích v `../assets/snippets/README.md`: pokud stránka ukazuje čísla obchodníků specifická pro návštěvníka, vynech z pushe `phone_number` a `link_text`.)
+- **Když spustíš skutečné měření hovorů, nahraď ho nebo mu sniž váhu.** Jakmile jsou pro totéž číslo aktivní Website call conversions, tracker třetí strany nebo offline importy hovorů, odstraň akci pro klik na `tel:` nebo ji přepni na **Secondary**, aby Smart Bidding nepočítal jednoho volajícího dvakrát (jednou za klepnutí a jednou za hovor).
+- **Calls from ads a Website call conversions používej společně.** Pokrývají různá místa (vytočení z reklamy a vytočení na webu) a nepřekrývají se.
+
+### Než začneš (konverze z hovorů)
+
+Než sáhneš na tagy, zkontroluj duplicity a konflikty:
+1. Ve zdrojovém kódu stránky a v GTM kontejneru hledej stávající tagy `AW-`, snippety `phone_conversion_number`, GTM tagy „Google Ads Calls from Website Conversion“ a jakýkoli DNI skript třetí strany (CallRail, CallTrackingMetrics, Invoca, WhatConverts apod.). Nikdy nespouštěj dva skripty na výměnu čísla nad stejným zobrazeným číslem.
+2. V **Goals > Conversions > Summary** zkontroluj stávající akce typu Phone calls nebo primární akci pro klik na `tel:`, abys nevytvořil duplicitní primární cíl.
+3. Ověř, že je firma v zemi, kde jsou přesměrovací čísla Googlu dostupná, a opiš si telefonní číslo přesně tak, jak je na webu zobrazené (hlavička, patička, hero sekce a stránka s kontakty).
+
+### Cesta 1: Calls from ads (podklady s voláním a s adresou na úrovni reklam)
+
+Cílový stav: na úrovni účtu je zapnutý Call reporting a jediná primární akce „Calls from ads“ odfiltruje krátké omyly. Kód na webu není potřeba.
+
+**Krok 1 – Zapni Call reporting na úrovni účtu**
+- **Cíl.** Umožnit Google Ads přidělovat přesměrovací čísla Googlu podkladům s voláním, podkladům s adresou a volacím reklamám, aby mohl měřit délku hovoru.
+- **Udělej tohle.** Požádej uživatele, aby se přihlásil do Google Ads, klikl na ikonu **Admin**, otevřel **Account settings**, rozbalil **Call reporting**, nastavil ho na **On** a klikl na **Save**. Ať potvrdí, že **Call reporting** zůstal na **On**, a poznamená si zemi firmy.
+- **Očekávej.** Call reporting je v Account settings zobrazený jako **On**.
+- **Při chybě.** Pokud Call reporting není dostupný nebo cílová země přesměrovací čísla Googlu nepodporuje, Google délku hovorů z reklam měřit nemůže. Místo toho použij `phone-click.js` pro záměr u `tel:` na webu, call tracker třetí strany nebo offline importy hovorů.
+
+**Krok 2 – Vytvoř nebo ověř konverzní akci Calls from ads**
+- **Cíl.** Mít jednu povolenou konverzní akci, která měří hovory z reklam s vhodnou minimální délkou.
+- **Udělej tohle.** Požádej uživatele, aby otevřel **Goals** > **Conversions** > **Summary**. Nejdřív zkontrolujte, zda už aktivní akce „Calls from ads“ neexistuje. Pokud ne, klikne na **+ Create conversion action**, zvolí **Conversions from phone calls**, vybere kategorii, klikne na **+ Create conversion** a zvolí **Calls from ads**. Kategorii nastaví na **Phone call lead** (nebo **Contact**), akci jasně pojmenuje (například `Calls from ads (60s+)`), **Count** nastaví na **One**, **Call length** na minimum sekund, které odpovídá skutečné poptávce (výchozích **60** sekund; na 30 s zkrať, jen když se rychlé rezervace vyřídí dřív, u kategorií s velkým šumem zvyš na 90–120 s), **Primary** zvolí, pokud má bidding optimalizovat na hovory, a uloží. Ať ti nahlásí **Status**, nastavení **Primary/Secondary** a **Call length**.
+- **Očekávej.** Akce se v Summary zobrazí jako Enabled (u Calls from ads se žádný krok s nastavením tagu na webu nezobrazuje).
+- **Při chybě.** Pokud už výchozí akce Calls from ads existuje, uprav její nastavení místo vytváření druhé. Ověř, že kampaně s podklady s voláním nebo s adresou mají tento konverzní cíl zahrnutý (ne vlastní cíl, který ho vylučuje).
+
+### Cesta 2: Website call conversions (výměna čísla na webu)
+
+Cílový stav: návštěvníci z reklamy Google vidí na webu dynamicky vyměněné přesměrovací číslo Googlu a hovory, které splní minimální délku, se zaznamenají do Google Ads. Uživatel udělá krok 1 v Google Ads a nahlásí zpět 3 hodnoty (Conversion ID, Conversion Label, přesné zobrazené telefonní číslo); kroky 2 a 3 udělá agent nebo uživatel.
+
+**Krok 1 – Vytvoř v Google Ads konverzní akci pro hovory z webu**
+- **Cíl.** Vytvořit konverzní akci a získat Conversion ID, Conversion Label a přesné zobrazené telefonní číslo.
+- **Udělej tohle.** Ověř, že **Call reporting** je **On** (cesta 1, krok 1). Pak požádej uživatele, aby šel do **Goals** > **Conversions** > **Summary**, klikl na **+ Create conversion action**, zvolil **Conversions from phone calls**, vybral kategorii, klikl na **+ Create conversion**, zvolil **Calls from website visits** a vybral **Someone calls a number shown on my website**. Tato akce potřebuje také **podklad s voláním** (call asset) připojený na úrovni účtu, kampaně nebo reklamní sestavy. Nastaví kategorii (**Phone call lead** nebo **Contact**), název (například `Website calls (60s+)`), **Count** na **One**, **Call length** (výchozích **60** sekund) a zadá **Phone number** a **Destination number** shodné s firemním číslem na webu. Uloží, sjede na **Tag setup**, otevře **Use Google Tag Manager** (nebo **Install the tag yourself**) a nahlásí zpět:
+  1. **Conversion ID** (číslice za `AW-`)
+  2. **Conversion Label**
+  3. Přesný **řetězec zobrazeného telefonního čísla** na webu (formát, mezery, závorky, pomlčky)
+- **Očekávej.** Nová akce je v Summary se stavem **Unverified**, dokud se tag na webu nespustí.
+- **Při chybě.** Pokud **Calls from website visits** nemůže použít přesměrovací číslo, zkontroluj, že je Call reporting zapnutý a země podporovaná. Výchozí tag měří **jedno číslo na stránku**. Pokud stránka ukazuje několik čísel (podle poboček), nainstaluj tag ručně s jednou konfigurací na číslo; `phone_conversion_css_class` jen označuje, které prvky číslo ukazují, další čísla nepřidává.
+
+**Krok 2 – Nainstaluj na web tag pro výměnu čísla**
+
+Pokud na webu už běží kontejner `GTM-`, zvol GTM, jinak `gtag.js`. Nikdy neinstaluj obojí. V obou cestách ověř, že je automatické označování **On** (krok 9 v části A výše), protože Google číslo vymění, jen když zaznamená kliknutí na reklamu (`gclid` / `_gcl_aw`).
+
+*Možnost A, s Google Tag Managerem:*
+- **Cíl.** Spouštět tag Googlu pro výměnu čísla spolu s Conversion Linkerem, aniž bys do webu vkládal holé skripty.
+- **Udělej tohle.** V GTM vytvoř tag **Google Ads Calls from Website Conversion**. Do **Displayed Phone Number to Replace** vyplň přesný řetězec viditelný na stránce v národním formátu bez úvodního `+` (znak po znaku včetně mezer, závorek a pomlček, nebo použij volbu s CSS selektorem, pokud se formát na různých místech liší), dále **Conversion ID** a **Conversion Label**. Spouštěč nastav na **All Pages** (nebo na každou stránku, která číslo ukazuje). Ověř, že na **All Pages** existuje a spouští se tag **Conversion Linker**. Zkontroluj náhled v Tag Assistantu a pak dej **Submit** a **Publish**.
+- **Očekávej.** Tag Assistant ukáže, že se při načtení stránky spouštějí **Conversion Linker** i **Google Ads Calls from Website Conversion**.
+
+*Možnost B, bez Google Tag Manageru (`gtag.js`):*
+- **Cíl.** Jednou načíst Google tag a v `<head>` připojit konfiguraci `phone_conversion_number`.
+- **Udělej tohle.** Zajisti, aby byl základní Google tag (`gtag.js` pro `AW-XXXXXXXXX`) v `<head>` jednou (pokud ho už nainstalovala cesta B z části A, druhý základní skript nevkládej), a hned za `gtag('config', 'AW-XXXXXXXXX');` přidej snippet s telefonní konfigurací:
+
+```html
+<script>
+  gtag('config', 'AW-XXXXXXXXX/YYYYYYYYYYY', {
+    'phone_conversion_number': '1-650-555-5555'
+  });
+</script>
+```
+
+`AW-XXXXXXXXX` nahraď řetězcem `AW-` plus Conversion ID, `YYYYYYYYYYY` hodnotou Conversion Label a `'1-650-555-5555'` přesným řetězcem telefonu zobrazeným v HTML stránky (nebo dodej `'phone_conversion_css_class'`, pokud různé formáty sdílejí třídu).
+- **Očekávej.** Telefonní číslo je v HTML stránky jako souvislý prostý text a přesně odpovídá `'phone_conversion_number'`. Výchozí snippet mění jen viditelný text; u mobilních odkazů pro volání kliknutím aktualizuj i `tel:` v href pomocí `phone_conversion_callback` podle příkladu Googlu, jinak klepnutí vytočí firemní číslo a hovor se nezapočítá.
+- **Při chybě.** Nekombinuj tento tag s DNI skriptem třetí strany (CallRail, CallTrackingMetrics, Invoca, WhatConverts) na stejném telefonním čísle. Vyber jednoho vlastníka výměny; pokud ji vlastní tracker třetí strany, použij místo toho offline importy hovorů (kategorie G a `server-side.md`).
+
+**Krok 3 – Ověř výměnu čísla a příchod konverze**
+- **Cíl.** Dokázat v prohlížeči, že výměna funguje, bez plýtvání útratou za reklamu, a pak potvrdit živý příchod do Google Ads.
+- **Udělej tohle.**
+  1. **Spusť test Force přes `#google-wcc-debug`.** V anonymním okně s vypnutými blokátory reklam otevři živou stránku s `#google-wcc-debug` na konci URL (například `https://example.com/contact#google-wcc-debug`). V levém dolním rohu se objeví malý ladicí panel Googlu; klikni na **Force** a ověř, že se každý výskyt telefonního čísla na stránce (hlavička, patička, text, plovoucí lišta na mobilu) změní na testovací zástupné číslo Googlu (například `(999) 999-9999` nebo `999-999-9999`).
+  2. **Zkontroluj Tag Assistant.** Připoj `tagassistant.google.com` a potvrď, že proběhl tag Website Call Conversion / `gtag('config', 'AW-.../...')` i Conversion Linker.
+  3. **Ověř stav v živém účtu a zpoždění.** Skutečná přesměrovací čísla Googlu se objevují jen při návštěvách z opravdového kliknutí na reklamu (ne při přímých) a konverze se zaznamená, jen když hovor překročí minimální délku. V **Goals > Conversions > Summary** čekej do 48 hodin označené reklamní návštěvnosti přechod z **Unverified** na **No recent conversions** nebo **Recording conversions** a před hodnocením součtů uplatni pravidlo 3denního zpoždění reportů.
+  4. **Potvrď, že se nic nepočítá dvakrát.** Ověř, že případná akce pro klik na `tel:` (`phone_click`) u stejného čísla je odstraněná nebo nastavená na **Secondary**.
+- **Očekávej.** Kliknutí na **Force** v `#google-wcc-debug` změní zobrazené číslo na celé stránce. U každého odkazu pro volání zkontroluj i href, nejen text.
+- **Při chybě.** Když **Force** nechá číslo beze změny, projdi kategorii H níže (čísla v obrázku/SVG, rozdělené HTML značky, nesoulad formátu, cache/CSP nebo call tracker třetí strany přepisující DOM).
 ## Část B: diagnostická reference
 
 Sestaveno v srpnu 2026 z dokumentace nápovědy Google Ads, blogů praktiků (Analytics Mania, Adalysis, Adnan Agic, PPC Land, Cometly, TagFly, Elevar, ConversionTracking.io) a komunitních vláken.
@@ -297,7 +391,13 @@ Test řetězce: navštiv `landingpage?gclid=TEST123` → ověř, že přežije p
 - **G5. Assety leadových formulářů (hostované Googlem)**: konverze se počítají nativně; leady leží v Ads 30 dní, pokud je nedoručí webhook/integrace s CRM. Webové tagy jsou pro ně irelevantní.
 
 ### Kategorie H – Konverze z telefonátů
-Přesměrovací číslo Googlu nebo konverze z hovorů na webu (výměna čísla). Selhání: číslo natvrdo jako obrázek/jinak naformátované, takže výměna selže; call trackery (CallRail) přepisující číslo po snippetu Googlu; filtry minimální délky hovoru.
+- **H1. Telefonní číslo se nevymění: nesoulad formátu, rozdělené značky nebo obrázek/SVG** (VELMI ČASTÉ): skript Googlu pro hovory z webu hledá v DOM přesnou textovou shodu s `phone_conversion_number`. Tiše selže, když je číslo obrázek nebo SVG, když má v hlavičce, patičce a mobilní liště různý formát (například `(650) 555-5555` na stránce a `1-650-555-5555` v tagu) nebo když je rozdělené do vnořených HTML značek (`<span>(650)</span> <span>555-5555</span>`). Otestuj otevřením URL s `#google-wcc-debug` a kliknutím na **Force**. Oprava: vykresli číslo jako souvislý prostý text, který znak po znaku odpovídá řetězci v tagu (href odkazu `tel:` se mění jen s `phone_conversion_callback`), nebo zacil sdílenou CSS třídu přes `phone_conversion_css_class`.
+- **H2. Konflikt s call trackerem třetí strany (soupeřící výměny čísla)** (ČASTÉ): skript třetí strany pro dynamické vkládání čísel (DNI: CallRail, CallTrackingMetrics, Invoca, WhatConverts) vymění číslo dřív, než se spustí skript Googlu, takže Google původní číslo nenajde, nebo přesměrovací číslo Googlu následně přepíše. Google Ads zůstává na Unverified nebo ukazuje nula hovorů z webu, zatímco tracker hovory zaznamenává. Oprava: jeden vlastník výměny na telefonní číslo. Buď importuj kvalifikované hovory z trackeru/CRM do Google Ads (kategorie G) a tag Googlu pro hovory z webu odstraň, nebo při použití přesměrovacích čísel Googlu vypni DNI třetí strany pro návštěvnost z Google Ads.
+- **H3. Filtr minimální délky hovoru neodpovídá skutečným poptávkám** (ČASTÉ): výchozí hodnota je 60 sekund. Firmy, kde recepce objedná nebo vyšle technika za 30 až 45 sekund, kvůli prahu přicházejí o platné konverze; naopak práh 5 až 15 sekund počítá jako leady omyly, zavěšení a odchody z IVR. Podívej se v Google Ads nebo v call trackeru na rozložení délek hovorů a minimální délku nastav podle skutečně kvalifikovaných hovorů.
+- **H4. Vypnuté automatické označování, chybějící Conversion Linker nebo odstraněný gclid** (ČASTÉ): Google vymění telefonní číslo na webu, jen když návštěva nese atribuci kliknutí z Google Ads (`gclid` / `_gcl_aw`). Přímí návštěvníci a kliknutí, kterým `gclid` odstranilo přesměrování (C2) nebo se ztratil kvůli chybějícímu Conversion Linkeru (C3), vidí statické číslo a hovor z webu nikdy nezaznamenají. Než prohlásíš snippet pro hovory za rozbitý, proveď kontrolu `?gclid=TEST123` + `_gcl_aw`.
+- **H5. Měření kliků na `tel:` zaměněné za přijaté hovory nebo započítané dvakrát** (VELMI ČASTÉ): `phone-click.js` (nebo spouštěč GTM pro klik na `tel:`) počítá záměr (klepnutí), včetně kliknutí na počítači bez telefonní aplikace a nepřijatých volání. Když je akce pro klik na `tel:` i Website call conversion (nebo import z call trackeru) nastavená na **Primary**, jeden telefonát zaznamená dvě konverze. Oprava: jakmile běží měření přijatých hovorů, akci pro klik na `tel:` odstraň nebo přepni na **Secondary**.
+- **H6. Vypnutý Call reporting na účtu, nezpůsobilá země nebo nesoulad podkladů** (OBČASNÉ): **Calls from ads** zůstává na nule, když je **Call reporting** v `Admin > Account settings` vypnutý, když země firmy přesměrovací čísla Googlu nepodporuje nebo když jsou podklady s voláním či s adresou zamítnuté nebo vyloučené konverzními cíli kampaně (E4). Zkontroluj Call reporting, způsobilost země, schválení podkladů a cíle kampaně.
+- **H7. Odmítnutí v Consent Mode, blokátory reklam nebo časování rout v SPA** (ČASTÉ): když Consent Mode drží `ad_storage` zamítnuté nebo blokátor zabrání načtení `gtag.js`/`gtm.js`, skript na výměnu se vůbec nespustí a návštěvníci vytáčejí statické číslo. V jednostránkových aplikacích (React, Next.js) může tag spouštěný jen na Pageview minout číslo vykreslené později na klientské routě nebo v líně načtené komponentě; tag pro hovory z webu spusť znovu na History Change nebo po připojení komponenty.
 
 ### Část B.4: Seřazená četnost
 1. Tag/spouštěč se pro skutečný tok formuláře nikdy nespustí (B1/B2/B4)

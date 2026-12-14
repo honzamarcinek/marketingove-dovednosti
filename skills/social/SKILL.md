@@ -2,7 +2,7 @@
 name: social
 description: "Když uživatel chce organický obsah na LinkedIn, X, Instagram, TikTok nebo Facebook, nebo se ptá, co postovat, jaký formát upřednostnit či z jakého účtu: posty, vlákna, karusely, scénáře krátkých videí, obsahové kalendáře, build-in-public posty z commitů, social listening. Bez AI vzorců typu „nejde o X, jde o Y“ a broetry. Pro obsahovou strategii viz content-strategy. Pro placené reklamy viz ad-creative. Pro PR viz public-relations."
 metadata:
-  version: 2.7.0
+  version: 2.7.1
 ---
 
 # Obsah pro sociální sítě

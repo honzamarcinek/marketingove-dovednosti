@@ -2,6 +2,18 @@
 
 Struktura plánu o 13 sekcích zůstává u všech typů klientů stejná. Mění se **obsahový důraz** v jednotlivých sekcích. Tento dokument popisuje převládající vzorce podle archetypu klienta.
 
+## Obsah
+
+- [Archetyp 1 — B2B SaaS](#archetyp-1--b2b-saas)
+- [Archetyp 2 — D2C spotřebitelská aplikace (předplatné)](#archetyp-2--d2c-spotřebitelská-aplikace-předplatné)
+- [Archetyp 3 — Hybrid hardware + software](#archetyp-3--hybrid-hardware--software)
+- [Archetyp 4 — Marketplace](#archetyp-4--marketplace)
+- [Archetyp 5 — Nástroj pro vývojáře / open source](#archetyp-5--nástroj-pro-vývojáře--open-source)
+- [Archetyp 6 — Deep-tech / vědecký / klinický](#archetyp-6--deep-tech--vědecký--klinický)
+- [Archetyp 7 — Obchod / DTC (bez předplatného)](#archetyp-7--obchod--dtc-bez-předplatného)
+- [Jak tento dokument použít při psaní plánu](#jak-tento-dokument-použít-při-psaní-plánu)
+- [Když klient do žádné škatulky nezapadá](#když-klient-do-žádné-škatulky-nezapadá)
+
 ## Archetyp 1 — B2B SaaS
 
 ### Hlavní charakteristiky

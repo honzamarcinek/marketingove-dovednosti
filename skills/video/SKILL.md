@@ -2,7 +2,7 @@
 name: video
 description: "Když uživatel chce vytvořit video pomocí AI nástrojů nebo kódu, nebo se ptá, který přístup zvolit (záznam obrazovky, AI avatar, generované, nebo šablonové video) či jak dělat videa opakovatelně: produktová dema, AI generování (Veo, Sora, HeyGen), programové video v Remotionu. Co publikovat viz social. Pro video reklamy viz ad-creative."
 metadata:
-  version: 2.4.7
+  version: 2.4.9
 ---
 
 # Video
@@ -258,6 +258,7 @@ Chceš-li napodobit *styl* střihu, který obdivuješ — rytmus střihů, zprac
 
 ## Produkční workflow
 
+**Uchovávej zdroje střihu.** Každé jednorázové workflow níže končí uložením složky `project/` vedle exportovaného videa: hrubé záběry, záznamy obrazovky, skripty a kompozice (skript pro sestavení, zdroj Hyperframes/Remotion, HTML překryvů i s vyrenderovanými snímky, časování titulků), další assety a krátký `README.md` s jednořádkovým příkazem pro nové sestavení a s tím, kde se mění text, hlas nebo závěrečná karta. Video ber jako výstup této složky. Cokoli zůstane v session nebo v dočasném úložišti, bude pryč, až někdo bude chtít úpravu.
 ### Produktové demo video
 
 1. **Scénář** klíčových funkcí a hodnotových nabídek (použij skill copywriting)
@@ -266,6 +267,7 @@ Chceš-li napodobit *styl* střihu, který obdivuješ — rytmus střihů, zprac
 4. **AI B-roll** — vygeneruj úvodní záběry nebo lifestyle scény ve Veo/Runway
 5. **Voiceover** — namluv sám nebo použij AI avatara pro komentář
 6. **Export** ve specifikacích vhodných pro platformu
+7. **Ulož `project/`** vedle exportu (viz Uchovávej zdroje střihu)
 
 **Skriptovaný záznam v aplikaci:** pro opakovatelné demo toku webové aplikace (znovu nahrávané při každém vydání, spouštěné proti lokálnímu buildu) ovládej aplikaci přes Playwright a přidej titulky, viditelný kurzor a volitelný TTS komentář. Workflow, režimy kroků a záludnosti lokálních aplikací najdeš v [references/product-demo-recording.md](references/product-demo-recording.md).
 
@@ -278,6 +280,7 @@ Chceš-li napodobit *styl* střihu, který obdivuješ — rytmus střihů, zprac
 3. **Tvorba vizuálů** — programové slidy, záznamy obrazovky, AI scény
 4. **Titulky** — vždy, kvůli přístupnosti a zapojení
 5. **Export** — na šířku pro YouTube/web, na výšku pro sociální sítě
+6. **Ulož `project/`** vedle exportu (viz Uchovávej zdroje střihu)
 
 ### Dávkové klipy na sociální sítě
 
@@ -286,7 +289,8 @@ Chceš-li napodobit *styl* střihu, který obdivuješ — rytmus střihů, zprac
 3. **Vyrenderuj dávku** — stejné řádky dat přes každý layout
 4. **Zkontroluj snímky** — u každé velikosti se podívej na snímek s maximálním přiblížením, jestli nejsou oříznuté produkt, logo nebo text
 5. **Přidej titulky specifické pro platformu** přes CapCut nebo Captions.ai
-6. **Naplánuj** publikaci napříč platformami
+6. **Ulož `project/`** se šablonami a řádky dat (viz Uchovávej zdroje střihu)
+7. **Naplánuj** publikaci napříč platformami
 
 ### Personalizované video pro každý účet
 
@@ -321,8 +325,10 @@ Veo/Runway API: vygeneruje B-roll záběry
     ↓
 Agent sestaví finální střih
     ↓
-Výstup: video připravené k publikaci
+Výstup: video připravené k publikaci + složka project/ vedle něj
 ```
+
+Agent uloží skript, kompozice, vygenerované klipy a README pro nové sestavení do `project/` (viz [Uchovávej zdroje střihu](#produkční-workflow)), takže pozdější úprava střih jen znovu spustí a nemusí ho stavět od začátku.
 
 **Co z toho dělá pipeline nativní pro agenty:**
 - Hyperframes používá HTML — vygeneruje ho jakýkoli kódovací agent

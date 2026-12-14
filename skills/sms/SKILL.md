@@ -2,7 +2,7 @@
 name: sms
 description: "Když uživatel chce SMS, MMS nebo WhatsApp marketing, nebo se ptá, zda se SMS vyplatí či zda je zpráva povolená: SMS na opuštěný košík, win-back a akce, šablony a okna WhatsAppu, souhlas a odhlášení (zákon 480/2004 Sb., GDPR, TCPA, A2P 10DLC), délka SMS s diakritikou, SMS vs e-mail. Pro e-maily viz emails. Pro popupy na sběr telefonu viz popups."
 metadata:
-  version: 1.1.4
+  version: 1.1.5
 ---
 
 # SMS marketing
@@ -143,6 +143,8 @@ Míra přihlášení z e-mailu do SMS bývá typicky 5–25 %. Kvalitní SMS dat
 
 ### 3. Každá zpráva se musí obhájit
 Příjemce ti dal své telefonní číslo. Každá zpráva by měla projít testem: „Byl bych rád, že mi tahle SMS přišla?“ Pokud ne, neposílej ji.
+
+Každá marketingová zpráva uvádí svou jedinou akci slovy, například „Odpovězte ANO“ nebo „Uplatnit tady:“ před odkazem. Řádek s odesílatelem, cena ani povinný text („Odhlášení: STOP“) prosbou nejsou a zpráva, která nese jen to, nemá CTA. Transakční zprávy (stav zásilky, přihlašovací kód) mají výjimku. Když je SMS jedním umístěním v kampani, nese stejnou jedinou prosbu jako e-mail a reklama.
 
 ### 4. Stručnost + jasnost
 160 znaků GSM-7 = 1 segment SMS. 161+ znaků = 2 segmenty (platíš za 2). Emoji vynutí kódování UCS-2 (70 znaků na segment). Plánuj počet segmentů.

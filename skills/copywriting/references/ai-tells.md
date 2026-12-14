@@ -220,6 +220,7 @@ Oblíbená slova se s modely mění („delve“ vrcholilo v roce 2024; potom st
 - **Velká Písmena Ve Všech Slovech** (Limit): v angličtině používej sentence case, pokud manuál značky neříká jinak; v češtině piš nadpisy vždy jen s velkým počátečním písmenem.
 - **Unicode dekorace** (Zákaz): šipky, ×, 𝗯𝗼𝗹𝗱 písmena v textu.
 - **Nadpisy-popisky** (Limit): sekce „Co / Proč / Jak“. Piš nadpisy, které něco tvrdí.
+- **Nadtitulek nad každou sekcí** (Limit): malý popisek nad každým nadpisem („JAK TO FUNGUJE“, „PROČ MY“). Nech jeden nad H1 v hero sekci, který pojmenuje kategorii, a u sekcí o funkcích název funkce nad titulkem s přínosem. Zbytek škrtni.
 
 ---
 

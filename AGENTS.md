@@ -65,6 +65,8 @@ Nezvyšuj y kvůli obsahu přidanému do existujícího skillu, ať je jakkoli r
 
 Verzi vydání repozitáře zvyšuj ve stejném PR, který změnu přináší.
 
+Verze se zvyšují ručně, žádný skript je nezapisuje. Změň stávající hodnotu `"version"` v `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` (`metadata.version`) a `.codex-plugin/plugin.json`. Nikdy nepřidávej druhý řádek `"version"`, ani když na něm při rebase vznikne konflikt: nech jeden řádek s novým číslem. Opakovaný klíč projde přes `JSON.parse`, ale rozbije `codex plugin add`, a workflow Check JSON (`node scripts/check-json-duplicates.mjs`) na něm selže.
+
 CI vynucuje obě vrstvy u PR. Nejdřív udělej fetch, aby `origin/main` byl aktuální, a pak kontrolu spusť lokálně před pushem:
 
 ```bash
@@ -124,6 +126,7 @@ skills/skill-name/
 - H2 (`##`) pro hlavní sekce, H3 (`###`) pro podsekce
 - Hojně používej odrážky a číslované seznamy
 - Krátké odstavce (max. 2–4 věty)
+- Ve výstupech skillů dej na začátek hotový výsledek a na konec krátkou poznámku **Zdroje a předpoklady** (viz `CONTRIBUTING.md`)
 
 ### Tón
 
@@ -214,7 +217,7 @@ Repozitář obsahuje rejstřík marketingových nástrojů použitelných agenty
 - **Objevování nástrojů**: Přečti `tools/REGISTRY.md` — přehled dostupných nástrojů a jejich schopností
 - **Připojení účtů**: Pro nové lokální nastavení postupuj podle `tools/SETUP.md`: zkontroluj prostředí, nastav jen vybrané nástroje, tajné klíče drž lokálně a před širší prací ověř čtení dat
 - **Detaily integrací**: `tools/integrations/{tool}.md` — API endpointy, autentizace, běžné operace (anglicky)
-- **Nástroje s MCP** (ověřeno 2026-10-30; zdrojem pravdy je rejstřík): ga4, stripe, mailchimp, google-ads, meta-ads, resend, zapier, zoominfo, clay, supermetrics, coupler, outreach, crossbeam, introw, cloro, exa, apollo, hubspot, attio, close, instantly, lemlist, heyreach, hunter, truelist, fullenrich, leadmagic, rowbound, theirstack, apify, scrapecreators, firecrawl, browserbase, calendly, savvycal, mixpanel, amplitude, posthog, semrush, ahrefs, similarweb, salesforce, kit, klaviyo, brevo, activecampaign, beehiiv, optimizely, customer-io, typeform, buffer, post-bridge, livestorm, partnerstack, tolt, twilio, attentive, webflow, composio, magister, postonce, socialtoai, seomator
+- **Nástroje s MCP** (odpovídá sloupci MCP v rejstříku; zdrojem pravdy je rejstřík): converly, ploy, aisa, manifold-mcp, axl, ga4, mixpanel, amplitude, posthog, semrush, ahrefs, seomator, asoscan, dataxapi, goanyapi, rankparse, the-seo-agent, saascity, wecookflow, searchapi, omnia, cloro, apollo, zoominfo, clay, fullenrich, leadmagic, rowbound, supermetrics, coupler, hubspot, salesforce, close, attio, stripe, agentaos, tolt, linkjolt, partnerstack, mailchimp, customer-io, resend, sequenzy, nitrosend, kit, beehiiv, klaviyo, brevo, activecampaign, twilio, attentive, hunter, truelist, precleared, firecrawl, browserbase, apify, lemlist, instantly, google-ads, meta-ads, adkit, zapier, optimizely, calendly, savvycal, typeform, questionpunk, poptin, outreach, heyreach, crossbeam, introw, similarweb, scrapecreators, adspy, getyoutubetranscript, tapline, scrapewhale, signalshelf, abwatcher, parallel, exa, specstream, calven, adlicio, hicreator, theirstack, admakeai, hermoso, marcora, cardcrafter, wavespeed, wavegrain, buffer, post-bridge, postonce, publora, adeli, tublish, socialtoai, mentiondrop, heygen, livestorm, attendir, agent-press-wire, webflow, composio, magister, cogny, glasser
 - **Composio** (integrační vrstva): Přidává MCP přístup k nástrojům s náročným OAuth bez nativního MCP serveru (Salesforce, LinkedIn Ads, Google Sheets, Slack atd.). Viz `tools/integrations/composio.md`
 
 ### Struktura rejstříku

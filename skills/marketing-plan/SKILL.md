@@ -2,7 +2,7 @@
 name: marketing-plan
 description: "Když uživatel chce kompletní marketingový nebo go-to-market plán pro klienta, firmu, které radí, nebo vlastní produkt, případně se ptá, jak seřadit či prioritizovat víc iniciativ s daným týmem a rozpočtem: kanály, rozpočet, tým, cíle napříč AARRR, velikost trhu. Pro nejdřív positioning viz product-marketing. Pro samotné nápady viz marketing-ideas."
 metadata:
-  version: 1.2.6
+  version: 1.2.8
 ---
 
 # Marketingový plán
@@ -44,7 +44,7 @@ Celý postup je v `references/methodology.md`. Stručně:
 
 ### Fáze 1 — INIT (research + vstupní dotazník)
 
-Přečti všechny dostupné materiály o klientovi. Stáhni data ze všech napojených nástrojů (Ahrefs, GA4 MCP, Stripe MCP atd.). Proveď strukturovaný vstupní pohovor: přehled klienta, ICP, současný stav funnelu, stav financování, složení týmu, marketingový rozpočet, aktuálně aktivní kanály, co už se udělalo, co je rozpracované, co se zaseklo, nástrojový stack. Ulož do `research.md`.
+Přečti všechny dostupné materiály o klientovi. SEO, analytická a fakturační data stáhni přes nástroje, které jsou právě připojené, třeba MCP server Ahrefs, GA4 nebo Stripe, nebo z exportu od klienta. Ověř, které jsou dostupné; nepředpokládej, že je některý připojený. Proveď strukturovaný vstupní pohovor: přehled klienta, ICP, současný stav funnelu, stav financování, složení týmu, marketingový rozpočet, aktuálně aktivní kanály, co už se udělalo, co je rozpracované, co se zaseklo, nástrojový stack. Ulož do `research.md`.
 
 Jako hodnoticí optiku pro sekci 3 použij vestavěnou 17oblastní rubriku současného stavu (`references/current-state-rubric.md`) — každou oblast ohodnoť 0–5 podle dostupných materiálů.
 
@@ -101,6 +101,19 @@ uzavřená okna: aktivační poměr počítá jen kohorty, jejichž pozorovací 
 skončilo (trial, který je ještě uvnitř okna, je nevyřízený, ne neúspěšný — vynech
 ho ze jmenovatele a označ jako nevyřízený).
 
+Když zadání pevně určuje tvar rozdělení (přesně tři kanály, uvedený součet),
+rozdělení jsou přesně tyto řádky a dají dohromady přesně tento součet.
+Experimentální vrstvu vyčleň uvnitř řádku kanálu a pojmenuj ji ve zdůvodnění
+(„800 USD z řádku 5 000 USD na placené sociální sítě je vyhrazeno na testy
+kreativ“). Kvůli samostatnému řádku s rezervou by kanály daly dohromady méně
+než celek. Má to přednost před experimentálním rozpočtem „navíc“ (níže), který
+platí, když celkovou částku určuješ ty.
+
+Když zadání dodá větu s positioningem, jednou ji ocituj celou a ve sdělení
+každého kanálu opakuj její vlastní slova. Parafráze, která její výrazy
+vypustí, se čte jako jiný positioning; úhel, který se od ní odchyluje záměrně,
+označ jako vyzyvatele. Každá fáze roadmapy včetně poslední jmenuje, co vyjde
+ven a na čem to závisí.
 ## Marketing jako investování — north-star rámec
 
 AARRR dává plánu *strukturu*. Tohle mu dává *páteř*. Každý plán by měl působit, jako by ho psal někdo, kdo věří následujícímu — a shrnutí pro vedení i strategický rámec by to měly odrážet.
@@ -246,6 +259,26 @@ Co odlišuje dobrý plán od obecného:
 - Vycpávání plánu skilly/nápady, které klient ve skutečnosti nepotřebuje
 - Neocenění práce, kterou tým už udělal
 
+**Před odevzdáním zkontroluj a oprav.** Po ověření ve fázi 3 projdi sestavený koncept proti každému signálu a každé chybě výše, jednu po druhé. Zkopíruj tohle do odpovědi a u každého řádku vyznač výsledek:
+
+```
+Laťka kvality
+- [ ] Každý krok uvádí svou fázi AARRR (oprava v §4–8)
+- [ ] Doporučení vycházejí ze skutečného rozpočtu, týmu a kanálů klienta (oprava v §3 a v sekci, která ujela)
+- [ ] Roadmapa na 90 dní má u každé akce vlastníka (oprava v §9)
+- [ ] Změny po dalším kole financování jsou vysvětlené (oprava v §10–11)
+- [ ] Operační stack uvádí u každého kroku skilly a nástroje (oprava v §11)
+- [ ] Banka nápadů obsahuje i vynechané nápady se zdůvodněním (oprava v §12)
+- [ ] Shrnutí pro vedení obstojí samo (oprava v §1)
+- [ ] Otevřená rozhodnutí jsou explicitní, včetně CAC a churnu, pokud nejsou známé (oprava v §13)
+- [ ] Kroky mají pořadí, odpovídají velikosti současného týmu a jsou konkrétní (oprava v §4–9)
+- [ ] Žádný rozpočet na placené kanály před uzavřením kola (oprava v §8–10)
+- [ ] Brand voice drží v každé sekci (oprava podle §2)
+- [ ] Žádná vycpávka: každý skill a nápad slouží tomuto klientovi (oprava v §11–12)
+- [ ] Dosavadní práce je oceněná (oprava v §3)
+```
+
+Když položka neprojde, vrať se do sekce uvedené v závorce, uprav ji, aktualizuj `final_plan.md` a zkontroluj znovu tuto položku i každou sekci, která na změněnou odkazuje. Odevzdej, až když projde všechno, nebo položky, které zatím projít nemohou (třeba chybějící data klienta), uveď jako otevřená rozhodnutí v §13.
 ## Formát výstupu
 
 Finálním výstupem je jediný markdown soubor: `~/marketing-plans/{client-slug}/final_plan.md`.

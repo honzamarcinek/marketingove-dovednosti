@@ -49,7 +49,7 @@ Signál stárne. Jednej v těchto oknech, jinak ho degraduj:
 | Instalace nebo odebrání technologie | 30 dní | Rozhodnuto |
 | Priorita zmíněná v podcastu nebo na přednášce | 90 dní od data vysílání | Kontext o člověku, ne spouštěč |
 
-U každého leadu zaznamenej datum signálu. Seznam leadů bez dat signálů nejde prioritizovat.
+U každého leadu zaznamenej datum signálu jako samostatné pole, ne jako poznámku. Seznam leadů bez dat signálů nejde prioritizovat. Úplnou sadu proměnných, které lead se signálem nese, a postup, jak signál otestovat proti kontrolní větvi, najdeš v [signal-testing.md](signal-testing.md).
 
 ## Od signálu k play
 

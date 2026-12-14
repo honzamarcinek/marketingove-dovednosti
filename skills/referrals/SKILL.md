@@ -2,7 +2,7 @@
 name: referrals
 description: "Když uživatel chce doporučovací a affiliate programy nebo šíření ústním podáním, nebo se ptá, co odměňovat, kolik platit nebo kterou smyčkou začít: odměny za doporučení přítele, provize a výplaty, partnerské programy, odznaky „made with“, kampaně na recenze. Pro viralitu při launchi viz launch. Pro dohody s tvůrci viz influencer-marketing."
 metadata:
-  version: 2.2.7
+  version: 2.2.8
 ---
 
 # Doporučovací a affiliate programy
@@ -240,7 +240,7 @@ Oni dostanou [jejich odměna] také.
 
 ## Affiliate programy
 
-**Podrobný návrh affiliate programu, provizní struktury, nábor a nástroje** najdeš v [references/affiliate-programs.md](references/affiliate-programs.md)
+**Podrobný návrh affiliate programu, provizní struktury, nábor a nástroje i postup, jak ověřit, že se stávající partnerský odkaz partnerovi pořád připisuje**, najdeš v [references/affiliate-programs.md](references/affiliate-programs.md)
 
 **Mechaniku mocninného rozdělení u affiliate (klauzule o odkupu ~12× měsíční provize, pravidlo 20/80 pro super-promotéry, taktiky pro launch affiliate)** najdeš v [references/viral-mechanisms.md](references/viral-mechanisms.md)
 

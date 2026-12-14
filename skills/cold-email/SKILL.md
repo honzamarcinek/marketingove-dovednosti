@@ -2,7 +2,7 @@
 name: cold-email
 description: "Když uživatel chce psát nebo spouštět B2B cold outbound, nebo se ptá, zda funguje úvodní věta, důvod oslovení či e-mail a proč nikdo neodpovídá: cold e-maily, follow-upy, odesílací domény, doručitelnost, LinkedIn, kadence. Posílej ze sekundárních domén, ověřuj seznamy, vypni sledování otevření, při odpovědi zastav všechny kanály. Žádné AI vzorce typu „nejde o X, jde o Y“. Pro seznam viz prospecting. Pro lifecycle e-maily viz emails. Pro skripty hovorů viz sales-enablement."
 metadata:
-  version: 2.2.8
+  version: 2.3.2
 ---
 
 # Psaní cold e-mailů
@@ -48,7 +48,7 @@ Pokud odstraníš personalizovaný úvod a e-mail pořád dává smysl, personal
 
 ### Jedna prosba, nízké tření
 
-CTA založené na zájmu („Má smysl to probrat?“ / „Pomohlo by vám to?“) fungují lépe než žádosti o schůzku. Jedno CTA na e-mail. Usnadni odpověď „ano“ jedním řádkem.
+Jedno CTA na e-mail. Usnadni odpověď „ano“ jedním řádkem. Kterou prosbu použít, je volba k otestování, ne věc vkusu; viz „Která prosba kam patří“ níže.
 
 > V češtině: v cold e-mailu adresáta standardně **vykej**. Tykání jen tam, kde je v daném oboru běžné (startupy, část IT) a kde si tím jsi jistý.
 
@@ -94,6 +94,26 @@ Neexistuje jediná správná struktura. Vyber rámec, který sedí na situaci, n
 - **Spouštěč → Vhled → Prosba** — Gratuluji k X. To obvykle přináší problém Y. Podobným firmám jsme s tím pomohli. Zajímá vás jak?
 - **Příběh → Most → Prosba** — [Podobná firma] měla [problém]. [Vyřešili to takto]. Týká se to i vás?
 
+### Která prosba kam patří
+
+| Prosba | Jak vypadá | Kdy ji použít |
+|-----|------------|-------------|
+| **CTA založené na zájmu** | „Stojí to za pohled?“ | Výchozí volba. Nízké tření, ale projevený zájem často nikam nevede |
+| **Měkká nabídka hotové práce** | „Mám vám poslat ukázku pro váš web?“ | Umíš dodat malý kus práce bez hovoru |
+| **Žádost o hovor** | Jeden pravdivý důkaz a pak „Hodilo by se vám 15 minut v úterý v 10, nebo ve čtvrtek ve 14?“ | Máš důkaz od podobného zákazníka. Když o hovor nežádá žádný krok, hovory nečekej |
+| **Číslované menu** | „Odpovězte 1, 2, nebo 3“ | Krátké e-maily a rozlučky. Odpověď jedním znakem je nejmenší možná námaha |
+
+**Testuj, nevybírej.** Do každé první vlny dej vedle výchozí varianty i variantu s důkazem a žádostí o hovor a variantu s číslovaným menu. Ve třech projektech s asi 3 700 odeslanými e-maily a žádným domluveným hovorem o hovor nežádal ani jeden živý e-mail kroku 1. Pozice a postup jsou v [experiment-design.md](references/experiment-design.md).
+
+**Šablona číslovaného menu:**
+
+> [Jeden řádek o problému nebo nabídce.] Nejjednodušší je odpovědět jen číslem:
+>
+> 1. Ano, pošlete mi dva termíny na krátký hovor
+> 2. Pošlete ukázku, podívám se
+> 3. Teď to pro nás není
+
+**Samoobslužná nabídka zdarma sama o sobě nemusí stačit.** Kredity zdarma nevyužil nikdo z 1 102 oslovených, ani oba lidé, kteří odpověděli pozitivně; audit zdarma přinesl 0 odpovědí z 32. Jsou to malé vzorky, ne důkaz, ale vedle každé nabídky zdarma otestuj ukázku hotové práce a žádost o hovor.
 Úplný katalog rámců s příklady najdeš v [frameworks.md](references/frameworks.md).
 
 ---
@@ -116,10 +136,30 @@ Každý follow-up by měl přinést něco nového — jiný úhel, čerstvý dů
 
 - Celkem 3–5 e-mailů, s rostoucími rozestupy
 - Každý e-mail musí obstát samostatně (předchozí možná nečetli)
-- Rozlučkový e-mail je tvůj poslední kontakt — dodrž ho
+- Rozlučkový e-mail je tvůj poslední kontakt — dodrž ho. Díky číslované rozlučce 1/2/3 je odpověď téměř bez námahy
+- Velkou část odpovědí přinášejí follow-upy, takže kampaň nehodnoť dřív, než odejde krok 2
 
 Kadenci, střídání úhlů a šablony rozlučkových e-mailů najdeš v [follow-up-sequences.md](references/follow-up-sequences.md).
 
+---
+
+## Psaní pro celý seznam
+
+Většina outboundu se do odesílacího nástroje nahrává jako jedna sekvence na segment se slučovacími poli. Sekvenci každého segmentu piš pro ten segment. Jedna sekvence okopírovaná napříč segmenty s vyměněným podstatným jménem je přesně ta „šablona s vyměněnými poli“, které má tento skill bránit, jen ve větším měřítku.
+
+**U každého segmentu rozhodni před psaním tři věci:**
+
+- **Problém, který by sami pojmenovali.** Finanční ředitel vnímá riziko při auditu, mzdová účetní páteční opravy. Otevři tím jejich, jejich slovy
+- **Důkaz, který je jim nejblíž.** Nejdřív stejný obor, velikost nebo role. Když máš důkazů jen pár, každému segmentu dej do čela jiný
+- **Prosba přiměřená čtenáři.** Člen vedení dostane otázku na jeden řádek. Člověku z provozu můžeš v pozdějším kroku nabídnout něco konkrétnějšího, třeba krátkou ukázku. První kontakt zůstává pro všechny s nízkým třením
+
+**Test záměny:** přečti si e-mail jednoho segmentu pod názvem jiného. Pokud pořád sedí, napsal jsi jeden e-mail. Přepisuj, dokud by každý nebyl pro ten druhý špatně.
+
+**Co může zůstat stejné:** fakta o produktu, odesílatel, nabídka, řádek pro odhlášení a adresa. Co ne: úvodní problém, úhel a způsob, jak prosbu podáš.
+
+Follow-upy mají uvnitř každé sekvence stejný standard: každý krok přináší něco, co předchozí neměl, a žádný důkaz se neobjeví dvakrát. Když máš méně důkazů než kroků, viz [follow-up-sequences.md](references/follow-up-sequences.md#když-máš-víc-kroků-než-důkazů).
+
+Pokud ti fakta pro segment nedávají žádný odlišný problém ani důkaz, napiš to do poznámek. Rozdíl nevyráběj.
 ---
 
 ## Než odešleš
@@ -128,11 +168,12 @@ Copy má smysl jen tehdy, když dorazí do doručené pošty. Před prvním odes
 - Posílej ze **sekundárních domén**, nikdy z primární, s nastaveným SPF, DKIM a DMARC a se schránkami zahřívanými 3–4 týdny.
 - **Ověř každý seznam** těsně před nahráním a drž bounce pod 2 %.
 - **Vypni sledování otevření a kliknutí.** Měř odpovědi.
-- Do každého e-mailu dej prostý textový **řádek pro odhlášení a svou poštovní adresu**.
+- Do každého e-mailu dej prostý textový **řádek pro odhlášení a svou poštovní adresu**. Adresu vezmi ze zveřejněných zásad ochrany soukromí nebo podmínek dané značky, nikdy osobní ani domácí.
+- **Sesterské značky drž odděleně.** Když značky sdílejí pracovní prostor nebo zakladatele, text jedné nikdy nezmiňuje druhou (ani v předmětech, proměnných a podpisech) a každá značka se podepisuje svým vlastním majitelem, ne tím, kdo outreach provozuje.
 - **Nejdřív zkontroluj pravidla EU a Spojeného království.** Německo a Itálie vyžadují předchozí souhlas příjemce s cold e-mailem, a to i v B2B; Spojené království povoluje B2B e-mail na základě oprávněného zájmu, ale ne vůči živnostníkům nebo osobním společnostem (partnerships) bez souhlasu. Pravidla podle zemí a kontrolní seznam vyloučení najdeš v compliance referenci skillu prospecting.
 - **V ČR:** Obchodní sdělení šířené e-mailem upravuje zákon č. 480/2004 Sb., o některých službách informační společnosti. Obecně vyžaduje **předchozí souhlas** adresáta; výjimkou je vlastní obdobné zboží či služby nabízené stávajícím zákazníkům, jejichž kontakt máš z prodeje. B2B oslovení na obecné firemní adresy (info@, obchod@) je **šedá zóna** — dozorový úřad (ÚOOÚ) ho nevylučuje automaticky a o souhlas jde i u právnických osob, takže riziko neber na lehkou váhu. Zpracování osobních údajů (jméno, pracovní e-mail konkrétní osoby) musí mít podle **GDPR** právní titul, v praxi **oprávněný zájem** s provedeným balančním testem a informováním adresáta. Každé sdělení musí být jasně označené jako obchodní, uvádět odesílatele a obsahovat **funkční a bezplatný způsob odhlášení**. Nejde o právní radu; u větších kampaní si to nech posoudit právníkem.
 
-Výpočet domén a schránek, pravidla Googlu, Yahoo a Microsoftu, monitoring a prahy pro zastavení (stop-loss) najdeš v [deliverability.md](references/deliverability.md).
+Výpočet domén a schránek, pravidla Googlu, Yahoo a Microsoftu, monitoring a prahy pro zastavení (stop-loss) najdeš v [deliverability.md](references/deliverability.md). Každodenní provoz kampaní (přijímání schránek, denní limity, kapacita vůči počtu leadů, leady, které se nikdy neodešlou, doplňování a denní provozní kontrola) je v [sending-ops.md](references/sending-ops.md).
 
 ---
 
@@ -145,7 +186,29 @@ Většina outboundu, který v roce 2026 funguje, běží ve více než jednom ka
 
 ## Když odpoví
 
-Zatřiď každou odpověď (pozitivní, žádost o informace, námitka, teď ne, doporučení jiné osoby, mimo kancelář, odhlášení), na pozitivní odpovědi reaguj do pár minut a schůzku domlouvej se dvěma navrženými termíny plus odkazem. Co agent zvládne sám a co potřebuje člověka, najdeš v [reply-handling.md](references/reply-handling.md).
+Zatřiď každou odpověď (pozitivní, žádost o informace, námitka, teď ne, doporučení jiné osoby, mimo kancelář, odhlášení), na pozitivní odpovědi reaguj do pár minut a schůzku domlouvej se dvěma navrženými termíny plus odkazem. Termíny ber jen ze skutečného kalendáře odesílatele nebo z jím uvedené dostupnosti a odkaz jen z jeho skutečné rezervační stránky. Když nemáš ani jedno, termíny ani URL si nikdy nevymýšlej: použij zástupné texty jako `[dva volné termíny]` a `[odkaz na rezervaci]`, nebo se před odesláním zeptej odesílatele. **Pozitivní** je odpověď, která projevuje zájem, ptá se na cenu nebo podrobnosti, přijímá nabídku nebo žádá o hovor; nic jiného se nepočítá. Co agent zvládne sám a co potřebuje člověka, najdeš v [reply-handling.md](references/reply-handling.md).
+
+---
+
+## Veď outbound jako experimenty
+
+Nastav outbound tak, aby se výsledky daly porovnat:
+- **Jedna kampaň na zdroj nebo signál.** Seznam, který míchá signály, rozděl.
+- **Čtyři standardní pozice kroku 1**, které v každé kampani znamenají totéž: V1 problém plus výchozí nabídka (kontrola), V2 úvod signálem plus měkká nabídka hotové práce, V3 jeden pravdivý důkaz plus krátká žádost o hovor, V4 dva řádky plus číslované menu. Výsledky se pak sčítají napříč kampaněmi i značkami.
+- **Vypni automatickou optimalizaci odesílacího nástroje** u kroku 1; vzorek je na ni příliš malý.
+- **Jedna sdílená evidence**, jeden řádek na kampaň a variantu, s předem definovanými metrikami.
+- **Cílem jsou domluvené hovory, předstihovým ukazatelem pozitivní odpovědi.** Nikdy hrubá míra odpovědí: většina odpovědí je „ne“ a řádek pro odhlášení, který žádá o odpověď, si o ně říká.
+
+Pojmenování, sloupce evidence, definice metrik a kontrolní seznam pro nový projekt jsou v [experiment-design.md](references/experiment-design.md).
+
+## Čtení výsledků
+
+- **Nejdřív spočítej očekávané pozitivní odpovědi.** Při 0,4 pozitivní odpovědi na 100 oslovených čeká kampaň s 80 leady 0,3. Jedna kampaň nemůže porovnat varianty, může jen prověřit zdroj.
+- **Nečti výsledky před odesláním kroku 2** a vedle každého procenta uváděj počty.
+- **Výchozí pravidla:** zdroj si nech při 2+ pozitivních odpovědích nebo 1 hovoru na ~80 leadů, prodluž při 1, ukonči při 0 po kroku 2; pozici povyš při 3+ pozitivních odpovědích a náskoku aspoň 2 před každou jinou pozicí, sečteno napříč kampaněmi.
+- **Napiš „neprůkazné“** a jdi dál, místo abys měnil text kvůli méně než asi 3 pozitivním odpovědím.
+
+Výpočet velikosti vzorku, rozhodovací tabulka s výhradami, rytmus vyhodnocování a šablona týdenního přehledu jsou v [readout-and-sample-size.md](references/readout-and-sample-size.md).
 
 ---
 
@@ -176,7 +239,7 @@ Než e-mail předložíš, zkontroluj:
 - HTML, obrázky nebo více odkazů
 - Falešné předměty „Re:“ nebo „Fwd:“
 - Identické šablony, kde se mění jen {{FirstName}}
-- Žádost o 30minutový hovor v prvním kontaktu
+- Žádost o 30minutový hovor v prvním kontaktu. Krátká žádost o hovor se dvěma navrženými termíny a skutečným důkazem je varianta k otestování, ne něco, čemu se vyhýbat
 - Follow-upy typu „jen se připomínám“
 
 ---
@@ -187,10 +250,13 @@ Reference obsahují výkonnostní data, pokud potřebuješ dělat informovaná r
 
 - [benchmarks.md](references/benchmarks.md) — Míra odpovědí, konverzní trychtýře, metody expertů, časté chyby
 - [deliverability.md](references/deliverability.md) — Odesílací domény, schránky, pravidla poskytovatelů pošty, zahřívání, monitoring, pravidla pro zastavení
+- [sending-ops.md](references/sending-ops.md) — Přijímání schránek, denní limity, výpočet kapacity, zaseknuté leady, doplňování, oddělení značek, denní provozní kontrola
+- [experiment-design.md](references/experiment-design.md) — Jedna kampaň na zdroj, standardní pozice variant, pojmenování, evidence, definice metrik, kontrolní seznam pro nový projekt
+- [readout-and-sample-size.md](references/readout-and-sample-size.md) — Očekávané pozitivní odpovědi, zjistitelný rozdíl, pravidla ponechat/prodloužit/ukončit, rytmus vyhodnocování, týdenní přehled
 - [linkedin-outreach.md](references/linkedin-outreach.md) — Profil na LinkedInu, limity, sekvence, texty, riziko automatizace
 - [multichannel-cadence.md](references/multichannel-cadence.md) — Kadence podle úrovně, pravidla napříč kanály, hovory, video, fyzická pošta, reklamy
 - [outbound-plays.md](references/outbound-plays.md) — Postupy: rozbor s hodnotou předem, product-led, problem-led a vedený zakladatelem
-- [reply-handling.md](references/reply-handling.md) — Typy odpovědí, rychlost, domlouvání schůzek, rané námitky, oprávnění agenta
+- [reply-handling.md](references/reply-handling.md) — Typy odpovědí, definice pozitivní odpovědi, rychlost, domlouvání schůzek, rané námitky, oprávnění agenta
 - [personalization.md](references/personalization.md) — Čtyřúrovňový systém personalizace, signály z výzkumu
 - [subject-lines.md](references/subject-lines.md) — Data o předmětech a jejich optimalizace
 - [follow-up-sequences.md](references/follow-up-sequences.md) — Kadence, úhly, rozlučkové e-maily

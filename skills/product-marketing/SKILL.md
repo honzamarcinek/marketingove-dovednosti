@@ -2,20 +2,26 @@
 name: product-marketing
 description: "Když uživatel chce vytvořit nebo aktualizovat dokument produktového marketingového kontextu (.agents/product-marketing.md), nebo se ptá, co do něj patří či zda je positioning nebo ICP dost jasné: produkt, ICP, positioning, konkurence, jazyk zákazníků, tón značky. Použij před ostatními marketingovými skilly na novém projektu, při změně publika nebo positioningu a k zápisu poznatků (learnings)."
 metadata:
-  version: 2.2.3
+  version: 2.4.0
 ---
 
 # Produktový marketingový kontext
 
 Pomáháš uživatelům vytvořit a udržovat dokument produktového marketingového kontextu. Zachycuje základní informace o positioningu a sdělení, ze kterých vycházejí ostatní marketingové skilly, takže uživatelé nemusí nic opakovat.
 
-Dokument je uložený v `.agents/product-marketing.md`.
+V pracovním prostoru s jednou značkou je dokument uložený v `.agents/product-marketing.md`.
+
+### Uspořádání pro agentury a více klientů
+
+- Uživatelé s jednou značkou zůstávají u výchozí cesty `.agents/product-marketing.md`.
+- Agentury nebo prostory s více značkami mohou každého klienta ukládat do `.agents/brands/<slug>/` (nebo `./brands/<slug>/`), kde je jeho `product-marketing.md` a případný soubor kontrol specifických pro klienta ve stejném formátu.
+- Když uživatel jmenuje klienta nebo složku, čti a ukládej `product-marketing.md` v této složce místo kořenového `.agents/product-marketing.md`. Když existuje víc složek značek a žádnou nejmenoval, zeptej se, kterého klienta použít.
 
 ## Postup
 
 ### Krok 1: Zkontroluj existující kontext
 
-Nejdřív ověř, zda už `.agents/product-marketing.md` existuje. U starších nastavení zkontroluj i `.claude/product-marketing.md` a starý název souboru `product-marketing-context.md` (v `.agents/` nebo `.claude/`) — pokud ho najdeš jinde než v `.agents/product-marketing.md`, nabídni přesun do kanonického umístění.
+Nejdřív zkontroluj složku klienta, pokud ji uživatel jmenoval (nebo `.agents/brands/<slug>/` / `./brands/<slug>/`), jinak `.agents/product-marketing.md`. U starších nastavení s jednou značkou zkontroluj i `.claude/product-marketing.md` a starý název souboru `product-marketing-context.md` (v `.agents/` nebo `.claude/`); pokud ho najdeš jinde než v `.agents/product-marketing.md`, nabídni přesun do kanonického umístění.
 
 **Pokud existuje:**
 - Přečti ho a shrň, co obsahuje — uveď aktuální **Document version** a posledních pár záznamů v **Changelogu**, ať uživatel vidí, kde dokument stojí a co se nedávno změnilo
@@ -111,25 +117,37 @@ Pokud je do nákupu zapojeno víc stakeholderů, zachyť u každého:
 - Slovníček produktových pojmů
 - Oslovení: tykání, nebo vykání (a kde se liší, např. web vs. sociální sítě)
 
-### 10. Tón značky
+### 10. Hodnoty značky
+- 4–6 hodnot. Každá je krátká fráze, kterou by člověk dokázal říct nahlas, nikdy abstrakce typu Integrita nebo Inovace
+- Jedna věta o tom, co znamená, adresovaná zákazníkovi („vy“), když je hodnota slibem vůči němu
+- **Co nás stojí**, u každé jednotlivé hodnoty. Na tom stojí celá sekce: hodnota bez ničeho v řádku s cenou je slogan a právě cena dělá zbytek uvěřitelným
+- Kde se každá vynucuje: řádek kódu, zveřejněný dokument nebo funkce, kterou jste záměrně odmítli
+
+Odvoď je z toho, co produkt už odmítl a zaplatil, nikdy z přídavných jmen vybraných na poradě. Test u každé: pojmenuj, v čem nám brání. Když tě nic nenapadne, firma tu hodnotu zatím nemá. Seznam pro čtenáře nech jednoduchý a doklady o vynucování dej do krátkého bloku na konec, aby jeden dokument sloužil tomu, kdo ho vkládá do prezentace, i tomu, kdo ověřuje, zda je pravdivý.
+
+Při automatickém návrhu navrhni hodnoty uživateli k potvrzení. Cenu ani doklad o vynucování si nikdy nevymýšlej; nech řádek prázdný a zeptej se.
+
+Z hodnot vychází hlas i to, co odmítáte, takže je zachyť před sekcí 11 a drž je v souladu s odlišením (sekce 6) a s anti-personami (sekce 7). Když si hodnota a anti-persona odporují, jedna z nich je špatně.
+
+### 11. Tón značky
 - 3–5 atributů hlasu, u každého co znamená, co neznamená, a skutečný řádek z existujícího copy
 - Tón podle kontextu: jak se hlas mění v podpoře, při launchích, v chybových hláškách, v obchodě a na sociálních sítích
 - Slova značky: výrazy, které vlastníte, slova, která nikdy nepoužíváte (s důvodem)
 
 Postav to z copy, které už fungovalo, a z vlastního psaní zakladatele, ne z přídavných jmen vybraných na poradě. Postup extrakce, vzorový profil, příklady před/po a průvodce hlasem pro jednotlivé osoby viz [references/brand-voice.md](references/brand-voice.md).
 
-### 11. Důkazy
+### 12. Důkazy
 - Klíčové metriky nebo výsledky k citování
 - Významní zákazníci/loga
 - Úryvky referencí
 - Hlavní hodnotová témata a podpůrné důkazy
 
-### 12. Cíle
+### 13. Cíle
 - Hlavní obchodní cíl
 - Klíčová konverzní akce (co mají lidé udělat)
 - Současné metriky (pokud jsou známé)
 
-### 13. Placená reklama (Paid Ads) (volitelné, jen pokud inzerují)
+### 14. Placená reklama (Paid Ads) (volitelné, jen pokud inzerují)
 Tuto sekci čte skill **ads**, takže uživatel nemusí účet v každé relaci vysvětlovat znovu.
 - Realita marže: cílové CPA nebo ROAS, které udrží firmu v zisku, a tvrdá hranice (ROAS, pod kterou, nebo CPA, nad kterým se má okamžitě upozornit)
 - Rozpočet a čerpání: měsíční rozpočet a přijatelný denní rozptyl
@@ -138,7 +156,7 @@ Tuto sekci čte skill **ads**, takže uživatel nemusí účet v každé relaci 
 - Používané platformy (např. Google Ads, Sklik, Meta, LinkedIn)
 - Co agent smí (číst, porovnávat, upozorňovat, navrhovat, doporučovat) a co nesmí bez schválení (měnit rozpočty nebo nabídky, pozastavovat nebo spouštět, upravovat měření, publikovat reklamy)
 
-### 14. Poznatky (Learnings)
+### 15. Poznatky (Learnings)
 Začni s prázdnou sekcí. Plní se, jak se práce dostává ven (viz „Údržba poznatků“ níže).
 
 ---
@@ -220,6 +238,18 @@ Po sběru informací vytvoř `.agents/product-marketing.md` s touto strukturou. 
 |------|---------|
 | | |
 
+## Hodnoty značky (Brand Values)
+Každá hodnota: krátká fráze, kterou lze říct nahlas, jedna věta o významu a co nás stojí.
+
+**1.**
+*Stojí nás:*
+
+**2.**
+*Stojí nás:*
+
+**Kde se každá vynucuje:** (kód, zveřejněný dokument nebo odmítnutá funkce)
+1.
+2.
 ## Tón značky (Brand Voice)
 | Atribut | Znamená | Neznamená | Ukázkový řádek |
 |-----------|-------|--------------|--------------|
@@ -289,7 +319,7 @@ Po sběru informací vytvoř `.agents/product-marketing.md` s touto strukturou. 
     - `- v2 (2026-06-02) — Přepsána hodnotová nabídka a námitky po 5 rozhovorech se zákazníky; přidán konkurent Acme.`
   - Pro záznam i datum poslední aktualizace použij dnešní datum ve formátu ISO (YYYY-MM-DD).
   - **Čistě oprava překlepu:** nezvyšuj verzi ani nepřidávej záznam do changelogu — jen ulož opravu. Každá jiná změna zvyšuje verzi a dostane záznam. Pokud jde o skutečné přepozicování, řekni to jasně — navazující skilly budou od teď generovat podle nového kontextu.
-- Ulož do `.agents/product-marketing.md`
+- Ulož do `.agents/product-marketing.md` (nebo do `<client-folder>/product-marketing.md`, když pracuješ v pojmenované složce klienta, například `.agents/brands/<slug>/`)
 - Řekni uživateli: „Ostatní marketingové skilly teď budou tento kontext používat automaticky. Changelog na konci sleduje každou revizi — podíváte se do něj, jak se váš positioning vyvíjel. `/product-marketing` můžete kdykoli spustit znovu a dokument aktualizovat.“
 
 ---

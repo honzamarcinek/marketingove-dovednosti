@@ -2,6 +2,18 @@
 
 Rychlý přehled limitů hashtagů, počtů znaků a hranic viditelného textu na každé velké sociální síti.
 
+## Obsah
+
+- [Instagram](#instagram)
+- [Facebook](#facebook)
+- [TikTok](#tiktok)
+- [LinkedIn](#linkedin)
+- [Twitter/X](#twitterx)
+- [YouTube](#youtube)
+- [Pinterest](#pinterest)
+- [Threads (Meta)](#threads-meta)
+- [Tipy k použití](#tipy-k-použití)
+
 ---
 
 ## Instagram

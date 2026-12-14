@@ -2,7 +2,7 @@
 name: emails
 description: "Když uživatel chce vytvořit nebo zlepšit automatizované e-mailové sekvence, nebo se ptá, co poslat, kdy a zda e-mail či flow funguje: uvítací, onboardingové, nurturingové a win-back flow. Bez AI klišé typu „nejde o X, jde o Y“, výčtů „žádné X, žádné Y“ či falešných předmětů „Re:“. Pro studené e-maily viz cold-email. Pro onboarding v aplikaci viz onboarding. Pro SMS viz sms."
 metadata:
-  version: 2.2.0
+  version: 2.2.4
 ---
 
 # Návrh e-mailových sekvencí
@@ -75,6 +75,9 @@ Než vytvoříš sekvenci, ujasni si:
 - Odkazy by měly dělat něco užitečného
 - Další kroky ať jsou zřejmé
 
+Když jeden tok běží pro několik segmentů, liší se verze každého segmentu obsahem: situací, kterou otevírá, příkladem nebo důkazem, který používá, i dalším krokem, o který žádá. Verze, která mění jen pozdrav nebo jedno podstatné jméno, je tentýž e-mail odeslaný dvakrát. Otestuj to tak, že si e-mail jednoho segmentu přečteš pod názvem jiného. Pokud pořád sedí, přepiš ho.
+
+V rámci sekvence přináší každý e-mail něco, co předchozí neměl. Důkaz nebo příklad, který už zazněl, se vrací, jen když k němu pozdější e-mail něco přidá.
 ---
 
 ## Strategie e-mailových sekvencí
@@ -107,6 +110,7 @@ Zvaž:
 - Postavené na přínosu nebo zvědavosti
 - Ideálně 40–60 znaků
 - Emoji otestuj (polarizují)
+- Předmět je tvrzení, které se čte samostatně. Nech v něm podmínku, která k faktu patří („Až 40% sleva na roční tarify“, ne „Až 40% sleva“ s podmínkou až v těle), a nedávej do něj nic, co podklady nedokládají
 
 **Vzorce, které fungují:**
 - Otázka: „Pořád bojujete s X?“
@@ -135,7 +139,7 @@ Klíčové e-maily:
 1. Uvítání + doručení slíbené hodnoty (okamžitě)
 2. Rychlé vítězství (den 1–2)
 3. Příběh/Proč (den 3–4)
-4. Sociální důkaz (den 5–6)
+4. Sociální důkaz (den 5–6). Sociální důkaz (reference, citace zákazníků, počty zákazníků nebo uživatelů, loga, hodnocení, výsledky) pochází jen ze zadání uživatele nebo z produktového marketingového kontextu. Když žádný není, použij zřetelně označený zástupný text, například [citace zákazníka], a řekni uživateli, co má sehnat; nikdy ho nepiš sám. Pokud uživatel přesto chce ukázkové, označ každý přímo v textu (jméno v hranatých závorkách a `[UKÁZKA, před odesláním nahradit]` vedle citace), ne jen v poznámce, aby nemohl odejít tak, jak je.
 5. Překonání námitky (den 7–8)
 6. Představení klíčové funkce (den 9–11)
 7. Konverze (den 12–14)
@@ -298,8 +302,20 @@ Klišé specifická pro e-maily:
 
 ---
 
+## Oprava existující sekvence
+
+Když je úkolem opravit koncept, změň, co je špatně, a nech, co je správně.
+
+- Přepiš nebo odstraň jen věty, které fakta vyvracejí nebo nedokládají, a k tomu to, co zadání jmenuje (překlep, tón, délka)
+- Nech všechno, co fakta dokládají: co produkt dělá a pro koho, konkrétní údaje, podmínky nabídky, strukturu i načasování
+- Nepřidávej žádné tvrzení, sekci ani e-mail, o které zadání nežádalo
+
+Opravená sekvence, která je přesná, ale ztratila správné konkrétní údaje z konceptu, je přepis. Čtenář přišel o obsah, jehož odstranění nikdo nechtěl.
+
+---
 ## Formát výstupu
 
+Když zadání určuje výstup („jen opravenou sekvenci“, „vrať ty čtyři e-maily“), dodej tyto e-maily a nic jiného: žádný seznam změn, žádný výčet odstraněného, žádné poznámky za posledním e-mailem. Cokoli dalšího patří do samostatné zprávy.
 ### Přehled sekvence
 ```
 Název sekvence: [Název]
@@ -355,7 +371,7 @@ Implementaci najdeš v [registru nástrojů](https://github.com/coreyhaines31/ma
 | **Customer.io** | Automatizace podle chování | ✓ | [customer-io.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/customer-io.md) |
 | **Mailchimp** | E-mailový marketing pro malé firmy | ✓ | [mailchimp.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/mailchimp.md) |
 | **Nitrosend** | AI-nativní e-mail (sekvence přes prompty) | ✓ | [nitrosend.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/nitrosend.md) |
-| **Resend** | Transakční e-maily přívětivé pro vývojáře | ✓ | [resend.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/resend.md) |
+| **Resend** | Transakční e-maily a automatizace spouštěné událostmi, přívětivé pro vývojáře | ✓ | [resend.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/resend.md) |
 | **SendGrid** | Transakční e-maily ve velkém | - | [sendgrid.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/sendgrid.md) |
 | **Kit** | Zaměřený na tvůrce/newslettery | ✓ | [kit.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/kit.md) |
 | **AXL** ◆ | E-mail v rámci all-in-one CRM a prodejní platformy | ✓ | [axl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/axl.md) |

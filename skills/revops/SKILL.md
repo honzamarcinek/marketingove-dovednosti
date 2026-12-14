@@ -2,7 +2,7 @@
 name: revops
 description: "Když uživatel chce navrhnout revenue operations nebo se ptá, kdy je lead připravený pro obchod či proč se obchod a marketing neshodnou na kvalitě leadů: fáze životního cyklu, MQL a SQL, scoring, routing, předávka, fáze pipeline, automatizace v CRM. Outbound copy viz cold-email. E-mailové flow viz emails."
 metadata:
-  version: 2.2.6
+  version: 2.3.0
 ---
 
 # RevOps
@@ -193,9 +193,10 @@ WHERE COALESCE(is_test_account, FALSE) = FALSE
 | Konverzní poměry mezi fázemi | Kde obchody umírají |
 | Průměrná doba ve fázi | Kde obchody váznou |
 | Rychlost pipeline | Tržby za den protékající funnelem |
-| Poměr pokrytí | Hodnota pipeline vs. kvóta (cíl 3–4×) |
+| Poměr pokrytí | Hodnota pipeline vs. zbývající kvóta; potřebné pokrytí je 1 ÷ míra výher, ne paušální 3–4× |
 | Míra výher podle zdroje | Které kanály přinášejí skutečné tržby |
 
+Konverzi mezi fázemi měř na dozrálých kohortách, ne jako SQL z tohoto období dělené MQL z tohoto období. Zpětné plánování od cílových tržeb, rychlost, pokrytí vážené podle fází a rozdíl mezi získanou (sourced) a ovlivněnou (influenced) pipeline najdeš v [references/pipeline-math.md](references/pipeline-math.md).
 ---
 
 ## Automatizační workflow v CRM

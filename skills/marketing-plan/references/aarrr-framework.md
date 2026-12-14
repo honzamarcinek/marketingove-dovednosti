@@ -2,6 +2,17 @@
 
 AARRR („pirátské metriky“ Davea McClurea) je páteří každého plánu, který tento skill vytváří. Tento dokument je úvod + rozhodovací pravidla, kdy která fáze dostane prioritu.
 
+## Obsah
+
+- [Pět fází](#pět-fází)
+- [Proč AARRR pro řazení plánu](#proč-aarrr-pro-řazení-plánu)
+- [Značka a obsah — ne fáze, ale průřezová vrstva](#značka-a-obsah--ne-fáze-ale-průřezová-vrstva)
+- [Diagnostika hlavního omezení — která fáze AARRR má největší páku?](#diagnostika-hlavního-omezení--která-fáze-aarrr-má-největší-páku)
+- [Strategické vzorce fázi po fázi](#strategické-vzorce-fázi-po-fázi)
+- [Jak přiřadit krok k fázi](#jak-přiřadit-krok-k-fázi)
+- [Když rozdělení podle AARRR není rovnoměrné](#když-rozdělení-podle-aarrr-není-rovnoměrné)
+- [Poznámka k pořadí prezentace](#poznámka-k-pořadí-prezentace)
+
 ## Pět fází
 
 | Fáze | Otázka | Běžné metriky |

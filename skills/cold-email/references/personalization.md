@@ -12,6 +12,7 @@ Křestní jméno, název firmy, pracovní pozice. Samozřejmost, která už nic 
 
 Problémy, trendy a regulatorní výzvy specifické pro obor. Škálovatelné díky mikrosegmentaci.
 
+Na této úrovni je personalizací samotný segment, takže se pro něj píše celý e-mail: problém, kterým otevírá, důkaz, který používá, i prosba. Vyměnit ve společném textu jen název oboru je úroveň 1 s delším slučovacím polem. Viz „Psaní pro celý seznam“ ve skillu.
 > Většina týmů v oboru {{industry}} bojuje s {{lead gen problem}}, což často vede ke zbytečné práci.
 
 ### Úroveň 3 — Role
@@ -50,7 +51,7 @@ Z knihy „30 Minutes to President's Club“:
 
 **Krok 3:** Vytvoř 5 „spouštěcích šablon“ — předem napsaných personalizačních odstavců pro každý spouštěč, s plynulým přechodem k problému.
 
-Personalizace musí logicky navazovat na problém. Vznikne tak 5 znovupoužitelných spouštěčů, zatímco zbytek e-mailu zůstává stejný. Špičkový SDR tak napíše personalizovaný e-mail **za méně než 3 minuty**.
+Personalizace musí logicky navazovat na problém. Vznikne tak 5 znovupoužitelných spouštěčů, zatímco zbytek e-mailu zůstává v rámci jednoho segmentu stejný. Mezi segmenty se mění i problém a důkaz. Špičkový SDR tak napíše personalizovaný e-mail **za méně než 3 minuty**.
 
 ## Čtyři „-grafické“ principy (Becc Holland)
 

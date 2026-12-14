@@ -2,7 +2,7 @@
 name: cro
 description: "Když uživatel chce víc konverzí ze stránky nebo formuláře, nebo se ptá, proč stránka nekonvertuje, co změnit jako první, nebo zda přidat či odebrat pole nebo prvek: landing page, stránky s ceníkem, lead formuláře nebo URL sdílená ke zpětné vazbě. Pro registrační flow viz signup. Pro aktivaci viz onboarding. Pro popupy viz popups. Pro samotné spuštění testu viz ab-testing."
 metadata:
-  version: 2.0.6
+  version: 2.2.1
 ---
 
 # Optimalizace konverzního poměru (CRO)
@@ -17,6 +17,7 @@ Než doporučíš změny v těchto oblastech, načti odpovídající referenci. 
 |---|---|---|
 | Opouštění lead, kontaktních, demo nebo poptávkových formulářů; pole, validace, mobilní formuláře | [form.md](references/form.md) | Rozhodování o polích, rozvržení formulářů, chyby, důvěra, měření a experimenty specifické pro formuláře |
 | Nápady na experimenty pro homepage, ceník, demo, landing page, stránku funkce nebo stránku se zdroji | [experiments.md](references/experiments.md) | Hypotézy podle typu stránky a testy napříč stránkami; pro návrh testu a měření použij **ab-testing** |
+| Zjednodušení stávající stránky, hero sekce nebo formuláře; přeplněná či nepřehledná obrazovka; doložení, co přepis ubral | [screen-simplification.md](references/screen-simplification.md) | Test tří odpovědí, počty slov, tlačítek, východů a kroků před a po a skript na počítání slov |
 
 ## Úvodní posouzení
 
@@ -47,6 +48,7 @@ Analyzuj stránku v těchto dimenzích, seřazených podle dopadu:
 - Příliš vágní nebo příliš chytračení (na úkor srozumitelnosti)
 - Snaha říct všechno místo toho nejdůležitějšího
 
+Přeplněnou obrazovku prožeň testem tří odpovědí v [screen-simplification.md](references/screen-simplification.md).
 ### 2. Účinnost titulku
 
 **Vyhodnoť:**
@@ -79,6 +81,7 @@ Analyzuj stránku v těchto dimenzích, seřazených podle dopadu:
 - Jsou nejdůležitější prvky vizuálně výrazné?
 - Je tu dost volného prostoru?
 - Podporují obrázky sdělení, nebo od něj odvádějí pozornost?
+- **První obrazovka nejdřív na mobilu:** Je v šířce telefonu ještě před scrollováním vidět slib, aspoň jeden důkaz a telefonní číslo nebo hlavní akce?
 
 ### 5. Signály důvěry a sociální důkaz
 
@@ -89,7 +92,7 @@ Analyzuj stránku v těchto dimenzích, seřazených podle dopadu:
 - Hodnocení a počty recenzí
 - Bezpečnostní odznaky (kde to dává smysl)
 
-**Umístění:** u CTA a za tvrzeními o přínosech
+**Umístění:** u CTA, za tvrzeními o přínosech a aspoň jeden důkaz viditelný na první obrazovce telefonu
 
 V ČR: pro e-shopy mají silnou váhu hodnocení na Heurece (odznak „Ověřeno zákazníky“). Zákon o ochraně spotřebitele zakazuje falešné recenze a vyžaduje informovat, zda a jak se pravost recenzí ověřuje.
 
@@ -139,11 +142,13 @@ Pro klíčové prvky (titulky, CTA) navrhni 2–3 alternativy se zdůvodněním.
 - Jasné positioning pro studené návštěvníky
 - Rychlá cesta k nejčastější konverzi
 - Obsloužit jak „připravené koupit“, tak „ještě zkoumající“
+- Kontrola první obrazovky v šířce telefonu: slib, důkaz a telefonní číslo nebo hlavní CTA viditelné bez scrollování
 
 ### CRO landing page
 - Shoda sdělení se zdrojem návštěvnosti
 - Jediné CTA (pokud možno odstranit navigaci)
 - Kompletní argumentace na jedné stránce
+- Kontrola první obrazovky v šířce telefonu: slib, důkaz a telefonní číslo nebo hlavní akce viditelné bez scrollování
 
 ### CRO stránky s ceníkem
 - Jasné srovnání tarifů

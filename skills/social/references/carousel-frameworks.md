@@ -4,6 +4,18 @@ Pět narativních architektur slide po slidu pro karusely – karusely na Instag
 
 Karusel není článek z blogu nasekaný do čtverců. Je to obsah na proswipování a každý slide má dva úkoly: doručit jednu myšlenku a udělat další swipe neodolatelným. Tyto frameworky zachycují struktury, které se opakovaně objevují u úspěšných karuselů; ber je jako výchozí struktury k přizpůsobení, ne jako rigidní vzorce – a počítej s tím, že je ověříš na vlastní analytice.
 
+## Obsah
+
+- [Výběr frameworku](#výběr-frameworku)
+- [Framework A: Value-Stack (4–14 slidů)](#framework-a-value-stack-414-slidů)
+- [Framework B: Problem-Proof (6–10 slidů)](#framework-b-problem-proof-610-slidů)
+- [Framework C: Hack List (6–10 slidů)](#framework-c-hack-list-610-slidů)
+- [Framework D: Rant Callout (4–8 slidů)](#framework-d-rant-callout-48-slidů)
+- [Framework E: Demo Walkthrough (5–11 slidů)](#framework-e-demo-walkthrough-511-slidů)
+- [Poznámky k platformám](#poznámky-k-platformám)
+- [Kontrolní seznam pro produkci](#kontrolní-seznam-pro-produkci)
+- [Měření, co fungovalo](#měření-co-fungovalo)
+
 ## Výběr frameworku
 
 | Tvůj obsah je… | Použij | Proč |

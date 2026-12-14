@@ -2,6 +2,15 @@
 
 Tato rubrika o 17 oblastech je zdrojem pravdy pro sekci 3 („Současný stav“) každého marketingového plánu. Každou oblast ohodnoť 0–5 podle dostupných materiálů a pak napiš 2–4větou „interpretaci tvaru“, která pojmenuje, kde se shlukují silné stránky a mezery.
 
+## Obsah
+
+- [Jak hodnotit](#jak-hodnotit)
+- [17 oblastí (každá hodnocena 0–5)](#17-oblastí-každá-hodnocena-05)
+- [Jak spočítat součet + přečíst tvar](#jak-spočítat-součet--přečíst-tvar)
+- [Běžné tvary](#běžné-tvary)
+- [Když je hodnocení subjektivní](#když-je-hodnocení-subjektivní)
+- [Když existuje dřívější obodovaný audit](#když-existuje-dřívější-obodovaný-audit)
+
 ## Jak hodnotit
 
 **Z bohatých materiálů.** Když tým sdílel decky, dřívější audity obsahu, dokument o brand voice, přepis kickoffu, snímky z app storu a analytiky — ohodnoť každou oblast z těchto podkladů. Do nadpisu sekce napiš „hodnoceno z materiálů“, aby tým mohl oponovat tam, kde má lepší data.

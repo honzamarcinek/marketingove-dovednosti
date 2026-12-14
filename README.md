@@ -29,6 +29,8 @@ Knihovna je zdarma a pod licencí MIT. Partneři uvedení níže financují **or
 
 > ◆ **[Livestorm](https://livestorm.co)** — *Webinars & virtual events.* Browser-based platform for webinars, virtual events, and online meetings, with registration pages, live engagement, recordings, and analytics. A REST API, webhooks, and an official MCP server let agents create events, manage registrants, and pull attendance data. → [Integration guide](tools/integrations/livestorm.md)
 
+> ◆ **[Manifold MCP](https://manifoldmcp.com)** — *SEO tools.* One MCP server sign-in gives Claude, ChatGPT, or Cursor live data from Google search, AI answers, Search Console, Analytics, Google Maps, Reddit, TikTok, Instagram, YouTube, Facebook, LinkedIn, ad libraries, app stores, Amazon, Google Shopping, and company/people enrichment — without an account at each platform. Free plan includes 250 credits/month. → [Integration guide](tools/integrations/manifold-mcp.md)
+
 > ◆ **[AXL](https://axl.tech)** — *AI-native sales & marketing OS.* Comes with a hosted MCP server. Agents can build and operate connected websites, CRM, booking, payments, email campaigns, AI chatbots, messaging, courses, live and automated webinars, video hosting and automations from one customer history. → [Integration guide](tools/integrations/axl.md)
 <!-- PARTNERS:END -->
 
@@ -44,35 +46,23 @@ Skilly jsou markdownové soubory, které AI agentům dávají specializované zn
 
 Skilly na sebe odkazují a staví na sdíleném kontextu. Základem je skill `product-marketing` – každý další skill ho nejdřív zkontroluje, aby pochopil váš produkt, cílovou skupinu a positioning, než cokoli udělá.
 
-```
-                            ┌──────────────────────────────────────┐
-                            │          product-marketing           │
-                            │ (ostatní skilly ho čtou jako první)  │
-                            └──────────────────┬───────────────────┘
-                                               │
-    ┌──────────────┬─────────────┬─────────────┼─────────────┬──────────────┬──────────────┐
-    ▼              ▼             ▼             ▼             ▼              ▼              ▼
-┌──────────┐ ┌──────────┐ ┌──────────┐ ┌────────────┐ ┌──────────┐ ┌─────────────┐ ┌───────────┐
-│  SEO a   │ │   CRO    │ │ Obsah a  │ │ Placené a  │ │  Růst a  │ │  Prodej a   │ │ Strategie │
-│  obsah   │ │          │ │   copy   │ │   měření   │ │ udržení  │ │    GTM      │ │           │
-├──────────┤ ├──────────┤ ├──────────┤ ├────────────┤ ├──────────┤ ├─────────────┤ ├───────────┤
-│seo-audit │ │cro       │ │copywritin│ │ads         │ │referrals │ │revops       │ │mktg-ideas │
-│ai-seo    │ │signup    │ │copy-edit │ │ad-creative │ │free-tools│ │sales-enable │ │mktg-psych │
-│site-arch │ │onboarding│ │cold-email│ │ab-testing  │ │churn-    │ │launch       │ │customer-  │
-│programm  │ │popups    │ │emails    │ │analytics   │ │ prevent  │ │pricing      │ │ research  │
-│schema    │ │paywalls  │ │social    │ │            │ │community │ │competitors  │ │reverse-   │
-│content   │ │          │ │video     │ │            │ │lead-magnt│ │comp-profile │ │ eng-mktg  │
-│aso       │ │          │ │image     │ │            │ │co-mktg   │ │directory    │ │           │
-│link-build│ │          │ │sms       │ │            │ │          │ │prospecting  │ │           │
-└────┬─────┘ └────┬─────┘ └────┬─────┘ └─────┬──────┘ └────┬─────┘ └──────┬──────┘ └─────┬─────┘
-     │            │            │              │             │              │              │
-     └────────────┴─────┬──────┴──────────────┴─────────────┴──────────────┴──────────────┘
-                        │
-         Skilly na sebe navzájem odkazují:
-           copywriting ↔ cro ↔ ab-testing
-           revops ↔ sales-enablement ↔ cold-email
-           seo-audit ↔ schema ↔ ai-seo
-           customer-research → copywriting, cro, competitors
+```mermaid
+flowchart TD
+    PM["<b>product-marketing</b><br/><i>(ostatní skilly ho čtou jako první)</i>"]
+
+    PM --> SEO & CRO & CC & PAID & GR & GTM & STRAT
+
+    SEO["<b>SEO a obsah</b><br/><br/>seo-audit<br/>ai-seo<br/>site-architecture<br/>programmatic-seo<br/>schema<br/>content-strategy<br/>aso<br/>link-building"]
+    CRO["<b>CRO</b><br/><br/>cro<br/>signup<br/>onboarding<br/>popups<br/>paywalls"]
+    CC["<b>Obsah a copy</b><br/><br/>copywriting<br/>copy-editing<br/>cold-email<br/>emails<br/>social<br/>video<br/>image<br/>sms"]
+    PAID["<b>Placené kanály a měření</b><br/><br/>ads<br/>ad-creative<br/>ab-testing<br/>analytics"]
+    GR["<b>Růst a udržení</b><br/><br/>referrals<br/>free-tools<br/>churn-prevention<br/>community-marketing<br/>lead-magnets<br/>co-marketing"]
+    GTM["<b>Prodej a GTM</b><br/><br/>revops<br/>sales-enablement<br/>launch<br/>pricing<br/>competitors<br/>competitor-profiling<br/>directory-submissions<br/>prospecting"]
+    STRAT["<b>Strategie</b><br/><br/>marketing-ideas<br/>marketing-psychology<br/>customer-research<br/>reverse-engineer-marketing"]
+
+    SEO & CRO & CC & PAID & GR & GTM & STRAT --> XREF
+
+    XREF["<b>Skilly na sebe navzájem odkazují</b><br/><br/>copywriting ↔ cro ↔ ab-testing<br/>revops ↔ sales-enablement ↔ cold-email<br/>seo-audit ↔ schema ↔ ai-seo<br/>customer-research → copywriting, cro, competitors"]
 ```
 
 Úplnou mapu závislostí najdete v sekci **Související skilly** u každého skillu.
@@ -163,6 +153,14 @@ CLI zjistí, které agenty máte nainstalované, a zeptá se, kam instalovat. Pr
 > npx skills add honzamarcinek/marketingove-dovednosti -a claude-code
 > ```
 
+Nebo je nainstalujte přes [GitHub CLI](https://cli.github.com/manual/gh_skill):
+
+```bash
+gh skill install honzamarcinek/marketingove-dovednosti --all
+```
+
+Bez `--all` se příkaz zeptá, které skilly nainstalovat. Když ho spouští agent, přidejte proto `--all`, a pro instalaci do `.claude/skills/` také `--agent claude-code`. Příkaz je zatím v režimu preview.
+
 ### Možnost 2: Plugin pro Claude Code
 
 Instalace přes vestavěný systém pluginů v Claude Code:
@@ -238,7 +236,7 @@ npx skillkit install honzamarcinek/marketingove-dovednosti --list
 
 ### Možnost 8: ZIP archivy skillů pro Claude web
 
-Stáhněte požadovaný `<name>-claude-web.zip` z [Releases](https://github.com/honzamarcinek/marketingove-dovednosti/releases/latest) a v Claude použijte **Customize → Skills → + Create skill → Upload a skill**. Každý archiv obsahuje jeden skill. Oprávnění účtu a spouštění kódu musí skilly povolovat.
+Stáhněte požadovaný `<name>-claude-web.zip` z [Releases](https://github.com/honzamarcinek/marketingove-dovednosti/releases/latest) a v Claude použijte **Customize → Skills → + Create skill → Upload a skill**. Každý archiv obsahuje jeden skill. Oprávnění účtu a spouštění kódu musí skilly povolovat. Nenahrávejte **Source code (zip)**, který GitHub přikládá ke každému vydání: obsahuje celý repozitář, ne jeden skill, takže ho Claude odmítne.
 
 Archiv pro web používá výslovně zkontrolovaný kratší popis; instrukce a zdroje zůstávají zachované. Přiložený webový manifest uvádí skilly, jejichž popis ještě čeká na kontrolu; nově vytvořené poznámky k releasu vynechané skilly také shrnují. Instalace ZIPu nenastaví lokální CLI, MCP servery, přihlašovací údaje ani související skilly. Obsah archivů, zdrojové varianty a neověřená omezení klientů popisuje [balení a ověřování releasů](docs/skill-release-packaging.md).
 
@@ -275,6 +273,10 @@ mv .claude/product-marketing-context.md .agents/product-marketing.md 2>/dev/null
 ```
 
 Skilly jako zálohu stále kontrolují `.claude/` i původní název `product-marketing-context.md`, takže pokud migraci neprovedete, nic se nerozbije.
+
+### Složky pro jednotlivé klienty agentur
+
+Pracovní prostory s jednou značkou zůstávají u výchozího souboru `.agents/product-marketing.md`. Agentury s více klienty mohou `product-marketing.md` každého klienta (ve stejném formátu, případně i se souborem kontrol specifických pro klienta) uložit do `.agents/brands/<slug>/` nebo `./brands/<slug>/` a při spuštění skillu složku klienta jmenovat.
 
 ### Úplná mapa přejmenování
 
@@ -385,6 +387,7 @@ Skilly můžete vyvolat i přímo:
 ## Související knihovny
 
 - [design-skills](https://github.com/zstvns/design-skills) od Zacha Stevense: skilly pro design značky, loga, webu, tiskovin a motion designu. Čte `.agents/product-marketing.md` kvůli cílové skupině, tónu a konkurentům a zapisuje `.agents/brand.md` a `.agents/design.md`, které skilly `image`, `ad-creative`, `video`, `social` a `sales-enablement` čtou kvůli barvám, písmu a souborům loga.
+- [marketingskills-tr](https://github.com/berkantshn/marketingskills-tr) od FALCREB: turecká lokalizace stejných skillů (55 skillů, MIT) s tureckým právem, platebními poskytovateli a platformami. Instaluje se jako samostatný plugin.
 
 ## Přispívání
 
@@ -397,7 +400,7 @@ Pokyny k přidávání a vylepšování skillů najdete v [CONTRIBUTING.md](CONT
 Tento repozitář je odvozené dílo. Autorem originálu je **Corey Haines**.
 
 - **Originál:** [Marketing Skills](https://github.com/coreyhaines31/marketingskills), © 2025 Corey Haines, licence MIT
-- **Výchozí verze překladu:** 2.14.47 (6. 12. 2026)
+- **Výchozí verze překladu:** 2.14.59 (11. 12. 2026)
 - **Co se změnilo:** texty skillů, reference a dokumentace jsou přeložené do češtiny a doplněné o poznámky k českému trhu a právu. Balík se jmenuje `marketingove-dovednosti`. Překlad vznikl s pomocí AI (Claude).
 - **Co zůstalo:** názvy skillů, CLI nástroje a technické návody v `tools/` jsou z originálu.
 

@@ -4,6 +4,15 @@ Tento dokument přiřazuje každý marketingový skill a každou relevantní MCP
 
 > **Poznámka k rozsahu.** Skilly níže jsou v tomto repozitáři `marketingskills`. Několik odkazů míří na volitelné nástroje ze sousedních marketplace pro Claude Code (např. `vercel:agent-browser`, `compound-engineering:diagram-maker`) — pokud nejsou nainstalované, nahraď je ekvivalenty. Když plán odkazuje na skill nebo nástroj, který není k dispozici, vrať se k podkladové taktice a uveď to v otevřených rozhodnutích sekce 13.
 
+## Obsah
+
+- [Teze](#teze)
+- [Marketingové skilly přiřazené k AARRR](#marketingové-skilly-přiřazené-k-aarrr)
+- [MCP a API přiřazené k AARRR](#mcp-a-api-přiřazené-k-aarrr)
+- [Odemykání schopností podle fáze financování](#odemykání-schopností-podle-fáze-financování)
+- [Test konkrétního příkladu](#test-konkrétního-příkladu)
+- [Když stack (zatím) neplatí](#když-stack-zatím-neplatí)
+
 ## Teze
 
 Malý tým + fCMO + agentní nástroje = výkon tradičního marketingového oddělení o 15–20 lidech. Skilly + MCP zachycují postupy, které dřív vyžadovaly samostatného člověka na každý kanál.

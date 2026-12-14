@@ -2,7 +2,7 @@
 name: image
 description: "Když uživatel chce vytvořit, vygenerovat, upravit nebo optimalizovat marketingové obrázky, nebo se ptá, jaký přístup zvolit (generovat, navrhnout, nebo nafotit): hero obrázky na blog, grafiky na sociální sítě, produktové mockupy, bannery, OG obrázky. Pro obrázky do reklam viz ad-creative. Pro video viz video."
 metadata:
-  version: 2.0.8
+  version: 2.1.0
 ---
 
 # Obrázky
@@ -45,7 +45,8 @@ Vyber správný nástroj pro danou práci:
 | **AI generování** | Originální obrázky z textových promptů | Gemini/Nano Banana, Flux, Ideogram | Hero obrázky na blog, grafiky na sociální sítě, lifestylové scény |
 | **AI úpravy** | Úprava existujících obrázků | Gemini image, Flux, GPT Image | Odstranění pozadí, změny stylu, varianty |
 | **Designové nástroje** | Šablonové assety konzistentní se značkou | Canva, Figma | Profilové bannery, šablony pro sociální sítě, prezentace |
-| **Screenshot + překryv** | Ukázky produktového UI | Screenshot z prohlížeče + překryv kódem | Produktové mockupy, oznámení funkcí |
+| **Screenshot + překryv** | Ukázky produktového UI | Screenshot z prohlížeče + překryv kódem | Produktové mockupy, oznámení funkcí (první volba) |
+| **Produktové UI postavené kódem** | Zjednodušené obrazovky produktu v HTML/CSS nebo z tvých skutečných komponent, pak vyfocené | Prohlížeč, Playwright, tvoje knihovna komponent | Použitelný screenshot zatím není, idealizovaná demo data, OG obrázky, UI, které se ještě mění |
 | **Fotobanky** | Obecné byznysové/lifestylové scény | Unsplash, Pexels | Když na rychlosti záleží víc než na jedinečnosti |
 
 ---
@@ -79,6 +80,9 @@ Potřebuješ v obrázku text/titulky?
 ├── Ano → možnosti: Ideogram, Gemini image, GPT Image, Recraft
 └── Ne ↓
 
+Děláš čínské formáty pro sociální sítě (vícestránkové posty na Xiaohongshu/RedNote, covery článků na WeChatu)?
+├── Ano → možnosti jsou Canva (čínské šablony), vygenerovat a přidat překryv, CardCrafter (formáty čínských platforem, API/MCP); čínské znaky zkontroluj očima, protože FLUX a Ideogram v testech třetích stran text CJK nezvládly. Pravidla platforem a hledání viz reference chinese-platforms ve skillu social
+└── Ne ↓
 Potřebuješ konzistenci produktu/značky napříč mnoha obrázky?
 ├── Ano → možnosti: Flux a Gemini image (více referencí), Recraft (brandové styly)
 └── Ne ↓
@@ -151,7 +155,7 @@ Hodí se pro týmy s design systémem nebo potřebou pixelové přesnosti.
 | Potřebuješ 20 velikostních variant jednoho návrhu | Ano (Canva Magic Resize) | Ne |
 | Unikátní hero obrázek k článku na blogu | Ne | Ano |
 | Opakovaná šablona pro sociální sítě | Ano | Ne |
-| Produktový mockup se skutečným UI | Ne (použij screenshoty) | Ne (vymyšlené UI) |
+| Produktový mockup se skutečným UI | Ne (použij screenshoty nebo UI postavené kódem) | Ne (vymyšlené UI) |
 | Abstraktní/kreativní vizuál | Ne | Ano |
 
 ---
@@ -194,7 +198,7 @@ Obrázky pro organické příspěvky podle platformy.
 
 ### Produktové mockupy a screenshoty
 
-Ukaž UI svého produktu v kontextu. AI modely si UI vymýšlejí — na tohle je nepoužívej.
+Ukaž UI svého produktu v kontextu. AI modely si UI vymýšlejí — na tohle je nepoužívej. Na prvním místě jsou skutečné screenshoty; alternativou je UI postavené kódem.
 
 1. **Pořiď skutečné screenshoty** produktu ve 2× rozlišení
 2. **Zasaď je do mockupů zařízení** — rám prohlížeče, šablony notebooku nebo telefonu
@@ -203,6 +207,14 @@ Ukaž UI svého produktu v kontextu. AI modely si UI vymýšlejí — na tohle j
 
 **Nástroje:** Browser DevTools (screenshot), Shottr (Mac), CleanShot X nebo CLI `screencapture`.
 
+**Když skutečný screenshot nejde použít, postav UI kódem.** Pokud funkce ještě nevyšla, skutečná data jsou soukromá nebo nepřehledná, nebo potřebuješ idealizovaná demo data, postav zjednodušenou obrazovku produktu v HTML/CSS (nebo vykresli své skutečné komponenty s demo daty) a vyfoť ji ve 2× rozlišení headless prohlížečem.
+
+- **Střídmost:** 3–7 skutečných textů, které vyprávějí příběh; na všechno ostatní šedé zástupné pruhy. Ořízni to na část obrazovky, kde se příběh odehrává.
+- **Test plakátu:** samotný snímek musí příběh odvyprávět bez popisku.
+- **Vyhni se pěti chybám:** příliš mnoho detailů, vzhled wireframu, uzavření do krabičky, ploché světlo bez hloubky a nudný text.
+- **Zůstaň poctivý:** je to marketingová ilustrace produktu, ne tvrzení, že přesně takhle vypadá. Použij své skutečné barvy, písmo a komponenty a neukazuj funkce, které nemáš.
+
+Obdobou pro video jsou [produktové filmy renderované kódem](../video/references/code-rendered-product-films.md). Hotovou sadou je [Stageshow](https://github.com/benjitaylor/skills/tree/main/stageshow), nepovinná instalace od třetí strany.
 ### Bannery pro profily a katalogy
 
 Bannery pro profily, zápisy v katalozích a stránky na marketplacech. Často první vizuální dojem.
@@ -318,7 +330,7 @@ Generuj OG obrázky programově pro stránky s dynamickým obsahem (články na 
 
 ## Časté chyby
 
-1. **Použití AI na screenshoty produktového UI** — modely si rozhraní vymýšlejí; pořiď skutečné screenshoty
+1. **Použití AI na screenshoty produktového UI** — modely si rozhraní vymýšlejí; pořiď skutečné screenshoty, nebo UI postav kódem a vyfoť ho
 2. **Vynechání optimalizace obrázků** — neoptimalizované obrázky jsou častou příčinou pomalých stránek a hero obrázek bývá LCP prvkem
 3. **Chybějící OG obrázek** — sdílené odkazy bez náhledového obrázku vypadají rozbitě
 4. **Špatný poměr stran** — před generováním vždy zkontroluj specifikace platformy

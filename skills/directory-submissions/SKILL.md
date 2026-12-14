@@ -2,7 +2,7 @@
 name: directory-submissions
 description: "Když uživatel chce zalistovat produkt v katalozích startupů, SaaS, AI, MCP a recenzí, nebo se ptá, které katalogy se vyplatí či zda zápisy fungují: Product Hunt, G2, Capterra, AlternativeTo, MCP registry, awesome listy, české katalogy (Firmy.cz, Heureka, Zboží.cz) a tracker zápisů. Pro širší launch viz launch. Pro další link building viz link-building."
 metadata:
-  version: 2.2.1
+  version: 2.2.2
 ---
 
 # Zápisy do katalogů

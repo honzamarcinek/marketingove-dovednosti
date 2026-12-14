@@ -4,6 +4,16 @@ Adaptováno z příspěvku od @imMamdouhaboammar (PR #418).
 
 Tento podklad použij, když brána kvality trhu otevře otázku „je tenhle trh dost velký, aby se kolem něj dalo plánovat?“, nebo když se uživatel přímo zeptá, jak velký trh je. Cílem je obhajitelné rozpětí, které podpoří rozhodnutí (vstoupit, zúžit, ověřit, nebo se vyhnout). Přesně vypadající číslo bez viditelného výpočtu napáchá víc škody než poctivé rozpětí.
 
+## Obsah
+
+- [Nejdřív definuj trh](#nejdřív-definuj-trh)
+- [TAM, SAM, SOM srozumitelně](#tam-sam-som-srozumitelně)
+- [Čtyři metody měření](#čtyři-metody-měření)
+- [Důkazy a míra jistoty](#důkazy-a-míra-jistoty)
+- [Karta atraktivity trhu](#karta-atraktivity-trhu)
+- [Kam to v plánu vstupuje](#kam-to-v-plánu-vstupuje)
+- [Časté chyby](#časté-chyby)
+
 ## Nejdřív definuj trh
 
 Měření vágní kategorie („zdravotnictví“, „SaaS“) dá nesmyslné číslo. Než cokoli odhadneš, napiš jednovětou definici trhu, která pokrývá geografii, kupujícího, případ užití a cenový model.

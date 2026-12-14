@@ -134,6 +134,9 @@ U ročních plánů nebo předplatného s vysokou hodnotou:
 
 ## Sekvence dunningových e-mailů
 
+Tyto šablony ukazují možný harmonogram a pravidla. Než je použiješ pro koncept
+určený zákazníkovi, ověř všechna data, změny přístupu a uchování dat podle
+platných fakturačních pravidel. Tvrzení, která nedokážeš ověřit, vynech.
 ### E-mail 1: Platba neprošla (den 0)
 
 **Tón:** Přátelský, věcný. Žádný poplach.

@@ -6,6 +6,16 @@ Tohle řeší dvě vědecké metody. V sekci 8 (Tržby) a sekci 10 (Výhled na 1
 
 Výňatek a adaptace z knihy *Founding Marketing* od Coreyho Hainese. Příklady níže pracují s dolary jako v původním zdroji; pro české klienty dosaď vlastní čísla v Kč — logika výpočtu je stejná.
 
+## Obsah
+
+- [Metoda 1 — podle tržeb (5–40 % ročních tržeb)](#metoda-1--podle-tržeb-540--ročních-tržeb)
+- [Metoda 2 — podle cíle (zpětně dopočítaná z cílových tržeb)](#metoda-2--podle-cíle-zpětně-dopočítaná-z-cílových-tržeb)
+- [Růstová trajektorie podle VC (pravidlo 3-3-2-2-2)](#růstová-trajektorie-podle-vc-pravidlo-3-3-2-2-2)
+- [Výpočet CAC (blended, ne jen z placených kanálů)](#výpočet-cac-blended-ne-jen-z-placených-kanálů)
+- [Realita prognóz](#realita-prognóz)
+- [Jak se to promítne do plánu](#jak-se-to-promítne-do-plánu)
+- [Kdy zvolit kterou metodu](#kdy-zvolit-kterou-metodu)
+
 ## Metoda 1 — podle tržeb (5–40 % ročních tržeb)
 
 **Směr:** rozpočet → cíl tržeb.

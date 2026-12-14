@@ -58,6 +58,10 @@ skills/your-skill-name/
 - Přidej příklady vstupů a výstupů
 - Pokryj běžné okrajové případy
 
+### 6. Pořadí výstupu: nejdřív výsledek, nakonec zdroje a předpoklady
+
+Když skill vytváří audit, návrh, plán nebo analýzu, dej na začátek hotový výsledek, ne úvodní vysvětlování a upozornění. Na konec přidej krátkou poznámku **Zdroje a předpoklady**: o co se výstup opíral (zkontrolované soubory, načtené stránky nebo data z nástrojů s daty) a jaké má předpoklady nebo neověřené mezery. Stávající skilly mohou tuto konvenci převzít při svých aktualizacích; neupravuj kvůli ní všechny skilly najednou.
+
 ## Vylepšování stávajících skillů
 
 1. Důkladně si přečti stávající skill

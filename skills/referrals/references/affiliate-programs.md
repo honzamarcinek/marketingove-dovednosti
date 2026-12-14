@@ -7,6 +7,7 @@ Podrobné vodítko pro budování a řízení affiliate programů.
 - Platnost cookie
 - Nábor affiliate partnerů
 - Vybavení affiliate partnerů
+- Ověření stávajícího partnerského odkazu
 - Nástroje a platformy (nástroje pro doporučovací programy, nástroje pro affiliate programy, výběr nástroje)
 - Prevence podvodů (běžné podvody s doporučeními, preventivní opatření)
 
@@ -94,6 +95,23 @@ Dej affiliate partnerům:
 
 ---
 
+## Ověření stávajícího partnerského odkazu
+
+Použij, když partner už doporučující odkaz sdílí a potřebuje vědět, zda se mu pořád připisuje (například poté, co program poslal nový odkaz nebo změnil nabídku).
+
+1. Vezmi obě přesné URL: tu, která se skutečně posílá zákazníkům (včetně případného zkracovače), a tu, kterou program dodává teď. Každý řetězec přesměrování projdi zvlášť z čisté relace běžným požadavkem **GET**; `HEAD` může vrátit jiný stav, aniž by prošel cestu zákazníka:
+
+   ```sh
+   set -o pipefail
+   curl -sS --location --max-redirs 8 --max-time 20 --dump-header - --output /dev/null -- "$url" \
+     | awk 'tolower($0) ~ /^(http\/|location:)/'
+   ```
+
+   Pokud cesta potřebuje cookies, použij pro každý odkaz samostatný soubor cookies a hodnoty cookies ani ID jednotlivých kliknutí nedávej do sdílených poznámek. Pokud měření závisí na prohlížeči, použij zdokumentovaný test kliknutí dané sítě; kontrola hlaviček není úplný test konverze od začátku do konce.
+2. Porovnej, co rozhoduje o atribuci: partnerský klíč sítě, přítomnost ID kliknutí, konečný výsledek HTTP, trh a viditelnou nabídku nebo registrační CTA. Každá síť má vlastní parametry; podívej se do její dokumentace. PartnerStack například používá `ps_partner_key` s `ps_xid` nebo `gspk` s `gsxid` (nejdřív dekóduj dotaz v URL a dekóduj i klíč, pokud vypadá zakódovaně; viz jejich [průvodce sdílením odkazů](https://support.partnerstack.com/hc/en-us/articles/360009184274-Sharing-your-link)). Klíč porovnej se známým klíčem partnera nebo s přesným odkazem dodaným pro daný účet. Samotný název kampaně nebo UTM vlastnictví nedokazuje.
+3. Používej URL ke sdílení tak, jak ji program vydal, ne URL landing page ani vygenerované ID kliknutí. Dva odkazy mohou nést stejný partnerský klíč, a přesto vést na různé nabídky: nesoulad nabídky hlas odděleně od atribuce. Měřené přesměrování dokazuje jen výsledek na úrovni odkazu; u otázky na provizi zkontroluj v partnerském dashboardu doporučenou registraci a stav provize.
+
+---
 ## Nástroje a platformy
 
 ### Nástroje pro doporučovací programy

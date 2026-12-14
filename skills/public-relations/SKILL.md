@@ -2,7 +2,7 @@
 name: public-relations
 description: "Když uživatel chce mediální pokrytí, nebo se ptá, co říct novináři, zda má příběh zpravodajskou hodnotu či jak zvládnout krizi: pitche, tiskové zprávy, mediální seznamy, HARO, komentáře, příprava na podcast, newsjacking (public relations, ne pull requesty). Pro katalogy viz directory-submissions. Pro launche viz launch. Pro cold outreach na potenciální zákazníky viz cold-email."
 metadata:
-  version: 1.3.1
+  version: 1.3.2
 ---
 
 # Public relations a earned media
@@ -59,7 +59,7 @@ PR nenahrazuje distribuci. Násobí ji.
 
 **Inbound platformy pro žádosti médií (HARO, Qwoted atd.)** — viz [references/press-platforms.md](references/press-platforms.md)
 
-**Psaní tiskové zprávy a volba, kde ji distribuovat** (vlastní newsroom, bezplatné weby, placené agentury, API volatelné agentem) — viz [references/press-releases.md](references/press-releases.md). Tisková zpráva je záznam, ne pitch. Sama o sobě pokrytí získá jen zřídka.
+**Psaní tiskové zprávy a volba, kde ji distribuovat** (vlastní newsroom, bezplatné weby, placené agentury, API volatelné agentem), a také jak zprávu dostat přes redakční kontrolu agentury — viz [references/press-releases.md](references/press-releases.md). Tisková zpráva je záznam, ne pitch. Sama o sobě pokrytí získá jen zřídka.
 
 **Kam pitchovat (média, podcasty, newslettery)** — viz [references/media-outlets.md](references/media-outlets.md). Pro katalogy startupů/SaaS/AI použij samostatný skill `directory-submissions` — jiný záměr, jiný seznam.
 

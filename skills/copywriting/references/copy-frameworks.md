@@ -381,7 +381,7 @@ Když kterýkoli krok chybí, čtenář se zasekne. Bez nepohodlí = žádný d�
 
 | Krok | Kde obvykle žije | Příklad |
 |------|------------------------|---------|
-| Současné nepohodlí | Nadtitulek, podtitulek nebo titulek postavený na problému | „Poslat někomu odkaz na rezervaci termínu by nemělo být trapné“ |
+| Současné nepohodlí | Podtitulek nebo titulek postavený na problému | „Poslat někomu odkaz na rezervaci termínu by nemělo být trapné“ |
 | Lepší vize | Titulek nebo podtitulek | „Domlouvání schůzek, které je ohleduplné k oběma stranám“ |
 | Cesta k akci | CTA + podpůrný důkaz | „Začněte plánovat zdarma“ |
 

@@ -4,6 +4,7 @@ Ani nejlepší cold e-mail nic nezmůže, pokud skončí ve spamu. Doručitelnos
 
 Obsah: [pravidla poskytovatelů](#pravidla-googlu-yahoo-a-microsoftu) · [nastavení odesílání](#nastavení-odesílání) · [zahřívání](#zahřívání) · [samotný e-mail](#samotný-e-mail) · [ověření před odesláním](#ověř-před-odesláním) · [monitoring](#monitoring) · [pravidla pro zastavení](#pravidla-pro-zastavení-stop-loss) · [časté chyby](#časté-chyby) · [nástroje](#nástroje)
 
+Každodenní provoz kampaní (přijímání schránek, denní limity, kapacita vůči počtu leadů, zaseknuté leady, doplňování a denní provozní kontrola) je v [sending-ops.md](sending-ops.md).
 Čísla zde pocházejí převážně od dodavatelů odesílací infrastruktury a z vlastních pokynů poskytovatelů pošty. Poskytovatelé pošty mění vymáhání bez upozornění, takže údaje o objemech ber jako výchozí bod a rozhodovat nech vlastní testy umístění.
 
 ## Pravidla Googlu, Yahoo a Microsoftu
@@ -40,6 +41,7 @@ Pravidla Googlu pro hromadné odesílatele platí pro poštu na osobní účty G
 
 Příklad: 500 odeslání denně ≈ 20 schránek po 25 ≈ 7–10 domén. Follow-upy se do denního objemu započítávají.
 
+U malých programů platí přísnější výchozí hodnoty z [sending-ops.md](sending-ops.md): začni na 5–10 cold e-mailech na schránku, strop dej na 20 a celkový součet napříč kampaněmi drž nejvýš na počtu schránek × 10.
 Plánuj rezervy. Měj 10–20 % domén navíc zahřátých a nečinných, aby šlo spálenou doménu vyměnit bez zastavení programu.
 
 ## Zahřívání
@@ -91,7 +93,8 @@ Rozhodni o nich před spuštěním a vymáhej je automaticky, kde to nástroj um
 | Umístění do doručené pošty pod ~70 % u schránky nebo domény | Vyřaď ji z rotace, vrať do zahřívání, vyšetři příčinu |
 | Stížnosti na spam se blíží 0,1 % | Pozastav, sniž objem, zreviduj cílení a text |
 | Doména se objeví na velkém blocklistu | Přestaň z ní posílat; nech ji vyřadit z blocklistu nebo ji odstav |
-| Míra odpovědí pod ~1 % po 300+ odeslání | Zastav kampaň; cílení nebo nabídka je špatně a víc objemu to jen zhorší |
+| Míra lidských odpovědí pod ~1 % po 300+ odeslání nebo žádná pozitivní odpověď, když kohorta dokončí krok 2 | Zastav kampaň; cílení nebo nabídka je špatně a víc objemu to jen zhorší. Pravidla pro ponechání, prodloužení a ukončení viz [readout-and-sample-size.md](readout-and-sample-size.md) |
+| Skóre zahřívání schránky pod 90 | Stáhni ji z kampaní a vrať do zahřívání |
 
 ## Časté chyby
 

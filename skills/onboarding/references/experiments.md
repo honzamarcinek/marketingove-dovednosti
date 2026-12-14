@@ -45,7 +45,7 @@ Ucelený seznam A/B testů a experimentů pro onboarding a aktivaci uživatelů.
 | Délka checklistu | 3–5 položek vs. 5–7 položek |
 | Gamifikace | Odznaky, odměny, úspěchy |
 | Sdělení o dokončení | Viditelnost „X % hotovo“ |
-| Výchozí bod | Začít na 20 % vs. 0 % |
+| Výchozí bod | Porovnat zdánlivý náskok při stejném množství zbývající práce se startem na 0 % |
 | Momenty oslavy | Ocenit dokončení |
 
 ---

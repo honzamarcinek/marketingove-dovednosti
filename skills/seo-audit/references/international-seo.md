@@ -1,6 +1,14 @@
-# Mezinárodní SEO: důkazy a zdroje
+# Mezinárodní SEO: checklist auditu, důkazy a zdroje
 
-Podrobné důkazy k sekci Mezinárodní SEO a lokalizace ve skillu SEO Audit. Uspořádáno podle témat s URL zdrojů a klíčovými citacemi.
+Kontroly auditu mezinárodního SEO a lokalizace (viz [Checklist auditu](#checklist-auditu)) a podrobné důkazy, o které se opírají, uspořádané podle témat s URL zdrojů a klíčovými citacemi.
+
+## Obsah
+- [Hreflang](#hreflang)
+- [Kanonizace a i18n](#kanonizace-a-i18n)
+- [Mezinárodní sitemapy](#mezinárodní-sitemapy)
+- [Struktura URL](#struktura-url)
+- [Kvalita obsahu napříč jazykovými verzemi](#kvalita-obsahu-napříč-jazykovými-verzemi)
+- [Checklist auditu](#checklist-auditu)
 
 ---
 
@@ -230,3 +238,77 @@ Je to problém jen u 1 mil.+ stránek nebo 10 000+ stránek měněných denně. 
 Google určuje publikum podle: „místních adres a telefonních čísel na stránkách, použití místního jazyka a měny, odkazů z jiných místních webů nebo signálů z vašeho Business Profile.“
 
 - [Google: Managing Multi-Regional Sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
+
+---
+
+## Checklist auditu
+
+Kontroly, které při auditu provedeš. Důkazy a zdroje ke každé z nich jsou v sekcích výše.
+
+### Hreflang
+
+Tři rovnocenné způsoby umístění: HTML `<link>` v `<head>`, HTTP hlavičky `Link`, `<xhtml:link>` v XML sitemapě. Pokud používáš více způsobů, musí se shodovat – konfliktní signály způsobí, že Google daný pár zahodí. U 10+ jazykových verzí dej přednost sitemapě (žádná váha stránky, žádné náklady na požadavek).
+
+**Zkontroluj:**
+- Odkaz sám na sebe na každé stránce (stránka musí uvádět sama sebe v sadě hreflang)
+- Vzájemné odkazy (pokud A ukazuje na B, B musí ukazovat zpět na A – jinak se ignorují oba)
+- Platné kódy: jazyk ISO 639-1 + volitelně region ISO 3166-1 Alpha 2 (např. `cs`, `cs-CZ`, `en-GB` – nikdy `en-UK` ani `cz`)
+- Zvaž `x-default` pro uživatele s neodpovídajícím jazykem/regionem, mířící na vhodnou záložní stránku; je doporučený, ne povinný pro platnost ostatních anotací.
+- Všechny cílové URL vracejí 200, jsou indexovatelné a odpovídají své kanonické URL
+- Žádné duplicitní kódy jazyk-region mířící na různé URL
+
+**Časté chyby:** chybějící odkazy na sebe. Chybějící zpětný tag / jednosměrné odkazy. Neplatné kódy jako `en-UK` (použij `en-GB`). Nekanonické, 404 nebo blokované cíle. Konfliktní anotace v HTML a sitemapě. Uveď dotčené URL a vztahy; neusuzuj, že jedna rozbitá anotace znehodnotí všechny ostatní vzájemné páry. Google dokáže platné obousměrné vztahy dál zpracovat. Viz [doporučení Googlu k lokalizovaným stránkám](https://developers.google.com/search/docs/specialty/international/localized-versions#guidelines-for-all-methods).
+
+**Ve velkém měřítku:** podřízené prvky `<xhtml:link>` se nepočítají do limitu 50 000 URL na sitemapu, ale úzkým hrdlem se stává limit velikosti souboru 50 MB (při plném hreflang počítej s 2 000–5 000 URL na soubor). Zaměř hreflang na stránky, které dostávají návštěvnost ve špatném jazyce – na každé stránce není nutný. Pro Bing: doplň `<html lang>` a `<meta http-equiv="content-language">` (Bing bere hreflang jako slabý signál).
+
+### Kanonizace u vícejazyčných webů
+
+- Každá jazyková verze stránky musí být kanonická sama na sebe (např. `/ar/page` má canonical na `/ar/page`)
+- Nikdy nedávej canonical napříč jazyky (z francouzštiny na angličtinu) – nekanonickou jazykovou verzi to úplně potlačí
+- Kanonická URL musí být v sadě hreflang – pokud není, celý hreflang se ignoruje
+- Při konfliktu má canonical přednost před hreflang
+- Protokol/doména musí být konzistentní v canonical, hreflang i sitemapě (`https` + stejná varianta domény)
+- Stránkované jazykové verze: kanonický odkaz sám na sebe pro každou stránku (nikdy canonical ze stránky 2+ na stránku 1)
+
+**Časté chyby:** všechny jazykové verze mají canonical na angličtinu (zabíjí indexaci), kanonická URL není v sadě hreflang (tiše ignorováno), nesoulad protokolu mezi canonical a hreflang, CMS nastavuje canonical hlubokých stránek na domovskou stránku.
+
+### Mezinárodní sitemapy
+
+**Zkontroluj:**
+- Jmenný prostor `xmlns:xhtml` na `<urlset>`, každý `<url>` obsahuje `<xhtml:link>` pro všechny jazykové verze včetně sebe
+- Pokud je potřeba záložní varianta, uveď vhodnou alternativu `x-default`; všechny URL absolutní (celý protokol + doména)
+- Index sitemap v Search Console a v robots.txt; děl podle typu obsahu, ne podle jazykové verze
+
+**Úskalí v Next.js:** `alternates.languages` automaticky NEZAHRNUJE `<xhtml:link>` odkazující na URL v `<loc>` – aktuální jazyk musíš přidat explicitně.
+
+### Struktura URL jazykových verzí
+
+**Doporučeno:** podadresáře (`/en/`, `/ar/`). **Přijatelné:** subdomény nebo národní domény (ccTLD). **Nedoporučeno:** parametry URL (`?lang=en`).
+
+**Zkontroluj:**
+- Konzistentní strategii jazykových prefixů; prefix u všech jazykových verzí (skrytí jazyka v URL brání Googlu rozlišit verze)
+- Kořenová URL je ošetřená jako `x-default` s přesměrováním, nebo servíruje obsah výchozího jazyka
+- Žádné vyjednávání obsahu podle IP/Accept-Language (Googlebot: americké IP, bez hlavičky Accept-Language)
+- Konzistence koncového lomítka a velikosti písmen v jazykových cestách, canonical, hreflang a sitemapách
+- Přesměrování 301 z nekanonického formátu na kanonický
+
+**Poznámka:** přehled Mezinárodní cílení v Search Console je zrušený. Geotargeting stojí na hreflang, signálech obsahu a vzorcích odkazů.
+
+### Kvalita obsahu napříč jazykovými verzemi
+
+**Kvalita překladu:**
+- Obsah přeložený AI není sám o sobě spam (postoj Googlu z roku 2025), ale škálované nekvalitní překlady mohou spustit zásady proti zneužívání škálovaného obsahu
+- Google určuje jazyk podle viditelného obsahu – přelož VEŠKERÝ obsah stránky (title, description, nadpisy, text), ne jen šablonu
+- Překlad jen šablony/navigace při ponechání hlavního obsahu v původním jazyce vytváří duplicity
+
+**Tenké jazykové verze:**
+- Systém Helpful Content působí na celý web – mnoho tenkých jazykových verzí může potlačit pozice i silných stránek
+- Tenké jazykové verze neoznačuj noindex (plýtvá crawl budgetem) a nedávej canonical napříč jazyky (koliduje s hreflang)
+- Nejlepší přístup: nevytvářej jazykové verze, které nedokážeš udělat skutečně užitečné
+
+**Zkontroluj:**
+- Všechny jazykové verze mají plně přeložený hlavní obsah (ne jen prvky rozhraní)
+- Žádný téměř identický obsah napříč jazyky („Duplicitní, Google zvolil jinou kanonickou stránku“ v GSC)
+- Hreflang jen pro jazykové verze se skutečným obsahem a poptávkou ve vyhledávání
+- Lokalizované signály: měna, formát telefonu, adresy, kde je to relevantní
+- Nefunkční odkazy hreflang (404, přesměrování) plýtvají crawl budgetem A znehodnocují clustery hreflang

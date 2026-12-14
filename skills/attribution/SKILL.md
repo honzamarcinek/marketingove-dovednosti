@@ -2,7 +2,7 @@
 name: attribution
 description: "Když chce uživatel zjistit, který marketing skutečně přináší tržby, nebo se ptá, zda kanál opravdu funguje, kterým číslům věřit a jak započítat podcasty a dark social: atribuční modely, platformy, které si přisvojují víc, MMM, testy inkrementality a holdout, atribuce z odpovědí zákazníků. Pro tracking a UTM viz analytics. Pro pixely a CAPI viz conversion-tracking. Pro tržby v CRM viz revops. Pro slepá místa AI vyhledávání viz ai-seo."
 metadata:
-  version: 1.2.0
+  version: 1.2.1
 ---
 
 # Atribuce
@@ -105,6 +105,11 @@ Požadavek, který stojí za většinou atribuční práce: **„Google říká 
 | **CRM** | Cokoli obchodník napsal / formulář zachytil | Ruční zadávání, přepisování zdroje leadu, offline obchody bez digitální stopy |
 | **Dotazník (self-reported)** | *Zapamatovatelný* kontakt | Zkreslení vzpomínek; podceňuje nudné, ale reálné kontakty jako retargeting |
 
+**Před porovnáním normalizuj.** Mnoho rozdílů vzniká z definic, ne ze ztraceného měření. Nejdřív srovnej tohle:
+1. **Měna:** převeď vše na jednu měnu jedním zdokumentovaným kurzem a porovnávej hrubé s hrubým (před vratkami, daní a poplatky, nebo po nich, ale na obou stranách stejně).
+2. **Časové pásmo a hranice dne:** den ve Stripe v UTC a den v reklamním účtu v pacifickém čase zařadí objednávky z pozdního večera k různým datům. Český účet obvykle běží v SEČ/SELČ, takže se s UTC rozchází taky.
+3. **ID entit:** páruj podle sdíleného klíče (e-mail, ID zákazníka, ID objednávky). Jeden zákazník pod několika ID nafoukne v jednom nástroji počet „nových zákazníků“.
+4. **Slovník stavů:** „vyhráno“, „zaplaceno“, „aktivní“ a „konvertoval“ znamenají v každém nástroji něco jiného. Než začneš počítat, převeď každý stav na jednu definici.
 **Jak triangulovat:**
 1. **Vyber jeden zdroj pravdy pro počet konverzí** — obvykle CRM nebo backend (systém, kde jsou peníze skutečné). Všechno ostatní vysvětluje, *odkud* konverze přišly, ale nesmí předefinovat, *kolik* jich je.
 2. **Nikdy nesčítej napříč platformami.** Když si konverzi nárokuje Google i Meta, máš jednu konverzi se dvěma žadateli, ne dvě konverze. Deduplikuj proti celkovému číslu ze zdroje pravdy.
@@ -113,7 +118,7 @@ Požadavek, který stojí za většinou atribuční práce: **„Google říká 
 5. **Počítej s mezerou a naplánuj ji.** Reportuj: „Platformy si nárokují N; ověřit dokážeme M; rozdíl tvoří nadhodnocení + view-through + neměřené — tady je naše nejlepší rozdělení.“
 6. **Kde to jde, převeď triangulaci na pravidla** — jakmile máš pro kanál holdout nebo důvěryhodné pásmo z dotazníku, aplikuj v reportingu zdokumentovanou **korekci na úrovni kanálu** (přesuň zásluhu z Direct/brandu do nedoceněného kanálu za testovací období), místo abys předstíral, že surová MTA je pravda. Podrobnosti v `references/measurement-paradigms.md`.
 
-Výstupem je poctivé rozdělení s úrovněmi jistoty, ne falešné sladění na desetinná místa.
+Výstupem je poctivé rozdělení s úrovněmi jistoty, ne falešné sladění na desetinná místa. **Každé číslo, které uvádíš, nese svůj zdroj a období** (např. „412 nákupů, Shopify, 1.–30. listopadu UTC“), aby čtenář dokázal každý údaj dohledat. Když na otázku odpoví jeden zdroj sám, použij ho a spojování vynech.
 
 ### 6. Slepá místa
 
@@ -193,9 +198,10 @@ Dodej **atribuční vyhodnocení**, ne výpis dat:
 [Který systém určuje počet konverzí a proč]
 
 ## Co říká každý zdroj
-| Kanál | Hlášeno platformou | GA | CRM | Self-reported | Náš závěr |
-|-------|-------------------|----|-----|---------------|-----------|
-[Deduplikováno proti zdroji pravdy; nesčítáno]
+| Kanál / metrika | Hlášeno platformou | GA | CRM | Self-reported | Odchylka od zdroje pravdy | Tolerance | Náš závěr |
+|-------|-------------------|----|-----|---------------|------|------|-----------|
+| Tržby, 1.–30. listopadu UTC (kontrola s financemi) | Stripe: 48 200 USD | – | QuickBooks (pravda): 46 900 USD | – | Stripe +2,8 % | ±3 % (vratky, poplatky, načasování výplat) | V toleranci; bez zásahu |
+[Deduplikováno proti zdroji pravdy; nesčítáno. Každou odchylku mimo toleranci prověř. Každý údaj označ zdrojem a obdobím.]
 
 ## Porovnání modelů (pro dlouhé cykly)
 [First-touch vs. last-touch vedle sebe; rozdíl je ten poznatek]

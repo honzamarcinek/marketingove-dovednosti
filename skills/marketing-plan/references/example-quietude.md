@@ -26,6 +26,22 @@ Poznámka k překladu: ukázkový plán je přeložený do češtiny, aby šlo n
 **Datum:** 2026-05-27
 **Stav:** Návrh v1 — k připomínkování týmem
 
+## Obsah
+
+- [1. Shrnutí pro vedení](#1-shrnutí-pro-vedení)
+- [2. Strategický rámec](#2-strategický-rámec)
+- [3. Současný stav](#3-současný-stav)
+- [4. Akvizice](#4-akvizice)
+- [5. Aktivace](#5-aktivace)
+- [6. Udržení](#6-udržení)
+- [7. Doporučení](#7-doporučení)
+- [8. Tržby](#8-tržby)
+- [9. Roadmapa na 90 dní](#9-roadmapa-na-90-dní)
+- [10. Výhled na 12 měsíců](#10-výhled-na-12-měsíců)
+- [11. Marketingový operační stack](#11-marketingový-operační-stack)
+- [12. Banka taktických nápadů — křížový přehled 139 nápadů](#12-banka-taktických-nápadů--křížový-přehled-139-nápadů)
+- [13. Měření, RACI, otevřená rozhodnutí, příloha](#13-měření-raci-otevřená-rozhodnutí-příloha)
+
 ## 1. Shrnutí pro vedení
 
 Quietude postavilo něco vzácného: klinicky ověřený, s brandem konzistentní produkt vedený zakladateli v kategorii, která ještě nemá jméno. Příležitostí na příštích dvanáct měsíců není vymyslet marketingový motor od nuly — je to **přeměnit existující organickou gravitaci v měřitelný, opakovatelný funnel** a teprve po uzavření seedu na něj navrstvit placenou akvizici.

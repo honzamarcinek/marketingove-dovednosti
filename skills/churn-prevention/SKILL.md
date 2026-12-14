@@ -2,7 +2,7 @@
 name: churn-prevention
 description: "Když uživatel chce snížit churn, nebo se ptá, proč zákazníci ruší předplatné, zda nabídnout slevu nebo pozastavení: toky zrušení, odchodové dotazníky, záchranné nabídky, dunning a vymáhání neúspěšných plateb. Pro win-back e-maily viz emails. Pro obrazovky upgradu v aplikaci viz paywalls."
 metadata:
-  version: 2.0.7
+  version: 2.0.8
 ---
 
 # Prevence churnu
@@ -73,6 +73,10 @@ Spouštěč → Dotazník → Dynamická nabídka → Potvrzení → Po zrušen�
 **Krok 1: Spouštěč**
 Zákazník klikne v nastavení účtu na „Zrušit předplatné“.
 
+U zákazníka, který už o zrušení požádal, vyřiď nejdřív tuto žádost.
+Zrušení potvrď, jen pokud je skutečně dokončené. Jinak uveď ověřené kroky
+ke zrušení. Případná schválená nabídka je nepovinná a tyto kroky musí zůstat
+dostupné.
 **Krok 2: Odchodový dotazník**
 Zeptej se, proč ruší. To určí, kterou záchrannou nabídku ukázat.
 
@@ -111,6 +115,8 @@ Odchodový dotazník je základ. Dobré kategorie důvodů:
 
 Klíčový poznatek: **přizpůsob nabídku důvodu.** Sleva nezachrání někoho, kdo produkt nepoužívá. Roadmapa funkcí nezachrání někoho, kdo si to nemůže dovolit.
 
+Tyto příklady slouží k návrhu toku. V konceptu určeném zákazníkovi nabízej slevy,
+pozastavení, kredity nebo downgrade, jen pokud je firma schválila.
 **Mapování nabídek na důvody:**
 
 | Důvod zrušení | Primární nabídka | Záložní nabídka |
@@ -323,7 +329,7 @@ Ne všechna selhání jsou stejná. Strategie opakování podle typu zamítnutí
 
 **Osvědčené postupy pro dunningové e-maily:**
 - Přímý odkaz na stránku aktualizace platby (pokud možno bez nutnosti přihlášení)
-- Ukaž, o co přijdou (jejich data, přístup jejich týmu)
+- Načasování opakovaných plateb, termíny, změny přístupu i uchování dat uváděj jen podle fakturačních pravidel a ověřených údajů o účtu. Sekvence výše je ilustrativní. Důsledky, které nedokážeš ověřit, vynech a chybějící údaje označ mimo samotný koncept.
 - Neobviňuj („platba neprošla“, ne „nezaplatili jste“)
 - Uveď kontakt na podporu
 - Prostý text funguje u dunningu líp než graficky navržené e-maily

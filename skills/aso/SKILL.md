@@ -1,8 +1,8 @@
 ---
 name: aso
-description: "Když uživatel chce auditovat nebo optimalizovat stránku aplikace v App Store nebo Google Play, nebo se ptá, jaký název, klíčová slova či screenshoty zvolit nebo proč má málo stažení: podtitulek, popis, hodnocení a srovnání stránky s konkurencí."
+description: "Když uživatel chce auditovat nebo optimalizovat stránku aplikace v App Store nebo Google Play, nebo se ptá, jaký název, klíčová slova či screenshoty zvolit nebo proč má málo stažení: podtitulek, popis, hodnocení a srovnání stránky s konkurencí. Pro kreativu reklam na aplikace viz ad-creative. Pro webové stránky, které vedou k instalaci, viz cro."
 metadata:
-  version: 2.1.0
+  version: 2.1.2
 ---
 
 # ASO audit
@@ -235,9 +235,8 @@ Report musí obsahovat:
 
 ### Apple App Store — klíčová fakta
 
-- Název (30 znaků) + podtitulek (30 znaků) + pole klíčových slov (100 **bajtů**, skryté) = indexovaný text
-- Pole klíčových slov se měří v bajtech, ne znacích — arabština/CJK používají 2–3 bajty na znak
-- **Čeština:** znaky s diakritikou (ě, š, č, ř, ž, ý, á, í, é, ů, ú, ť, ď, ň) zabírají v UTF-8 2 bajty, takže české klíčové slovo s háčky spotřebuje víc ze 100bajtového limitu než stejně dlouhé anglické. Délku ověřuj v bajtech
+- Název (30 znaků) + podtitulek (30 znaků) + pole klíčových slov (100 znaků, skryté) = indexovaný text
+- Pole klíčových slov: App Store Connect vynucuje 100 **znaků** na lokalizaci, takže CJK, arabština i čeština s diakritikou mají k dispozici celých 100, přestože stránka nápovědy Applu uvádí „100 bajtů“. Zbývající počet si ověř v App Store Connect
 - Dlouhý popis se NEindexuje pro vyhledávání — optimalizuj ho jen na konverzi
 - Propagační text (170 znaků) NEovlivňuje vyhledávání (Apple potvrdil)
 - Nikdy neopakuj slova napříč názvem/podtitulkem/polem klíčových slov (Apple indexuje každé slovo jednou)

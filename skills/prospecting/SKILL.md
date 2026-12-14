@@ -2,7 +2,7 @@
 name: prospecting
 description: "Když chce uživatel najít a kvalifikovat prospekty pro outbound, nebo se ptá, koho oslovit první, který signál upřednostnit či kde najít kupce s daným problémem: nákupní signály, obohacení dat, ověření kontaktů, výzkum účtů. Před sekvencí ověř e-maily a LinkedIn nikdy nescrapuj: publikum definuj v Sales Navigatoru a kontakty ber z licencovaných dat. Pro outreach viz cold-email. Pro výzkum konkurence viz competitor-profiling."
 metadata:
-  version: 1.8.0
+  version: 1.9.0
 ---
 
 # Prospecting
@@ -53,6 +53,7 @@ Pokud je k dispozici, vycházej z `product-marketing.md`. Jinak zjisti:
 
 ICP zformuluj jako jednoodstavcové shrnutí plus checklist kritérií splněno/nesplněno. Bez toho nepokračuj do hledání.
 
+**Nejdřív segment, pak zdroj.** Než stáhneš první lead, napiš bolest segmentu jedním řádkem a na každý segment nebo signál sestav samostatný seznam. V jednom projektu porazil úzký segment široký asi 3× v počtu lidských odpovědí na osloveného. U outboundu vedeného jako experimenty jsou výchozí kohorty asi 80 leadů (u Local SMB asi 100); seznam pod asi 25 leadů nejde číst samostatně, takže ho slouč nebo počkej na další vlnu. Zjevně nevhodné leady a duplicity vyřaď před ověřováním, protože ověření stojí kredity. Velikost kohort, týdenní doplňování a doplňování s kontrolou a bez ní najdeš v [references/list-sizing-and-refill.md](references/list-sizing-and-refill.md).
 ### Fáze 2 — Sestav seznam kandidátů (hledání)
 
 Najdi 2–3× víc kandidátů, než kolik uživatel chce ve finálním seznamu — kvalifikace bude výrazně prosévat.
@@ -62,7 +63,7 @@ Najdi 2–3× víc kandidátů, než kolik uživatel chce ve finálním seznamu 
 
 Pokud má uživatel vysoké nároky na kvalitu seznamu, menší je lepší. 25 ověřených leadů porazí 250 převážně nepoužitelných.
 
-U publik z LinkedInu nadefinuj filtry v Sales Navigatoru a kontakty stáhni z licencované databáze. Legitimní zdroje mimo LinkedIn, AI nástroje na tvorbu seznamů, lookalike publika a waterfall obohacení najdeš v [references/sourcing-and-enrichment.md](references/sourcing-and-enrichment.md). Jak hledat účty podle toho, co se u nich právě stalo (nábor, změna práce, používání produktu, investice), gap plays (signál plus mezera, kterou ověříš zvenku — třeba běžící reklamy bez viditelného měření) nebo teplé cesty přes vlastní síť kontaktů, popisuje [references/signal-plays.md](references/signal-plays.md).
+U publik z LinkedInu nadefinuj filtry v Sales Navigatoru a kontakty stáhni z licencované databáze. Legitimní zdroje mimo LinkedIn, AI nástroje na tvorbu seznamů, lookalike publika a waterfall obohacení najdeš v [references/sourcing-and-enrichment.md](references/sourcing-and-enrichment.md). Jak hledat účty podle toho, co se u nich právě stalo (nábor, změna práce, používání produktu, investice), gap plays (signál plus mezera, kterou ověříš zvenku — třeba běžící reklamy bez viditelného měření) nebo teplé cesty přes vlastní síť kontaktů, popisuje [references/signal-plays.md](references/signal-plays.md). Signál je hypotéza: jak ho otestovat proti kontrolní větvi, jaké proměnné nese každý lead se signálem (název signálu, detail, datum, URL, persona, vlna) a jak porovnat náklady na zdroje, najdeš v [references/signal-testing.md](references/signal-testing.md).
 
 ### Fáze 3 — Kvalifikuj každého kandidáta
 
@@ -73,7 +74,7 @@ Obodoj každého kandidáta podle checklistu ICP. Ke každé kvalifikaci přidej
 - **Střední**: jeden důvěryhodný zdroj plus konzistentní výsledky vyhledávání
 - **Nízká**: neúplné nebo nejednoznačné doklady — označ, co zůstává nejisté
 
-U e-mailových kontaktů (větve B2B / SaaS) **vždy ověř doručitelnost před přidáním do finálního seznamu**, a pokud seznam ležel, znovu do 7 dní před odesláním. Pro catch-all domény potřebuješ pevně stanovené pravidlo. Ověřovací kroky, práci s catch-all doménami a seznam potlačených kontaktů popisuje [references/sourcing-and-enrichment.md](references/sourcing-and-enrichment.md). Nepředávej leady s neplatnými nebo rizikovými e-maily.
+U e-mailových kontaktů (větve B2B / SaaS) **vždy ověř doručitelnost těsně před nahráním**, a pokud seznam ležel, znovu do 7 dní před odesláním. Výchozí pravidlo pro catch-all: nech jen nejjistější výsledky (platné adresy a accept-all adresy, které hlubší kontrola vyhodnotí jako platné), hlubší kontrolu pusť jen na výsledky accept-all a co zůstane accept-all, vyřaď, pokud uživatel výslovně nerozhodne jinak. Role adresy vynech, pokud nejsou schválené pro konkrétní kampaň. Odstraň duplicity proti pracovnímu prostoru, blocklistu a seznamu „nekontaktovat“, předchozím kampaním a sesterským značkám, s jedním kontaktem na firmu a kampaň. Nahrávej s vypnutým vlastním ověřováním odesílacího nástroje a pak zkontroluj vzorek, protože i ověřený seznam se může zaseknout ve stavu čekání. Ověřovací kroky, odhady kreditů a seznam potlačených kontaktů popisuje [references/sourcing-and-enrichment.md](references/sourcing-and-enrichment.md). Nepředávej leady s neplatnými nebo rizikovými e-maily.
 
 ### Fáze 4 — Obodoj a seřaď
 
@@ -88,6 +89,7 @@ Pro větve **SaaS, B2B a Local SMB** použij tuto škálu. Větev **Demand-signa
 
 Bodování zpřesňují signály specifické pro každou větev — viz jednotlivé referenční soubory. Výchozí cílový poměr: ~20 % Hot, ~30 % Warm, zbytek Cold/Skip.
 
+Signál zvyšuje skóre, jen když souvisí s bolestí, kterou nabídka řeší. Signál bez vazby na problém je jen hezčí první věta.
 Pak přiřaď **tier účtu**, který určuje, kolik výzkumu a kolik kanálů každý účet dostane: Tier 1 (1:1, top 25–50), Tier 2 (1:několik, segmenty po 20–200 účtech se stejnou bolestí), Tier 3 (1:mnoho). Účty v Tieru 1 dostanou před jakýmkoli oslovením výzkumný brief se zdroji. Tiery, řazení signálů, gap plays a signály z organizační struktury (odchod lídra, chybějící role, růst bez pracovních inzerátů) najdeš v [references/signal-plays.md](references/signal-plays.md), brief a pravidla pro výzkum agentem v [references/account-research.md](references/account-research.md).
 
 ### Fáze 5 — Vytvoř výstupní seznam leadů
@@ -101,6 +103,7 @@ Za tabulku vždy přidej **„Top cíle pro oslovení“** — 3–5 nejlepšíc
 Sloupce se liší podle větve (viz referenční soubory), ale každý seznam leadů obsahuje:
 - skóre, název firmy, kontakt (kde to dává smysl), proč jde o prospekt, zdroj(e), jistotu, datum posledního ověření
 
+U outboundu vedeného jako experimenty nebo doplňovaného po vlnách přidej i personu, vlnu, zdrojový nástroj, signál a datum signálu, aby šel každý segment i každé doplnění číst samostatně.
 ---
 
 ## Právní a etické mantinely
@@ -193,6 +196,7 @@ Sloupce pro SaaS / B2B:
 score,company,domain,industry,size_band,country,signal,contact_name,contact_title,contact_email,email_status,linkedin,source_urls,why_prospect,confidence,verified_date,notes
 ```
 
+Pro outbound vedený jako experimenty přidej: `persona,wave,source_tool,signal_date,signal_url` (`signal_url` slouží jen k dohledání původu, v textu ho nikdy nepoužívej).
 Sloupce pro Local SMB:
 
 ```csv
@@ -212,6 +216,10 @@ score,business,category,area,distance_km,website_status,website_url,social_urls,
 - [ ] Odstraň duplicity (podle domény u SaaS/B2B, podle názvu + adresy u Local SMB)
 - [ ] Každý „Hot“ lead má ověřený kontakt + alespoň jednu URL zdroje
 - [ ] Žádný lead nemá e-mail, který neprošel ověřením v Truelistu (nebo tvém validátoru) — přesuň ho do samostatné skupiny „neplatné“ a upozorni uživatele
+- [ ] Ověřeno do 7 dní před nahráním; nevyhodnocené adresy accept-all vyřazené, pokud uživatel výslovně nerozhodl jinak
+- [ ] Role adresy vyřazené, pokud nejsou schválené pro tuto kampaň (Local SMB: role adresa, kterou firma zveřejňuje jako hlavní kontakt, je v pořádku)
+- [ ] Duplicity odstraněné proti pracovnímu prostoru, seznamu „nekontaktovat“, předchozím kampaním a sesterským značkám; jeden kontakt na firmu a kampaň
+- [ ] Po nahrání zkontrolovaný vzorek v odesílacím nástroji (aktivní, ne zaseknutý v čekání)
 - [ ] Žádný lead označený „Hot“ nepostrádá jasný nákupní signál
 - [ ] Úrovně jistoty jsou poctivé — „Vysoká“ vyžaduje 2 nezávislé zdroje, ne jen dvě tvoje vlastní vyhledávání
 - [ ] Žádné leady ze zakázaného scrapingu (LinkedIn ve velkém, hromadný export z Google Maps atd.)

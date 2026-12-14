@@ -4,6 +4,17 @@ Zkopíruj tento soubor do `.agents/listening-sources.md` ve svém projektu (nebo
 
 Sekce, které nepoužíváš, smaž. Drž soubor krátký a aktuální – zastaralé zdroje jsou horší než žádné.
 
+## Obsah
+
+- [Co sledujeme](#co-sledujeme)
+- [ICP (pro bodování)](#icp-pro-bodování)
+- [Cílové účty](#cílové-účty)
+- [Klíčová slova (signály záměru)](#klíčová-slova-signály-záměru)
+- [Subreddity](#subreddity)
+- [Uložená hledání (ručně / přes prohlížeč)](#uložená-hledání-ručně--přes-prohlížeč)
+- [Nezapojovat se](#nezapojovat-se)
+- [Poznámky pro Clauda](#poznámky-pro-clauda)
+
 ---
 
 ## Co sledujeme
@@ -27,7 +38,7 @@ Používá ho [bodovací rubrika](listening.md#bodovací-rubrika) k posouzení s
 
 Zapojuj se u **každého** relevantního postu těchto účtů. Seznam drž na max. 20–50 účtech.
 
-### LinkedIn (přes prohlížeč – feed procházej v dev-browseru)
+### LinkedIn (přes prohlížeč: použij jakýkoli dostupný nástroj pro prohlížeč)
 - [Jméno] — `linkedin.com/in/handle`
 - [Jméno] — `linkedin.com/in/handle`
 
@@ -93,7 +104,7 @@ Stahují se přes Reddit JSON API v denní smyčce.
 
 ## Uložená hledání (ručně / přes prohlížeč)
 
-URL, které Claude otevírá v dev-browseru a prochází.
+URL, které Claude otevírá v nástroji pro prohlížeč a prochází.
 
 ### LinkedIn Sales Navigator
 - [Název hledání] — `https://linkedin.com/sales/search/people?...`
@@ -119,7 +130,7 @@ Ušetři si lítost.
 ## Poznámky pro Clauda
 
 - Na požadavek „dnešní top 10“ vypiš výstup ve formátu definovaném v [listening.md](listening.md#denní-třídicí-smyčka)
-- Pro LinkedIn a X používej dev-browser s trvalou session (uživatel je přihlášený)
+- Pro LinkedIn a X používej jakýkoli dostupný nástroj pro prohlížeč se session uživatele, až po kontrole rizika pro účet v [listening.md](listening.md#linkedin-a-x-použij-prohlížeč)
 - Pro všechno ostatní používej curl recepty v [listening.md](listening.md#zdroje-a-jednoduché-nástroje-curl-recepty)
 - Výchozí období zpětně: 24 h. Uživatel ho může změnit.
 - Před publikováním se vždy zeptej – vypiš koncepty, uživatel je schválí a publikuje ručně

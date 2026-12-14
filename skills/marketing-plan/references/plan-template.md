@@ -4,6 +4,25 @@ Kanonická šablona pro každý marketingový plán vytvořený tímto skillem. 
 
 Plán Quietude (viz `references/example-quietude.md`) je jeden ilustrativní plán pro spotřebitelského klienta s hardwarem a softwarem. Napodob jeho konkrétnost — kroky s přiděleným vlastníkem, vynechané nápady s důvody a pojmenovaná otevřená rozhodnutí — ne jeho mix kanálů, délky sekcí ani čísla.
 
+## Obsah
+
+- [Titulní blok](#titulní-blok)
+- [Sekce 1 — Shrnutí pro vedení](#sekce-1--shrnutí-pro-vedení)
+- [Sekce 2 — Strategický rámec](#sekce-2--strategický-rámec)
+- [Sekce 3 — Současný stav](#sekce-3--současný-stav)
+- [Sekce 4 — Akvizice](#sekce-4--akvizice)
+- [Sekce 5 — Aktivace](#sekce-5--aktivace)
+- [Sekce 6 — Udržení](#sekce-6--udržení)
+- [Sekce 7 — Doporučení](#sekce-7--doporučení)
+- [Sekce 8 — Tržby](#sekce-8--tržby)
+- [Sekce 9 — Roadmapa na 90 dní](#sekce-9--roadmapa-na-90-dní)
+- [Sekce 10 — Výhled na 12 měsíců](#sekce-10--výhled-na-12-měsíců)
+- [Sekce 11 — Marketingový operační stack](#sekce-11--marketingový-operační-stack)
+- [Sekce 12 — Banka taktických nápadů](#sekce-12--banka-taktických-nápadů)
+- [Sekce 13 — Měření, RACI, otevřená rozhodnutí, příloha](#sekce-13--měření-raci-otevřená-rozhodnutí-příloha)
+- [Závěrečný řádek](#závěrečný-řádek)
+- [Heuristiky pro jednotlivé sekce: „je tahle sekce hotová?“](#heuristiky-pro-jednotlivé-sekce-je-tahle-sekce-hotová)
+
 ---
 
 ## Titulní blok

@@ -76,6 +76,15 @@ Zásady:
 - **Na začátku resetuj stav backendu**, pokud demo používá pevný účet (viz záludnosti)
 - **Používej explicitní čekání** (`waitForURL`, `getByRole(...).waitFor()`) místo pevných pauz
 
+Než přidáš kurzor nebo komentář, počkej na viditelný důkaz, že se akce dokončila. Demo nastavení může ukazovat novou volbu, zatímco uložená hodnota je pořád stará. Výsledek zkontroluj až po akci Save.
+
+```js
+await page.getByRole('combobox', { name: 'Digest schedule' }).selectOption('Weekly');
+await page.getByRole('button', { name: 'Save changes' }).click();
+await page.getByRole('status').filter({ hasText: /^Saved schedule: Weekly$/ }).waitFor({ state: 'visible' });
+```
+
+U trvalého nastavení stránku znovu načti a uloženou hodnotu zkontroluj ještě jednou. Ve finálním MP4 si pusť pasáž po kliknutí a ověř, že je výsledek ve velikosti, ve které video odevzdáváš, čitelný.
 ### 5. Zviditelni kurzor
 
 Playwright spouští DOM události bez viditelného ukazatele, takže diváci nevidí, na co se kliklo. Vlož falešný element kurzoru a zabal kliky a vyplňování do helperů:
@@ -170,6 +179,7 @@ Komentář používá titulky jako scénář.
 - [ ] Každý krok používá správný režim
 - [ ] Kurzor je vidět u každého kliku a vyplnění
 - [ ] Titulky jsou čitelné a nikdy nezakrývají aktivní element
+- [ ] Výsledek každé důležité akce je v odevzdaném MP4 čitelný
 - [ ] Falešný adresní řádek ukazuje veřejnou doménu
 - [ ] Titulková karta funguje jako náhledový obrázek
 - [ ] Konfigurace určená jen pro nahrávání je vrácená

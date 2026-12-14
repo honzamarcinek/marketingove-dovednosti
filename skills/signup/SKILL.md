@@ -2,7 +2,7 @@
 name: signup
 description: "Když chce uživatel zlepšit registraci a spuštění trialu, nebo se ptá, která pole či kroky vyškrtnout nebo zda vyžadovat platební kartu: SSO a odpadání uživatelů ještě před vznikem účtu. Pro to, co se děje po registraci, viz onboarding. Pro lead formuláře, které nezakládají účet, viz cro."
 metadata:
-  version: 2.0.3
+  version: 2.0.4
 ---
 
 # CRO registračního procesu
@@ -239,6 +239,7 @@ Uspořádané takto:
 - Texty popisků, placeholderů, tlačítek a chybových hlášek
 - Návrhy vizuálního rozložení
 
+**Kontrola před odevzdáním:** každé pole, které necháš povinné, se musí dát doložit daty, která firma při registraci skutečně potřebuje (Úvodní posouzení, obchodní omezení); pokud to u některého nejde, vrať se k optimalizaci jednotlivých polí a vyřaď ho nebo odlož. Pokud zjištění tvrdí, že někde lidé odpadávají, a nemáš současnou míru dokončení ani data po polích, vrať se k úvodnímu posouzení a zeptej se, nebo ho označ jako hypotézu a přidej měření. Potvrď, že jsi prošel mobilní postup i krok po odeslání; pokud ne, vrať se k optimalizaci registrace na mobilu a k zážitku po odeslání.
 ---
 
 ## Běžné vzorce registračních procesů

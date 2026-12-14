@@ -53,26 +53,47 @@ Každou adresu ověř dřív, než se dostane do sekvence. Je to nejlevnější 
 
 **Kdy ověřovat**
 - Při obohacení kontaktu.
-- Znovu do 7 dní před odesláním u každého dříve sestaveného seznamu. B2B data průběžně stárnou (odhady dodavatelů se pohybují kolem 2 % měsíčně a 20–30 % ročně).
+- Těsně před nahráním, u každého seznamu. Pokud seznam ležel, ověř ho znovu do 7 dní před odesláním. B2B data průběžně stárnou (odhady dodavatelů se pohybují kolem 2 % měsíčně a 20–30 % ročně).
 - Kontakty v CRM ověřuj znovu každé čtvrtletí a vše starší než 30–60 dní před použitím.
 
+Konkurenty, nevhodné persony, záznamy „nekontaktovat“ a duplicity vyřaď **před** ověřením, abys neplatil kredity za leady, které stejně zahodíš (viz [list-sizing-and-refill.md](list-sizing-and-refill.md)).
 **Co dělat s jednotlivými výsledky**
 
 | Výsledek | Akce |
 |--------|--------|
 | Platný | Odeslat |
 | Neplatný, jednorázový nebo spamová past | Trvale potlačit |
-| Role adresa (info@, sales@) | Vyřadit z osobních sekvencí. V pořádku jen u místních firem, které ji zveřejňují jako hlavní kontakt |
-| **Catch-all (accept-all)** | Viz níže |
+| Role adresa (info@, hello@, sales@, obchod@) | V osobních sekvencích ve výchozím stavu vynech. Zařaď ji jen po výslovném souhlasu pro konkrétní kampaň. Obvyklou výjimkou jsou místní firmy, které ji zveřejňují jako hlavní kontakt |
+| **Catch-all (accept-all)** | Hlubší kontrola, pak výchozí pravidlo níže |
 | Neznámý | Jednou zkus později znovu; pokud je stále neznámý, neodesílej |
 
-**Catch-all domény** přijímají poštu na jakoukoli adresu, takže základní ověření nepozná, zda daná osoba existuje. Tvoří velký podíl B2B domén (odhady dodavatelů 15–28 %). Řeš je pravidlem, ne odhadem:
-1. **Vyhodnoť je** ověřovačem, který jde dál než SMTP kontrola (BounceBan, Scrubby, Truelist a další kombinují dodatečné signály). Některé ověřovače catch-all adresy jen označí jako „rizikové“.
-2. **Catch-all adresy vyhodnocené jako platné posílej ze samostatných schránek s menším objemem**, aby špatná dávka nepoškodila tvé hlavní odesílání.
-3. **Nevyhodnocené catch-all adresy posílej jen u účtů v Tieru 1**, kde účet za to riziko stojí, a bounce na této schránce pečlivě sleduj.
+**Catch-all domény** přijímají poštu na jakoukoli adresu, takže základní ověření nepozná, zda daná osoba existuje. Tvoří velký podíl B2B domén (odhady dodavatelů 15–28 %) a mnohem větší u publika zakladatelů a agentur, kde převládá Google Workspace. V jednom takovém seznamu s 54 adresami jich standardní kontrola označila jako accept-all 36. Rozhodnutí o catch-all může velikost seznamu změnit víc než cokoli jiného.
+
+**Výchozí pravidlo pro catch-all** (použij ho, pokud si uživatel nezvolí něco rizikovějšího):
+1. **Nech jen nejjistější výsledky**: platné adresy a accept-all adresy, které hlubší kontrola vyhodnotí jako platné.
+2. **Hlubší kontrolu pusť jen na výsledky accept-all**, ne na celý seznam. Hlubší kontrola používá ověřovač, který jde dál než SMTP kontrola (BounceBan, Scrubby, strategie Enhanced v Truelistu a další kombinují dodatečné signály). Některé ověřovače catch-all adresy jen označí jako „rizikové“. Ve výše uvedeném seznamu 54 adres hlubší kontrola vyhodnotila 26 z 36 jako platné, 7 jako neplatné a 3 zůstaly accept-all. Bez ní by dvě třetiny seznamu skončily v koši, nebo by se posílaly naslepo.
+3. **Co zůstane accept-all** i po hlubší kontrole, vyřaď. Posílej to, jen když s tím uživatel výslovně souhlasí, a pak jen u účtů v Tieru 1, ze samostatných schránek s menším objemem a s pečlivým sledováním bounců.
+
+S tímto pravidlem měla jedna sada kampaní tří značek 11 bounců na asi 3 700 odeslání (0,29 %).
+
+**Odhad kreditů na ověření.** Hlubší kontrola stojí víc než standardní (v jednom nastavení 3 kredity za adresu; ceník svého ověřovače si ověř). Odhad udělej, než ji spustíš:
+
+```text
+kredity = velikost seznamu × 1 (standardní kontrola) + počet accept-all × cena hlubší kontroly
+kredity na odeslatelný lead = kredity ÷ (platné + vyhodnocené jako platné)
+```
+
+U seznamu s 54 adresami při 1 kreditu za standardní kontrolu: 54 + 36 × 3 = 162 kreditů, z toho 108 šlo na hlubší kontrolu a koupilo 26 odeslatelných leadů, asi 4 kredity za každý. Cenu určuje podíl výsledků accept-all, takže ho před ověřením celého seznamu odhadni z malého vzorku publika. Pokud hlubší kontrola stojí na jeden vyhodnocený lead víc než získání nového, získej raději další.
 
 **Tvrdé limity:** drž bounce pod 2 % na kampaň (pod 1 % je špička) a nad touto hranicí automaticky pozastav. Viz referenci k doručitelnosti ve skillu cold-email.
 
+### Po nahrání: past zaseknutého ověření
+
+I ověřený seznam se může v odesílacím nástroji zaseknout. Nahrání 70 ověřených leadů do nástroje se zapnutým vlastním ověřováním je převedlo do stavu čekání, který se nikdy nevyřešil, a nic se neodeslalo.
+
+- Když už je seznam ověřený, **nahrávej s vypnutým vlastním ověřováním odesílacího nástroje**.
+- **Po nahrání zkontroluj v odesílacím nástroji vzorek**: otevři pár leadů a ověř, že mají stav aktivní (ne čekající nebo ověřovaný) a že jsou v kampani naplánované.
+- Když leady uvíznou v čekání, místo čekání je odstraň a nahraj znovu s vypnutým ověřováním v nástroji.
 ## Seznam potlačených kontaktů
 
 Veď jeden seznam potlačených kontaktů, synchronizovaný do všech nástrojů, které odesílají (e-mailový nástroj, nástroj pro LinkedIn, dialer, CRM), a kontroluj ho před každým odesláním:
@@ -84,6 +105,16 @@ Veď jeden seznam potlačených kontaktů, synchronizovaný do všech nástrojů
 - Žádosti o nekontaktování a žádosti o výmaz dat (v EU včetně námitek podle čl. 21 GDPR)
 
 Klíčem jsou e-mail, URL na LinkedInu a telefonní číslo, aby člověk odstraněný v jednom kanálu zmizel ze všech.
+
+**Seznam „nekontaktovat“.** Konkurenti, agentury a každý, kdo řekl ne, patří na seznam „nekontaktovat“, který kontroluješ před každým nahráním, nejen před odesláním. Odhlášení z odesílacího nástroje do něj pravidelně exportuj (aspoň před každým nahráním), aby se odhlášení z jedné kampaně nebo značky promítlo do dalšího seznamu.
+
+**Před každým nahráním odstraň duplicity** v tomto pořadí:
+1. Odesílací pracovní prostor (všichni, kdo už v něm v nějaké kampani jsou)
+2. Blocklist a seznam „nekontaktovat“
+3. Předchozí kampaně včetně ukončených
+4. Každá sesterská značka, která sdílí pracovní prostor nebo stejné publikum
+
+Pak nech **jeden kontakt na firmu a kampaň**, aby dva lidé z jedné firmy nedostávali tutéž sekvenci ve stejné dny.
 
 ## Původ dat
 

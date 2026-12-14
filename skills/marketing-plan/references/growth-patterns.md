@@ -4,6 +4,17 @@ Výhled na 12 měsíců v každém plánu (sekce 10) popisuje trajektorii. Tento
 
 Výňatek a adaptace z knihy *Founding Marketing* od Coreyho Hainese. Částky jsou v dolarech jako v původním zdroji.
 
+## Obsah
+
+- [Dlouhá, pomalá rampa smrti v SaaS](#dlouhá-pomalá-rampa-smrti-v-saas)
+- [Dva skutečné vzorce růstu (a mýtus exponenciály)](#dva-skutečné-vzorce-růstu-a-mýtus-exponenciály)
+- [Vrstvení růstových křivek — kanál × produkt × trh](#vrstvení-růstových-křivek--kanál--produkt--trh)
+- [Pravidlo alokace zdrojů 70/20/10](#pravidlo-alokace-zdrojů-702010)
+- [Týdenní rytmus sledování a upozornění na plató](#týdenní-rytmus-sledování-a-upozornění-na-plató)
+- [Růstová trajektorie VC 3-3-2-2-2](#růstová-trajektorie-vc-3-3-2-2-2)
+- [Jak to ovlivňuje plán](#jak-to-ovlivňuje-plán)
+- [Provozní vodítka pro plánovače](#provozní-vodítka-pro-plánovače)
+
 ## Dlouhá, pomalá rampa smrti v SaaS
 
 Pitch decky ukazují hokejku. Skutečný růst ukazuje řadu S-křivek — každá představuje samostatnou fázi, po níž následuje plató, které prověří odhodlání a kreativitu.

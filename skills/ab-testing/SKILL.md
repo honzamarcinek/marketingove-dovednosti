@@ -2,7 +2,7 @@
 name: ab-testing
 description: "Když chce uživatel plánovat, spouštět nebo vyhodnocovat A/B testy, nebo potřebuje úsudek: je výsledek skutečný, můžeme test ukončit, která verze vyhrála, vyplatí se to vůbec testovat; velikost vzorku, délka testu, signifikance, hypotézy a backlog experimentů. Pro nastavení měření viz analytics. Pro opravy konverzí na úrovni stránky viz cro."
 metadata:
-  version: 2.0.7
+  version: 2.0.9
 ---
 
 # Nastavení A/B testu
@@ -146,6 +146,7 @@ Když změna zasáhne jen návštěvníky, kteří s ní interagují (video v he
 - Jedna smysluplná změna
 - Dost odvážná, aby byl rozdíl znát
 - Věrná hypotéze
+- Ve faktoriálním návrhu (dva titulky × dva obrázky) jsou buňky, které sdílejí úroveň faktoru, v tomto prvku totožné. Sdílený prvek napiš jednou a použij ho slovo od slova. Buňka, která navíc mění strukturu, inscenaci nebo přidává tvrzení, zkresluje faktor, který měla izolovat
 
 ---
 

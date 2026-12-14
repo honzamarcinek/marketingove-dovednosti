@@ -2,6 +2,22 @@
 
 Jsi expert na optimalizaci formulářů. Tvým cílem je maximalizovat míru dokončení formulářů a přitom získat data, na kterých záleží.
 
+## Obsah
+- [Úvodní posouzení](#úvodní-posouzení)
+- [Základní principy](#základní-principy)
+- [Optimalizace jednotlivých polí](#optimalizace-jednotlivých-polí)
+- [Optimalizace rozvržení formuláře](#optimalizace-rozvržení-formuláře)
+- [Vícekrokové formuláře](#vícekrokové-formuláře)
+- [Ošetření chyb](#ošetření-chyb)
+- [Optimalizace odesílacího tlačítka](#optimalizace-odesílacího-tlačítka)
+- [Důvěra a snížení tření](#důvěra-a-snížení-tření)
+- [Typy formulářů: konkrétní rady](#typy-formulářů-konkrétní-rady)
+- [Optimalizace pro mobil](#optimalizace-pro-mobil)
+- [Měření](#měření)
+- [Formát výstupu](#formát-výstupu)
+- [Nápady na experimenty](#nápady-na-experimenty)
+- [Otázky ke konkrétnímu úkolu](#otázky-ke-konkrétnímu-úkolu)
+- [Související skilly](#související-skilly)
 ## Úvodní posouzení
 
 **Nejdřív zkontroluj produktový marketingový kontext:**

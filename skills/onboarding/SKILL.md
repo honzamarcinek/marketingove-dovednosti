@@ -2,7 +2,7 @@
 name: onboarding
 description: "Když uživatel chce lepší onboarding a aktivaci, nebo se ptá, proč noví uživatelé nezůstávají nebo co má udělat první relace: první spuštění, aha momenty, checklisty, prázdné stavy, čas do hodnoty. Pro samotný registrační flow viz signup. Pro onboardingové e-maily viz emails."
 metadata:
-  version: 2.0.6
+  version: 2.0.8
 ---
 
 # CRO onboardingu
@@ -44,7 +44,7 @@ Ukazuj posun. Oslavuj dokončení. Zviditelni cestu. (Mechanismy viz psychologie
 
 Principy, díky kterým mechaniky pokroku, checklisty a výzvy skutečně fungují:
 
-- **Efekt darovaného pokroku (Endowed Progress Effect)** — lidé dokončují rychleji, když už je pokrok za ně rozjetý. Checklist, který začíná na „20 % hotovo“ (jeden krok dokončený za ně), vede zhruba k **+40 % dokončení** oproti startu na 0 %. Dej uživatelům náskok, nenuť je začínat od nuly.
+- **Efekt darovaného pokroku (Endowed Progress Effect)** — lidé vytrvají víc, když pokrok už vypadá rozjetý, i když jim zbývá stejně práce. Ve studii Nunese a Drèzeho z myčky aut zákazníci uplatnili 34 % karet, které měly 2 z 10 razítek předvyplněná, oproti 19 % prázdných karet na 8 razítek (v obou případech bylo potřeba stejných 8 nákupů). Náskok v checklistu ber jako hypotézu k otestování; přínos u SaaS studie neměří.
 - **Pravidlo vrcholu a konce (Peak-End Rule)** — uživatelé si pamatují zážitek podle nejintenzivnějšího momentu (*vrcholu*) a *konce*, ne podle průměru. Vytvoř jasný vrchol (výhru, wow, oslavu) a každou relaci zakonči pozitivně.
 - **Pravidlo Zlatovlásky (Goldilocks Rule)** — motivace vrcholí, když úkol není ani moc snadný, ani moc těžký, ale *akorát* na hraně schopností. Nalaď první kroky tak, aby byly zvládnutelné, ale ne triviální.
 - **Behaviorální model BJ Fogga** — chování nastane, jen když se ve stejný okamžik potkají **motivace × schopnost × podnět**. Pokud se krok neděje, jedna ze tří věcí chybí: zvyš motivaci, zjednoduš to (schopnost), nebo přidej lépe načasovaný podnět.
@@ -224,6 +224,7 @@ U každého problému: zjištění → dopad → doporučení → priorita
 - Spouštěče e-mailové sekvence
 - Plán metrik
 
+**Kontrola před odevzdáním:** pojmenuj aktivační událost i s kohortou a pozorovacími okny. Pokud aktivace není definovaná nebo stojí na korelaci z nedokončených kohort, vrať se před doporučením změn flow k definici aktivace a k hledání aha momentu. Pak ověř, že k této události vede každá položka checklistu, prázdný stav i výzva (pokud ne, vrať se k návrhu onboardingového flow) a že plán metrik vykazuje míru aktivace a čas do aktivace podle kohort (pokud ne, vrať se k měření).
 ---
 
 ## Běžné vzorce podle typu produktu

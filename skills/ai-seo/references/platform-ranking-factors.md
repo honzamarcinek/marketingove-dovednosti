@@ -6,6 +6,19 @@ Zdroje citované v celém textu: studie GEO z Princetonu (KDD 2024), doménová 
 
 **Pořadí důkazů.** Tvrzení váž v tomto pořadí: (1) oficiální dokumentace vyhledávačů a pokyny pro webmastery, (2) kontrolované experimenty a primární výzkum, (3) velké observační datasety, (4) případové studie a komentáře z praxe. Když si oficiální pokyny a observační data odporují, u způsobilosti a ovládání crawlerů se řiď dokumentací a pozorování otestuj. Každé číslo níže je datovaný snímek pohyblivého systému; než ho budeš citovat klientovi, ověř ho.
 
+## Obsah
+
+- [Základy](#základy)
+- [Google AI Overviews](#google-ai-overviews)
+- [Funkce agregátorů a dodavatelů v EHP](#funkce-agregátorů-a-dodavatelů-v-ehp)
+- [ChatGPT](#chatgpt)
+- [Perplexity](#perplexity)
+- [Microsoft Copilot](#microsoft-copilot)
+- [Claude](#claude)
+- [Meta AI a Muse](#meta-ai-a-muse)
+- [Povolení AI botů v robots.txt](#povolení-ai-botů-v-robotstxt)
+- [Kde začít](#kde-začít)
+
 ---
 
 ## Základy
