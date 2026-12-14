@@ -1,0 +1,12 @@
+{
+  "name": "marketingove-dovednosti",
+  "description": "Marketingové skilly pro AI agenty – optimalizace konverzí, copywriting, SEO, placené reklamy, reklamní kreativa a růst. Neoficiální český překlad projektu Marketing Skills (coreyhaines31/marketingskills) od Coreyho Hainese.",
+  "version": "3.0.0",
+  "author": {
+    "name": "Corey Haines"
+  },
+  "homepage": "https://github.com/honzamarcinek/marketingove-dovednosti",
+  "repository": "https://github.com/honzamarcinek/marketingove-dovednosti",
+  "license": "MIT",
+  "skills": "./skills/"
+}

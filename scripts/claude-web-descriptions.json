@@ -1,0 +1,214 @@
+{
+  "ab-testing": {
+    "source_description_sha256": "45241e92c86c653e4fcdd33f1037a87b9bb1635e856f48cc1b3f40a97a9d1701",
+    "description": "Naplánuje A/B testy a růstové experimenty: hypotézy, varianty, měření, velikost vzorku, délku testu a zásobník experimentů."
+  },
+  "ad-creative": {
+    "source_description_sha256": "1087bdbc54d8e4bc9718e71227b111065ff84ccd1efcb8e3d82ef99877777896",
+    "description": "Vytvoří a vylepší texty reklam, hooky, titulky a vizuální či video koncepty. Připraví testy kreativ s ověřitelnými hypotézami a varianty ke schválení."
+  },
+  "ads": {
+    "source_description_sha256": "5a59e1d69f4821a8f26820bf60329753dfc5fd030756a1eb155a5005545eeb39",
+    "description": "Naplánuje a optimalizuje placené kampaně na Googlu, Skliku, Metě a LinkedInu: publika, rozpočty, nabídky, ROAS, CPA a kvalitu leadů."
+  },
+  "ai-seo": {
+    "source_description_sha256": "33f76174b75357c7940ad8bd0c1e02d4d399e857576e974dda6046228bf5c97d",
+    "description": "Zlepší viditelnost v AI vyhledávání, citace v odpovědích LLM a AI Overviews a čitelnost webu pro agenty. Prověří, proč AI vaši značku přehlíží."
+  },
+  "analytics": {
+    "source_description_sha256": "5181b9ba22bbfd7f41f30d42f8d266753b695296e82a72e122d1148b409caaae",
+    "description": "Nastaví nebo prověří GA4, konverzní události, UTM a plán měření. Počítá metriky z dat po řádcích a srovnává jen odpovídající uzavřená období."
+  },
+  "aso": {
+    "source_description_sha256": "cca5c5edbb8c86c097c03d0ae3c03bf47e8b57e79f539043cef4c465e6eef795",
+    "description": "Prověří a optimalizuje záznam v App Storu nebo Google Play: klíčová slova, viditelnost, pozice a konverzi záznamu."
+  },
+  "attribution": {
+    "source_description_sha256": "52907cad1b25f0dc31ca7beb34825b1565afe6e7ee967ae9824d8bf9c037c06a",
+    "description": "Vybere atribuční model, sladí rozdílná čísla o tržbách a prověří vliv kanálů: multi-touch, MMM, inkrementalita a first-party atribuce."
+  },
+  "churn-prevention": {
+    "source_description_sha256": "505c3243c748e85f9beced88ca2168b0b6cfb61bcb5792d65da6678ccd33bd81",
+    "description": "Sníží churn předplatitelů: proces zrušení, záchranné nabídky, obnova neúspěšných plateb, dunning, pozastavení a získání zákazníků zpět."
+  },
+  "co-marketing": {
+    "source_description_sha256": "4529cfa601887fa9ebeed946f9019b2db7e13f874fd540f5075ab01886cd6c80",
+    "description": "Najde partnery pro co-marketing a naplánuje společné kampaně, propagaci integrací, společný obsah a vzájemnou propagaci."
+  },
+  "cold-email": {
+    "source_description_sha256": "e7fbdac2c9dff6bcb2557251242392968adb7c6c89001ea20ed815131e3bf22b",
+    "description": "Napíše a řídí studený outbound: e-maily a follow-upy, odesílací domény a doručitelnost, kroky na LinkedInu, kadence a odpovědi."
+  },
+  "community-marketing": {
+    "source_description_sha256": "74193027578d85c1a744e970e4f32f12ea03d221075671d932d3697f49b9a513",
+    "description": "Naplánuje nebo rozvine komunitu, fórum, Discord či Slack: zapojení členů, ambasadory a růst vedený komunitou."
+  },
+  "competitor-profiling": {
+    "source_description_sha256": "8cc2332277909683acbe369515ee9315ca8d1825a66138b73486d5a47000487c",
+    "description": "Prozkoumá konkurenty podle URL a sestaví strukturované profily, přehled trhu a podklady. Neslouží k výzkumu firem, kterým prodáváte."
+  },
+  "competitors": {
+    "source_description_sha256": "110d25033a4d1401b96150a03d13431a7615e556a10e30a46472dddb94c5ddb9",
+    "description": "Vytvoří nebo prověří srovnávací stránky a stránky s alternativami pro kupující. Ověří tvrzení o konkurenci i vlastním positioningu."
+  },
+  "content-strategy": {
+    "source_description_sha256": "3a95d5245fef32d6882d245c613956442e71adc337b2d9ba8cc5bda76198cdd8",
+    "description": "Naplánuje témata, pilíře, clustery, redakční kalendář a obsahovou strategii, než začnete psát jednotlivé texty."
+  },
+  "conversion-tracking": {
+    "source_description_sha256": "b62555499348abeb9bbbdb5d0713b4124053144705892881338b0444220f8486",
+    "description": "Nastaví, prověří a opraví měření konverzí z formulářů, rezervací a objednávek do Google Ads, Mety, GA4, LinkedInu, TikToku a Microsoft Ads."
+  },
+  "copy-editing": {
+    "source_description_sha256": "fe58e2dd1817066c6323d564a43eb6cb6312c36a6c986888d0975949a6999fc8",
+    "description": "Zkontroluje, zkrátí, uhladí nebo aktualizuje hotové marketingové texty. Odstraní kostrbaté formulace, zastaralý obsah a typické znaky AI textu."
+  },
+  "copywriting": {
+    "source_description_sha256": "f000b5b402fb169f42bb58131c56bde99ea48ee683633789243db123ab80d02d",
+    "description": "Napíše nebo přepíše texty webu: homepage, landing pages, produktové stránky, titulky, CTA a hodnotovou nabídku. Používá jen doložitelná tvrzení."
+  },
+  "cro": {
+    "source_description_sha256": "cc394e0a0a8451143eec9fe29d734e55571aa76665a100166c870d69f6cdac44",
+    "description": "Prověří marketingové stránky a poptávkové formuláře, najde překážky a důvody opouštění a navrhne, jak zvýšit konverzní poměr."
+  },
+  "customer-research": {
+    "source_description_sha256": "4f0e276e0911c1128ac3ea25373b8502ee6dd8e4dfaedf27f9a3f8f63a1f490f",
+    "description": "Naplánuje nebo vyhodnotí rozhovory, průzkumy, tickety, recenze a online výzkum. Určí ICP, jobs to be done a jazyk zákazníků."
+  },
+  "directory-submissions": {
+    "source_description_sha256": "8c1d05a08d741b863b567570a5071f1684b5c6db312c8a90f693f08354bdf853",
+    "description": "Naplánuje a sleduje registrace produktu do startupových, SaaS, AI, MCP a recenzních katalogů kvůli objevitelnosti a zpětným odkazům."
+  },
+  "emails": {
+    "source_description_sha256": "a7a9ab780028abce3ddcb7e52ed3a0050b7a015eabf4e5d231bc27acac490bbe",
+    "description": "Vytvoří nebo vylepší automatizované e-maily: uvítání, onboarding, nurturing, reaktivaci a vícedílné sekvence. Neslouží ke studenému oslovení."
+  },
+  "events": {
+    "source_description_sha256": "a50e2deaa054466d980f769e20d2a3c10c19e29bccc472ff036fa841a7b8f7d7",
+    "description": "Naplánuje webináře, konference, veletrhy, meetupy, večeře a vystoupení. Vyhodnotí sponzorství, návratnost, účast a navazující kroky."
+  },
+  "free-tools": {
+    "source_description_sha256": "acb0180d6e7e44320a31ed7f968838539283d8c568c8cbc32fc57eef293f6e48",
+    "description": "Naplánuje, posoudí nebo postaví kalkulačky, generátory a interaktivní nástroje zdarma pro získávání leadů, SEO nebo povědomí o značce."
+  },
+  "image": {
+    "source_description_sha256": "025080d207de41b7016e5ccc688dc0ded4340babde623ad34cdc3559f80c07d6",
+    "description": "Vytvoří nebo optimalizuje marketingové obrázky: úvodní obrázky blogu, mockupy produktu, grafiku na sítě, bannery a podklady značky."
+  },
+  "influencer-marketing": {
+    "source_description_sha256": "c024a868fcd61aeab89b9b281b12b1649f9792e7ef35f0a38db905bf566bc739",
+    "description": "Najde a prověří tvůrce, ambasadory, newslettery a telegramové kanály. Naplánuje spolupráce, zadání, označení reklamy, UGC a návratnost."
+  },
+  "launch": {
+    "source_description_sha256": "5a2ab53ffc74dd94dc50b3d6cee0596ccbf67f17e6a45eb6e23d209308ab155d",
+    "description": "Naplánuje uvedení na trh a oznámení: beta, čekací listina, Product Hunt, kontrola webu před spuštěním, changelogy a návrhy oznámení."
+  },
+  "lead-magnets": {
+    "source_description_sha256": "28332ad1a682f47754f4d85b7b2ec23d842d2563553f1821bd7568b58c8916a4",
+    "description": "Naplánuje lead magnety: e-booky, checklisty, šablony, výměnu za kontakt, landing pages i zabalení kurzu do instalovatelného skillu."
+  },
+  "link-building": {
+    "source_description_sha256": "ff5937dc0cecdb61d25fea68135cec34e9992b3e02ee376a0af3df33f4229d62",
+    "description": "Získá zpětné odkazy a zmínky na stránkách, kterým věří vyhledávače i AI asistenti, včetně placených umístění s uvedením pravidel a rizik."
+  },
+  "marketing-council": {
+    "source_description_sha256": "bd7d56b24e961fee0b91a1c2ea049f545fa7b4d1bede4143a44061d5e924d465",
+    "description": "Rozebere marketingovou otázku pohledem několika doložených expertních rámců, porovná simulované poradce a shrne, v čem se liší."
+  },
+  "marketing-ideas": {
+    "source_description_sha256": "6e2d580ebd43fb6d38415dd49c03806d66411e80a3224d29bc9e5fed2d865773",
+    "description": "Navrhne marketingové taktiky, nápady na růst a kanály pro SaaS nebo softwarový produkt, když se rozhodujete, co zkusit dál."
+  },
+  "marketing-loops": {
+    "source_description_sha256": "dcb247036c9ec94c823b6e04ad46bd1fa57291d7cf8b7de56edfcff56f6c36b9",
+    "description": "Navrhne opakované marketingové smyčky řízené agentem: týdenní přehledy, SEO, outbound, třídění odpovědí, únavu reklam a churn."
+  },
+  "marketing-plan": {
+    "source_description_sha256": "d540b0ee66d678d852bd0481cca5e4e77509734a455eb1c5e37210b24c827178",
+    "description": "Sestaví kompletní marketingový plán podle AARRR: audit současného stavu, velikost trhu, rozpočet, nástroje a plán růstu."
+  },
+  "marketing-psychology": {
+    "source_description_sha256": "3253cb99e07411ab1b29f77c4e6e03264a9e38e9d012abb7c5a0ec8fd4e5261a",
+    "description": "Využije v marketingu behaviorální vědu, přesvědčování, mentální modely, kognitivní zkreslení, rámování a sociální důkaz."
+  },
+  "offers": {
+    "source_description_sha256": "72fbff23411a0d45addaeb9d333473fae83150b5349fa54264e617366fd49486",
+    "description": "Navrhne nabídku služeb, agentury, kurzu nebo prémiového produktu: hodnotu, bonusy, garance, název, omezenou dostupnost a platby."
+  },
+  "onboarding": {
+    "source_description_sha256": "e31ef4c0efd1a3f009395fbedf5fcf7e157acc506e2dcdcb614ce76087b20a22",
+    "description": "Zlepší aktivaci po registraci: nastavení, první použití, prázdné stavy, aha momenty a dobu do první hodnoty."
+  },
+  "paywalls": {
+    "source_description_sha256": "6693c98fa5874c72a1fbdce3f683832b2a23d533bdae39ce22c96f8d7f4f546e",
+    "description": "Vylepší paywally v aplikaci, výzvy k upgradu, zamčené funkce, obrazovky zkušební verze a paywally mobilních předplatných."
+  },
+  "popups": {
+    "source_description_sha256": "6cca3d8b3e95f47bdcd5ede28a98d95af2d6f1487bab42085f9022c4eee0215c",
+    "description": "Optimalizuje popupy pro sběr kontaktů, exit-intent okna, modály, oznamovací lišty a další vyskakovací konverzní prvky."
+  },
+  "pricing": {
+    "source_description_sha256": "902de4ee452f2e631b04d3aab9c7a48b65af4df61b535463e8ee4a089be21f8a",
+    "description": "Pomůže zvolit ceny, tarify, hodnotovou metriku, freemium, trial a balíčky. Prověří stránku s ceníkem pro kupující i AI."
+  },
+  "product-marketing": {
+    "source_description_sha256": "42a9ce1285a9dcd3e3a45a083b80122e71de6bf6d345a12a31fbfd2542a6933d",
+    "description": "Vytvoří nebo aktualizuje sdílený kontext produktu: positioning, ICP, tón značky, cíle reklam a poznatky, které čtou ostatní skilly."
+  },
+  "programmatic-seo": {
+    "source_description_sha256": "59aa7ed576dac7902ba0fceb10df9edcd2343aa99214d40bbcc8a14f74881037",
+    "description": "Naplánuje nebo postaví SEO stránky ve velkém: šablony, katalogy, lokality, srovnání, integrace a výběr vhodného CMS."
+  },
+  "prospecting": {
+    "source_description_sha256": "8b083884bcbdfccf5ba31b4fd11699d9fb349891e1991105ccd621f6cf974c96",
+    "description": "Sestaví a kvalifikuje seznamy prospektů: ICP, nákupní signály, obohacení dat, ověření e-mailů, priority firem a výzkum před oslovením."
+  },
+  "public-relations": {
+    "source_description_sha256": "48b795fa115d617e8304e51df4c3d2c1534e8d5045c9dd968aea779a685116ea",
+    "description": "Naplánuje získaná média, oslovení novinářů, tiskové materiály, účast v podcastech, názorové články a krizovou komunikaci."
+  },
+  "referrals": {
+    "source_description_sha256": "24fd2aacf8e2a166f834babb61dc820115d2a732596a109738c1231625d4769c",
+    "description": "Navrhne nebo vylepší doporučovací, affiliate a partnerské programy i práci s recenzemi: získávání, odpovědi a další využití."
+  },
+  "reverse-engineer-marketing": {
+    "source_description_sha256": "e50318daac6da42a5c071d9ab5fa8b6dbe81a73e7f4cbcb17738de4262934b78",
+    "description": "Rozebere, jak firma vyrostla: její kroky, návštěvnost, nábor, recenze, skryté signály a slabá místa. Navrhne postupy k převzetí."
+  },
+  "revops": {
+    "source_description_sha256": "c63e14f7b5ed9efb9bf2b60de9cb739da1502de7f09989f7ae058577de87d79e",
+    "description": "Zlepší scoring a směrování leadů, pořádek v CRM, fáze životního cyklu a pipeline, obchodní procesy a předávání z marketingu obchodu."
+  },
+  "sales-enablement": {
+    "source_description_sha256": "23b90e4ae5ec6888f7b7f57e079a3b7388a225b9c9b4f6af13e39e36abbcb9af",
+    "description": "Vytvoří obchodní prezentace, nabídky, one-pagery, battlecardy, scénáře dem a hovorů, odpovědi na námitky a výpočty návratnosti."
+  },
+  "schema": {
+    "source_description_sha256": "958e806a063c6d0cb0d768373595b1e480d9867f968eaa31167ca4aa46b37d97",
+    "description": "Zavede nebo opraví schema.org JSON-LD a strukturovaná data pro produkty, recenze, drobečkovou navigaci, FAQ a rozšířené výsledky."
+  },
+  "seo-audit": {
+    "source_description_sha256": "f67f3905929a5501d722c3c0c9f1375ddad08273df483b7f24189a3c420d50b8",
+    "description": "Prověří SEO: procházení, indexaci, pozice, propady návštěvnosti, rychlost, titulky, stránky uvízlé na druhé straně a lokální SEO."
+  },
+  "signup": {
+    "source_description_sha256": "56cb1df7456d19f686499d92827a8a5ab887633be6b0b71885a9b412ed4993fd",
+    "description": "Optimalizuje registraci, založení účtu a zkušební verze: formuláře, překážky, opouštění a míru dokončení."
+  },
+  "site-architecture": {
+    "source_description_sha256": "b2af9fa5bffbdc36e7dfbccf39003eb86841f33e9dd245cc8fd1a8340d23f4c5",
+    "description": "Naplánuje strukturu webu: hierarchii, navigaci, URL, sitemapy, interní odkazy, výběr platformy a migraci bez ztráty návštěvnosti."
+  },
+  "sms": {
+    "source_description_sha256": "54755bc645653dda04d60120cbc603775ebf0ac5f89ed4473ab602559d5eec27",
+    "description": "Naplánuje SMS, MMS a WhatsApp kampaně, automatizované a transakční zprávy, souhlasy, šablony a soulad s pravidly."
+  },
+  "social": {
+    "source_description_sha256": "cce91751e3b7558f92c53634aa5b72b4c66c9ce07e9c03e0f03af322a37a2473",
+    "description": "Vytvoří, přepracuje nebo naplánuje příspěvky, karusely a scénáře krátkých videí. Řeší strategii sítí, naslouchání a reakce."
+  },
+  "video": {
+    "source_description_sha256": "4655af5c41f00208e25b407d3e0d255d4c47a1952077c9a0fc13d1c9dd6e88c3",
+    "description": "Naplánuje a vyrobí marketingová videa pomocí AI nebo kódu: avatary, vysvětlující videa, produktová dema, šablony a střih podle předlohy."
+  }
+}

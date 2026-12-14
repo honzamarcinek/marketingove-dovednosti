@@ -1,0 +1,19 @@
+{
+  "name": "marketingove-dovednosti",
+  "owner": {
+    "name": "honzamarcinek",
+    "url": "https://github.com/honzamarcinek"
+  },
+  "metadata": {
+    "description": "Marketingové dovednosti pro AI agenty v češtině – optimalizace konverzí, copywriting, SEO, placené reklamy a růst. Neoficiální český překlad projektu Marketing Skills od Coreyho Hainese.",
+    "version": "3.0.0",
+    "repository": "https://github.com/honzamarcinek/marketingove-dovednosti"
+  },
+  "plugins": [
+    {
+      "name": "marketingove-dovednosti",
+      "description": "53 marketingových skillů pro technicky zdatné marketéry a zakladatele: CRO, copywriting, studené e-maily, prospecting, SEO, AI SEO, placené reklamy, SMS, reklamní kreativa, produkce videa, generování obrázků, co-marketing, prevence churnu, cenotvorba, doporučovací programy, revenue operations, sales enablement, výzkum zákazníků, architektura webu, komplexní marketingové plány podle modelu AARRR, PR a získaná média, návrh nabídek, eventový marketing a webináře a další",
+      "source": "./"
+    }
+  ]
+}
