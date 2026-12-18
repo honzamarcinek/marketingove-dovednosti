@@ -2,7 +2,7 @@
 name: churn-prevention
 description: "Když uživatel chce snížit churn, nebo se ptá, proč zákazníci ruší předplatné, zda nabídnout slevu nebo pozastavení: toky zrušení, odchodové dotazníky, záchranné nabídky, dunning a vymáhání neúspěšných plateb. Pro win-back e-maily viz emails. Pro obrazovky upgradu v aplikaci viz paywalls."
 metadata:
-  version: 2.0.8
+  version: 2.0.9
 ---
 
 # Prevence churnu
@@ -390,7 +390,7 @@ Testuj vždy jen jednu proměnnou:
 ## Časté chyby
 
 - **Žádný tok zrušení** — okamžité zrušení nechává peníze ležet na stole. I jednoduchý dotazník + jedna nabídka zachrání 10–15 %
-- **Těžko dohledatelné zrušení** — schovaná tlačítka pro zrušení plodí odpor a špatné recenze. Mnoho jurisdikcí vyžaduje snadné zrušení (pravidlo FTC Click-to-Cancel; v EU zákaz dark patterns a nekalých praktik)
+- **Těžko dohledatelné zrušení** — schovaná tlačítka pro zrušení plodí odpor a špatné recenze. Mnoho jurisdikcí vyžaduje snadné zrušení (v USA podle ROSCA (`15 U.S.C. § 8403`) a státních zákonů o automatickém prodlužování; pozor: novelu FTC Click-to-Cancel z roku 2024 zrušil odvolací soud osmého obvodu ve věci *Custom Communications, Inc. v. FTC*, č. 24-3137 (8. 7. 2025) a formálně byla stažena v FR Doc. 2026-02866, 91 FR 6507 (12. 2. 2026); v EU zákaz dark patterns a nekalých praktik)
 - **Stejná nabídka pro každý důvod** — plošná sleva neřeší „chybí funkce“ ani „nepoužívám to“
 - **Příliš hluboké slevy** — slevy 50 %+ učí zákazníky rušit a vracet se kvůli akcím
 - **Ignorování nedobrovolného churnu** — často 30–50 % celkového churnu a nejsnáze opravitelný

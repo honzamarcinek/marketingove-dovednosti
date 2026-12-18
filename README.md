@@ -19,6 +19,8 @@ Narazili jste na problém nebo máte dotaz? [Založte issue](https://github.com/
 Knihovna je zdarma a pod licencí MIT. Partneři uvedení níže financují **originální projekt** Coreyho Hainese, ne tento překlad. Jde o [ověřené partnery](tools/REGISTRY.md#verified-partners) – prověřené a transparentně označené integrace nástrojů, uvedené vedle neutrálních možností, které nikdy neovlivňují, co základní skilly doporučují. Úplná pravidla a hranice jsou v [tools/PARTNERS.md](tools/PARTNERS.md). [Partnerský program originálu →](https://marketing-skills.com/sponsorship)
 
 <!-- PARTNERS:START -->
+> ◆ **[AdPlug](https://adplug.app)** — *Paid ads management.* Hosted MCP server that connects Google Ads, Meta Ads, LinkedIn Ads, Microsoft Ads, Reddit Ads and Google Merchant Center to Claude, ChatGPT and other MCP clients. Agents read reports and make the changes a user approves from a preview. → [Integration guide](tools/integrations/adplug.md)
+
 > ◆ **[Converly](https://converly.io)** — *Conversion tracking / attribution.* Server-side conversion tracking that fires when someone submits a form, books a meeting, or starts a chat — passing click IDs and identifiers for Enhanced Conversions (Google) and stronger match quality (Meta), across about 100 tools. CLI + MCP so your agent sets it up in minutes. → [Integration guide](tools/integrations/converly.md)
 
 > ◆ **[Ploy](https://ploy.ai)** — *AI website & growth platform.* AI marketing platform built around a hosted website builder — an in-app agent that builds and publishes pages, PloyDB for pages at scale, routing to add pages to an existing site, built-in analytics and visitor identification, and a CLI for coding agents. → [Integration guide](tools/integrations/ploy.md)
@@ -135,9 +137,12 @@ Pomocí [npx skills](https://github.com/vercel-labs/skills) nainstalujete skilly
 
 ```bash
 # Install all skills
+npx skills add honzamarcinek/marketingove-dovednosti --all
+
+# Install specific skills by choosing skills from the menu
 npx skills add honzamarcinek/marketingove-dovednosti
 
-# Install specific skills
+# Install specific skills from cli
 npx skills add honzamarcinek/marketingove-dovednosti --skill cro copywriting
 
 # List available skills

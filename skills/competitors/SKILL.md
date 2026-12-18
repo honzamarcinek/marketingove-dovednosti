@@ -2,7 +2,7 @@
 name: competitors
 description: "Když uživatel chce vytvořit nebo auditovat srovnávací stránky a stránky s alternativami („X vs Y“, „alternativa k X“, „nejlepší alternativy k X“), nebo se ptá, co smí veřejná stránka říct o konkurentovi: formáty stránek, férová tvrzení a zastaralé stránky. Pro výzkum konkurentů viz competitor-profiling. Pro interní battlecardy viz sales-enablement."
 metadata:
-  version: 2.3.3
+  version: 2.3.4
 ---
 
 # Stránky se srovnáním s konkurencí a alternativami
@@ -253,7 +253,7 @@ Pravidla disciplíny v důkazech výše aplikuj na každé tvrzení, včetně t�
 - Vytvoř rozcestník (hub), který odkazuje na veškerý obsah o konkurenci
 
 ### Schema markup
-Zvaž FAQ schema pro časté otázky jako „Jaká je nejlepší alternativa k [konkurent]?“
+Než přidáš strukturovaná data, zkontroluj pokyny skillu **schema** k podpoře funkcí Googlu. Google 7. května 2026 přestal zobrazovat FAQ rich results (viz [přehled změn dokumentace Googlu](https://developers.google.com/search/updates)) a uvádí, že [„Strukturovaná data nejsou pro generativní AI vyhledávání vyžadována“](https://developers.google.com/search/docs/appearance/ai-features). Viditelné sekce otázek a odpovědí ponech pro čtenáře a strukturovaná data zaměř na podporované typy odpovídající viditelnému obsahu stránky (například `Product`, `SoftwareApplication`, `BreadcrumbList` nebo `Organization`).
 
 ---
 
@@ -287,5 +287,5 @@ Zkontrolovaná tvrzení podle assetu, počty podle stavu (aktuální / změněn�
 - **programmatic-seo**: Pro tvorbu stránek o konkurentech ve velkém
 - **copywriting**: Pro psaní přesvědčivého srovnávacího copy
 - **seo-audit**: Pro optimalizaci stránek o konkurentech
-- **schema**: Pro FAQ a srovnávací schema
+- **schema**: Pro podporovaná strukturovaná data a pokyny k podpoře funkcí Googlu
 - **sales-enablement**: Pro battlecardy a interní obchodní materiály, prezentace a dokumenty k námitkám

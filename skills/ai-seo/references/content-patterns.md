@@ -109,7 +109,7 @@ Použij pro hodnoticí dotazy: „Vyplatí se [X]?“, „Mám [X]?“
 
 ### FAQ blok
 
-Použij pro tematické stránky s více častými otázkami. Nezbytné pro FAQ schema.
+Použij pro tematické stránky s více častými otázkami.
 
 ```markdown
 ## Časté dotazy

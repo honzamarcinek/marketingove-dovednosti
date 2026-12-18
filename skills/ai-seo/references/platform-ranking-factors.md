@@ -42,7 +42,7 @@ Google AI Overviews čerpají z vlastního indexu Googlu a silně se opírají o
 **AI Overviews nerecyklují jen klasickou Top 10.** Některé studie uvádějí překryv mezi zdroji AI Overview a běžnými organickými výsledky jen ~15 %, čísla se ale výrazně liší podle studie, data a sady dotazů. Stránky, které by se nedostaly na první stránku, můžou být s jasnými, extrahovatelnými odpověďmi citovány i tak. Praktici přesto konzistentně zjišťují, že lepší organické pozice znamenají lepší viditelnost v AI, takže statistiku o nízkém překryvu neber jako povolení vynechat SEO.
 
 **Na co se zaměřit:**
-- Schema markup dává AI Overviews strukturovaný kontext (Article, HowTo, Product). Je to jedna páka z několika a Google říká, že pro AI funkce není potřeba žádný speciální markup. Google v roce 2023 omezil FAQ rich results na weby vlády a zdravotnictví, takže od schématu FAQPage neslibuj nárůst v AI
+- Podporovaný schema markup dává Vyhledávání strukturovaný kontext (například `Article`, `Product`, `Organization`). Google uvádí, že [„Strukturovaná data nejsou pro generativní AI vyhledávání vyžadována“](https://developers.google.com/search/docs/appearance/ai-features), v září 2023 zrušil HowTo rich results a 7. května 2026 přestal zobrazovat FAQ rich results (včetně dřívější výjimky pro weby vlády a zdravotnictví); než doporučíš typy schema, podívej se do skillu **schema**
 - Buduj tematickou autoritu přes obsahové clustery se silným interním prolinkováním
 - V obsahu uváděj jmenované citace se zdroji (ne jen tvrzení)
 - Záleží na medailoncích autorů se skutečnou kvalifikací — E-E-A-T má velkou váhu
@@ -91,14 +91,14 @@ Perplexity vždy cituje zdroje s klikacími odkazy, takže je nejtransparentněj
 **Čím se Perplexity liší:** Je to nejvíc „výzkumně orientovaný“ AI vyhledávač a jeho chování při citování tomu odpovídá. Analýzy třetích stran (2025, Perplexity je nepotvrdila) uvádějí kurátorované seznamy autoritativních domén (Amazon, GitHub, velké akademické weby), které dostávají bonus v řazení, a faktor časového úbytku, který dává čerstvému obsahu reálnou šanci na citaci.
 
 **Perplexity má specifické preference obsahu:**
-- **FAQ Schema (JSON-LD)** — Stránky se strukturovanými daty FAQ jsou citovány znatelně častěji
+- **Viditelné sekce FAQ** — Jasné bloky otázek a odpovědí nabízejí extrahovatelné odpovědi; žádná dobře zdokumentovaná studie neizoluje nárůst ze samotného JSON-LD `FAQPage`
 - **PDF dokumenty** — Veřejně dostupná PDF (whitepapery, výzkumné zprávy) mají přednost. Pokud máte autoritativní PDF obsah za formulářem, zvažte zveřejnění jedné verze.
 - **Rychlost publikování** — Jak často publikujete, znamená víc než cílení na klíčová slova
 - **Samostatné odstavce** — Perplexity preferuje atomické, sémanticky úplné odstavce, které může čistě vytáhnout
 
 **Na co se zaměřit:**
 - Povol PerplexityBot v robots.txt
-- Implementuj schéma FAQPage na každé stránce s obsahem otázek a odpovědí
+- Přidej viditelné sekce otázek a odpovědí na časté dotazy (než přidáš strukturovaná data, zkontroluj skill **schema**)
 - Hostuj PDF materiály veřejně (whitepapery, průvodce, zprávy)
 - Přidej schéma Article s časovými razítky publikace a úpravy
 - Piš jasné, samostatné odstavce, které fungují jako samostatné odpovědi
@@ -196,13 +196,13 @@ Pokud optimalizuješ pro AI vyhledávání poprvé, zaměř úsilí tam, kde sku
 
 **Pak se pusť do ChatGPT** — Je to nejpoužívanější samostatný nástroj AI vyhledávání pro technologické a byznysové publikum. Zaměř se na aktuálnost (aktualizuj obsah měsíčně), autoritu domény a sladění struktury obsahu s tím, jak ChatGPT formátuje odpovědi.
 
-**Pak rozšiř na Perplexity** — Zvlášť cenné, pokud tvé publikum tvoří výzkumníci, early adopteři nebo technologičtí profesionálové. Přidej FAQ schema, publikuj PDF materiály a piš jasné, samostatné odstavce.
+**Pak rozšiř na Perplexity** — Zvlášť cenné, pokud tvé publikum tvoří výzkumníci, early adopteři nebo technologičtí profesionálové. Přidej jasné viditelné sekce otázek a odpovědí, publikuj PDF materiály a piš jasné, samostatné odstavce.
 
 **Copilot, Claude a Meta AI mají nižší prioritu**, pokud se tvé publikum nekloní k enterprise/Microsoftu (Copilot), vývojářům/analytikům (Claude) nebo spotřebitelskému nakupování v aplikacích Mety (Meta AI a Muse). Základy — strukturovaný obsah, citované zdroje, schema markup — ale pomáhají na všech platformách.
 
 **Kroky, které pomáhají všude:**
 1. Nastav explicitní zásady pro roboty podle účelu: povol relevantní crawlery pro objevování a o trénování a načítání vyvolaném uživatelem rozhodni zvlášť
-2. Implementuj schema markup (minimálně FAQPage, Article, Organization)
+2. Implementuj podporovaný schema markup odpovídající viditelnému obsahu (`Article`, `Organization`, `Product` podle potřeby — viz skill **schema**)
 3. Uváděj v obsahu statistiky s jmenovanými zdroji
 4. Pravidelně aktualizuj obsah — u konkurenčních témat měsíčně
 5. Používej jasnou strukturu nadpisů (H1 > H2 > H3)

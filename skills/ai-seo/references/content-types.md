@@ -65,7 +65,7 @@ Průřezovou strategii najdeš v [SKILL.md](../SKILL.md).
 **Optimalizuj:**
 - Formát krok za krokem s číslovanými seznamy
 - Ukázky kódu, kde je to relevantní
-- Schema markup HowTo
+- Podporovaná strukturovaná data odpovídající viditelnému obsahu (Google zrušil HowTo rich results v září 2023; viz skill **schema**)
 - Snímky obrazovky s popisným alt textem
 - Jasné předpoklady a očekávané výsledky
 

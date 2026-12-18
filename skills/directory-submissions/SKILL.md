@@ -2,7 +2,7 @@
 name: directory-submissions
 description: "Když uživatel chce zalistovat produkt v katalozích startupů, SaaS, AI, MCP a recenzí, nebo se ptá, které katalogy se vyplatí či zda zápisy fungují: Product Hunt, G2, Capterra, AlternativeTo, MCP registry, awesome listy, české katalogy (Firmy.cz, Heureka, Zboží.cz) a tracker zápisů. Pro širší launch viz launch. Pro další link building viz link-building."
 metadata:
-  version: 2.2.2
+  version: 2.2.3
 ---
 
 # Zápisy do katalogů
@@ -40,8 +40,7 @@ Nikdy nezapisuj do katalogu, dokud landing page, na kterou bude odkazovat, není
 - Logo v PNG + SVG + čtverec 1024×1024 + favicon.
 - 5–8 skutečných screenshotů produktu v 1920×1080 (ne marketingové mockupy).
 - Demo video na 60–90 sekund – produkty s videem na Product Huntu získají **2,7× víc upvotů**.
-- FAQ schema markup (AI výrazně váží `FAQPage` JSON-LD při extrakci odpovědí).
-- Strukturovaná data: `Organization`, `Product`, `SoftwareApplication`.
+- Podporovaná strukturovaná data odpovídající viditelnému obsahu (`Organization`, `Product`, `SoftwareApplication`). Než přidáš další typy, zkontroluj pokyny skillu **schema** k podpoře funkcí Googlu — Google 7. května 2026 přestal zobrazovat FAQ rich results a uvádí, že [„Strukturovaná data nejsou pro generativní AI vyhledávání vyžadována“](https://developers.google.com/search/docs/appearance/ai-features).
 
 ### Pravidlo 2: Cílové stránky před katalogy
 Katalogy jsou *zdrojem* síly odkazů. Potřebuješ *cíle*, které výslednou návštěvnost dokážou konvertovat. Minimum cílových stránek, než cokoli zapíšeš:
@@ -77,7 +76,7 @@ Polož uživateli těchto 9 otázek. Pokud je u některé odpověď „ne“, p�
 3. Jsou zásady ochrany osobních údajů + obchodní podmínky živé?
 4. Logo v PNG + SVG + čtverec + favicon?
 5. 5–8 skutečných screenshotů + demo video na 60–90 s?
-6. Jsou landing pages připravené na GEO (jediný H1, postupná hierarchie, FAQ schema, strukturovaná data)?
+6. Jsou landing pages připravené na GEO (jediný H1, postupná hierarchie, podporovaná strukturovaná data)?
 7. Jsou živé a zaindexované aspoň 3 stránky s alternativami a 3 stránky s případy použití?
 8. Galerie šablon nebo lead magnet (pokud se ke kategorii hodí)?
 9. Aspoň 20 beta/raných uživatelů, kteří by mohli napsat recenzi na G2?
@@ -267,7 +266,7 @@ Stránky s alternativami ke konkurentům konvertují **5–15 %**, u dotazů ze 
 - `/alternatives/[competitor-3]`
 - `/alternatives/[competitor-4]`
 
-Každá stránka potřebuje: poctivou srovnávací tabulku funkcí, „kdy zvolit X místo nás“, „kdy zvolit nás místo X“, srovnání cen, 3–5 příkladů použití, silné FAQ se schema.
+Každá stránka potřebuje: poctivou srovnávací tabulku funkcí, „kdy zvolit X místo nás“, „kdy zvolit nás místo X“, srovnání cen, 3–5 příkladů použití, silnou viditelnou sekci FAQ.
 
 **Kritické:** Buď poctivý. AI porovnává tvrzení o funkcích konkurentů a stránky, které lžou, posouvá dolů.
 
@@ -303,7 +302,7 @@ V roce 2026 probíhá 30–50 % dotazů typu „prozkoumej nástroj“ uvnitř C
 
 1. **Jeden H1 na stránku, postupná hierarchie nadpisů.** 2,8× vyšší míra citací. 87 % citovaných stránek používá jediný H1.
 2. **Hutný, faktický obsah s citovatelnými statistikami.** AI upřednostňuje konkrétní čísla („3× rychlejší než X“) před vágními tvrzeními.
-3. **FAQ schema na každé landing page.** AI výrazně váží `FAQPage` JSON-LD při extrakci odpovědí.
+3. **Viditelné sekce FAQ na klíčových landing pages.** Odpovídej na otázky kupujících běžným textem; JSON-LD `FAQPage` neber jako páku pro řazení v AI ani jako cestu ke zrušeným FAQ rich results v Googlu (viz pokyny skillu **schema** k podpoře funkcí Googlu).
 4. **Srovnávací tabulky.** Extrahovatelné, strukturované – přesně to, co odpověď AI potřebuje.
 5. **Výslovný odstavec „co to je“ v prvních 100 slovech.**
 6. **Nech se citovat na Redditu a Hacker News.** Claude a Perplexity je silně indexují. Skutečné zmínky na r/SaaS a HN fungují jako palivo pro trénink.
@@ -442,4 +441,4 @@ Plán drž akční. Každá položka by měla být něco, co uživatel může ud
 - **content-strategy** – redakční obsah, který přitahuje zařazení do článků „nejlepší X“
 - **free-tools** – lead magnety pro cílové stránky
 - **community-marketing** – mechanika Redditu, Indie Hackers a komunit na Slacku
-- **schema** – FAQ + Product + Organization JSON-LD pro GEO
+- **schema** – podporovaná strukturovaná data (`Organization`, `Product`, `SoftwareApplication`) a pokyny k podpoře funkcí Googlu

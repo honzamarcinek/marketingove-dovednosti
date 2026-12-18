@@ -2,7 +2,7 @@
 name: sales-enablement
 description: "Když uživatel potřebuje obchodní materiály nebo se ptá, co dát championovi či obchodníkovi, jak odpovědět na námitku nebo jak obhájit nabídku: prezentace, one-pagery, práce s námitkami, scénáře dem, talk tracky, battlecardy, nabídky, win-loss. Veřejné srovnávací stránky viz competitors. Výzkum kupujících viz customer-research. Copy webu viz copywriting. Studené e-maily viz cold-email. Nabídku viz offers."
 metadata:
-  version: 2.4.4
+  version: 2.4.5
 ---
 
 # Sales enablement
@@ -53,7 +53,7 @@ Přizpůsob personě, fázi obchodu a use case. Prezentace pro CTO má vypadat j
 Obchodníci potřebují informaci za 3 sekundy, ne za 30. Používej tučné nadpisy, krátké odrážky a vizuální hierarchii. Když obchodník uprostřed hovoru nenajde odpověď, dokument selhal.
 
 ### Propojení s byznysovými výsledky
-Každé tvrzení se váže k tržbám, efektivitě nebo snížení rizika. Funkce bez „no a co“ nic neznamenají. Místo „analytika poháněná AI“ napiš „zkrátí přípravu reportů o 80 %“.
+Každé tvrzení se váže k tržbám, efektivitě nebo snížení rizika. Funkce bez „no a co“ nic neznamenají. Místo „analytika poháněná AI“ napiš „zkrátí přípravu reportů o `[ověřená % ze studie zákazníků nebo telemetrie]`“ — a když ověřená metrika neexistuje, popiš místo vymyšlené statistiky konkrétní výsledek v pracovním postupu (podle **Tvrzení, která obchodník obhájí**, **Námitka v živém obchodě** a [zásad FTC k podložení reklamních tvrzení](https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation)).
 
 ### Tvrzení, která obchodník obhájí
 Obchodníci opakují, co napíšeš, kupujícím, kteří si to mohou ověřit. Cokoli, co kupující za minutu vyvrátí, stojí víc, než kolik přinese.

@@ -66,7 +66,7 @@ Vedlejší přínos, který se vyplatí už dnes: **generování balíčku je sa
 | `llms.txt` | Navádí agenta na hrstku stránek, které chceš mít přečtené nejvíc |
 | `/pricing.md` | Strukturované ceny pro srovnání ze strany agentů-kupujících |
 | **Balíček `/okf/`** | Předává samotný obsah jako vzájemně prolinkované koncepty |
-| Schema markup | Strukturovaná data pro jednotlivé stránky (Article, FAQPage, Product atd.) |
+| Schema markup | Strukturovaná data pro jednotlivé stránky (Article, Organization, Product atd.) |
 
 Vrstvy se doplňují, nekonkurují si. `llms.txt` je rozcestník, OKF je knihovna.
 

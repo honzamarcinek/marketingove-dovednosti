@@ -301,11 +301,11 @@ Nejúčinnější toky zrušení používají segmentaci a ukazují různým zá
 
 ## Poznámky ke compliance
 
-### Pravidlo FTC Click-to-Cancel (USA)
-- Zrušení musí být stejně snadné jako registrace
-- Pokud registrace proběhla online, nelze ke zrušení vyžadovat telefonát
-- Nelze přidávat nadměrné kroky, které od zrušení odrazují
-- Záchranné nabídky jsou povolené, ale „pokračovat ve zrušení“ musí být jasné
+### Zákony o rušení předplatného v USA (ROSCA a státní ARL)
+- Novelu pravidla Negative Option Rule z roku 2024 (FTC Click-to-Cancel) zrušil odvolací soud osmého obvodu ve věci *Custom Communications, Inc. v. FTC*, č. 24-3137 (8. 7. 2025) a formálně byla stažena v FR Doc. 2026-02866 (91 FR 6507, 12. 2. 2026); necituj ji jako platné federální právo
+- Online předplatná dál podléhají zákonu ROSCA (`15 U.S.C. § 8403`, který vyžaduje „jednoduché mechanismy“ k zastavení opakovaných plateb), § 5 zákona o FTC a státním zákonům o automatickém prodlužování (například kalifornskému ARL)
+- Nevyžaduj ke zrušení online registrace telefonát a nepřidávej nadměrné kroky, které zrušení ztěžují
+- Záchranné nabídky mají nechat jasně viditelnou cestu „pokračovat ve zrušení“
 
 ### GDPR / uchovávání dat (EU)
 - Informuj uživatele o době uchování dat po zrušení

@@ -2,7 +2,7 @@
 name: ai-seo
 description: "Když chce uživatel být citován a doporučován v odpovědích AI (ChatGPT, Perplexity, AI Overviews), ptá se, proč AI cituje konkurenta, jaký obsah se cituje, nebo zda se vyplatí llms.txt či určitý formát stránky: AEO, GEO, viditelnost v AI, weby čitelné pro agenty. Pro technické a on-page SEO viz seo-audit. Pro strukturovaná data viz schema."
 metadata:
-  version: 2.14.1
+  version: 2.14.2
 ---
 
 # AI SEO
@@ -115,11 +115,13 @@ U každé prioritní stránky ověř:
 | Statistiky s uvedenými zdroji? | |
 | Srovnávací tabulky pro dotazy „[X] vs [Y]“? | |
 | Sekce FAQ s otázkami v přirozeném jazyce? | |
-| Schema markup (FAQ, HowTo, Article, Product)? | |
+| Podporovaná strukturovaná data odpovídající viditelnému obsahu (např. Article, Product, Organization)? | |
 | Uvedení experta (jméno autora, kvalifikace)? | |
 | Nedávno aktualizováno (do 6 měsíců)? | |
 | Struktura nadpisů odpovídá vzorcům dotazů? | |
 | Zásady pro AI crawlery odpovídají cílům objevování a trénování? | |
+
+Google uvádí, že [„Strukturovaná data nejsou pro generativní AI vyhledávání vyžadována“](https://developers.google.com/search/docs/appearance/ai-features), 7. května 2026 přestal zobrazovat FAQ rich results a v září 2023 zrušil HowTo rich results. Než začneš typy schema implementovat, zkontroluj pokyny skillu **schema** k podpoře funkcí Googlu.
 
 ### Krok 4: Kontrola přístupu AI botů
 
@@ -290,19 +292,17 @@ Google [představil OKF](https://cloud.google.com/blog/products/data-analytics/h
 
 ### Schema markup pro AI
 
-Strukturovaná data pomáhají AI systémům pochopit váš obsah. Klíčová schémata:
+Strukturovaná data mohou vyhledávačům pomoct rozpoznat entity a fakta na stránce, pokud odpovídají viditelnému obsahu. Běžná podporovaná schémata:
 
 | Typ obsahu | Schema | Proč pomáhá |
 |-------------|--------|-------------|
 | Články/blogové příspěvky | `Article`, `BlogPosting` | Identifikace autora, data, tématu |
-| Návody | `HowTo` | Extrakce kroků pro procesní dotazy |
-| FAQ | `FAQPage` | Přímá extrakce otázek a odpovědí |
 | Produkty | `Product` | Ceny, funkce, recenze |
-| Srovnání | `ItemList` | Strukturovaná srovnávací data |
+| Srovnání | `ItemList` | Strukturovaná data seznamu |
 | Recenze | `Review`, `AggregateRating` | Signály důvěry |
 | Organizace | `Organization` | Rozpoznání entity |
 
-Žádná dobře zdokumentovaná studie neizoluje vliv schema na citace v AI, takže schema ber jako kontext, který vyhledávačům pomáhá zpracovat stránky, a nečekej od něj pevný nárůst. **Poznámka Googlu**: strukturovaná data „nejsou pro generativní AI vyhledávání vyžadována“, ale doporučují se pro celkovou SEO strategii. Pro implementaci použij skill **schema**.
+Žádná dobře zdokumentovaná studie neizoluje vliv schema na citace v AI, takže schema ber jako kontext, který vyhledávačům pomáhá zpracovat stránky, a nečekej od něj pevný nárůst. **Poznámka Googlu**: [„Strukturovaná data nejsou pro generativní AI vyhledávání vyžadována“](https://developers.google.com/search/docs/appearance/ai-features), ale pro podporované funkce Vyhledávání zůstávají užitečná. Nepřidávej `FAQPage` (Google 7. května 2026 přestal zobrazovat FAQ rich results) ani `HowTo` (zrušeno v září 2023) v očekávání rich results v Googlu nebo zaručené extrakce do AI. Před implementací zkontroluj pokyny skillu **schema** k podpoře funkcí Googlu.
 
 ---
 

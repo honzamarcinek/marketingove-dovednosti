@@ -2,7 +2,7 @@
 name: copy-editing
 description: "Když uživatel chce upravit, zhustit, zkorigovat nebo aktualizovat existující copy, nebo se ptá, zda nějakou větu ponechat, škrtnout či změnit, aniž by se psalo od nuly. Každá úprava odstraňuje AI vzorce: odhalení typu „nejde o X, jde o Y“, výčty „žádné X, žádné Y, žádné Z“ a věty, které se táhnou dalšími vedlejšími větami za čárkou. Žádost o opravu jedné věty znamená bodovou úpravu jen té věty. Pro nové copy viz copywriting."
 metadata:
-  version: 2.2.4
+  version: 2.2.5
 ---
 
 # Úpravy copy (copy editing)
@@ -99,7 +99,7 @@ U každého výroku se zeptej „Dobře, no a co?“ Pokud copy na tuto otázku 
 
 ❌ „Naše platforma využívá analytiku poháněnou AI“
 *No a co?*
-✅ „Naše analytika s AI odhalí souvislosti, které byste ručně přehlédli, takže se rozhodujete lépe a za polovinu času“
+✅ „Naše analytika s AI odhalí souvislosti, které byste ručně přehlédli, takže se rozhodujete lépe za `[DOPLNIT: ověřená úspora času z dat zákazníků]`“
 
 **Běžná selhání testu „No a co?“:**
 - Seznamy funkcí bez napojení na přínosy
@@ -164,15 +164,15 @@ U každého výroku se zeptej „Dobře, no a co?“ Pokud copy na tuto otázku 
 - Kulatá čísla, která působí vymyšleně
 - Chybějící detaily, které by to učinily skutečným
 
-**Zkonkrétnění:**
+**Zkonkrétnění (nahrazuj jen ověřenými čísly — nikdy si metriku nevymýšlej; viz [zásady FTC k podložení reklamních tvrzení](https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation), v ČR zákaz klamavé reklamy podle zákona č. 40/1995 Sb.):**
 
-| Vágní | Konkrétní |
-|-------|----------|
-| Ušetřete čas | Ušetřete 4 hodiny každý týden |
-| Mnoho zákazníků | 2 847 týmů |
-| Rychlé výsledky | Výsledky do 14 dní |
-| Zlepšete svůj workflow | Zkraťte čas na reporting na polovinu |
-| Skvělá podpora | Odpověď do 2 hodin |
+| Vágní | Konkrétní (s povinným zdrojem) |
+|-------|---------------------------------|
+| Ušetřete čas | Ušetřete `[DOPLNIT: ověřené hodiny týdně ze studie zákazníků nebo telemetrie]` |
+| Mnoho zákazníků | `[DOPLNIT: ověřený počet aktivních zákazníků z CRM/fakturace]` týmů |
+| Rychlé výsledky | Výsledky do `[DOPLNIT: ověřený medián doby do přínosu z onboardingových dat]` |
+| Zlepšete svůj workflow | Zkraťte čas na reporting o `[DOPLNIT: ověřená % z benchmarku nebo případové studie]` |
+| Skvělá podpora | Odpověď do `[DOPLNIT: ověřené SLA nebo medián doby první odpovědi]` |
 
 **Běžné problémy s konkrétností:**
 - Přídavná jména dělají práci, kterou by měla dělat podstatná jména
@@ -183,8 +183,8 @@ U každého výroku se zeptej „Dobře, no a co?“ Pokud copy na tuto otázku 
 **Postup:**
 1. Označ vágní slova a fráze
 2. Zeptej se: „Dá se to říct konkrétněji?“
-3. Doplň čísla, časové rámce nebo příklady
-4. Odstraň obsah, který se zkonkrétnit nedá (nejspíš je to vata)
+3. Nahraď ověřenými čísly, časovými rámci nebo příklady — když fakt není k dispozici, označ `[DOPLNIT: ...]` místo vymýšlení
+4. Odstraň obsah, který nejde podložit ani zkonkrétnit (nejspíš je to vata)
 
 **Po tomto průchodu:** Vrať se k průchodům Dokaž to, No a co?, Hlas a tón, pak Srozumitelnost.
 

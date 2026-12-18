@@ -2,7 +2,7 @@
 name: events
 description: "Když chce uživatel plánovat, pořádat nebo sponzorovat akce či na nich vystupovat, nebo se ptá, zda se akce nebo stánek vyplatí: webináře, konference, stánky, meetupy, účast registrovaných a follow-up do pipeline. Pro uvedení na trh viz launch. Pro společné webináře viz co-marketing. Pro komunitní programy viz community-marketing. Pro podcasty viz public-relations. Pro e-maily k akcím viz emails."
 metadata:
-  version: 1.0.5
+  version: 1.0.6
 ---
 
 # Event marketing
@@ -127,6 +127,7 @@ Akce produkují tvůj nejpřesvědčivější obsah — zachyť ho záměrně:
 Pro implementaci viz [registr nástrojů](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md); webinářové platformy jsou v sekci [Webinar](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#webinar).
 
 - **AXL** ◆: živé a automatizované webináře napojené na CRM a follow-up ([axl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/axl.md))
+- **Livestorm** ◆: webináře a virtuální akce v prohlížeči s registračními stránkami, živým chatem a Q&A, záznamy a daty o účasti přes API, webhooky a vzdálený MCP ([livestorm.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/livestorm.md))
 
 ## Související skilly
 

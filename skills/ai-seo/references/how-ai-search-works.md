@@ -51,7 +51,7 @@ Google výslovně říká:
 - Citují i mimo nejvýše hodnocené stránky, včetně Redditu, Wikipedie a recenzních webů, v mixu, který se liší podle vyhledávače
 
 **Co to znamená pro práci:**
-- Strukturální vzory v tomto skillu (bloky odpovědí o 40–60 slovech, FAQ schema, srovnávací tabulky) výrazně pomáhají **AI vyhledávačům mimo Google**. Googlu ani neškodí — je to prostě běžná dobrá organizace obsahu.
+- Strukturální vzory v tomto skillu (bloky odpovědí o 40–60 slovech, viditelné sekce FAQ, srovnávací tabulky) výrazně pomáhají **AI vyhledávačům mimo Google**. Googlu ani neškodí — je to prostě běžná dobrá organizace obsahu.
 - Konkrétně pro Google AI Overviews / AI Mode: optimalizuj pro lidi a základní Vyhledávání, tečka. Silné E-E-A-T, původní informace, sémantické HTML, čistá indexovatelnost.
 - Pro ChatGPT/Claude/Perplexity: přidej extrahovatelnou strukturu + llms.txt + strojově čitelné soubory. V případě pochybností piš pro lidi a organizuj pro srozumitelnost; to uspokojí oba tábory.
 
